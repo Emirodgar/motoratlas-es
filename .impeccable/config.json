@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-19T17:03:35.959Z",
+        "reason": "Claude: Inter is the incumbent body face of the existing visual system (assets/portal.css --sans) used site-wide; the home inherits it"
+      }
+    ]
+  }
+}

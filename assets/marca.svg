@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>MotorAtlas</title>
+  <defs>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3E3BC"/>
+      <stop offset="1" stop-color="#B38B52"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#16140F"/>
+  <circle cx="32" cy="32" r="20.5" fill="none" stroke="url(#oro)" stroke-width="4.2"/>
+  <ellipse cx="32" cy="32" rx="8.5" ry="20.5" fill="none" stroke="url(#oro)" stroke-width="1.8" opacity=".7"/>
+  <g stroke="#F6F3EE" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+    <line x1="15.8" y1="32" x2="19.2" y2="32"/>
+    <line x1="20.6" y1="20.6" x2="23" y2="23"/>
+    <line x1="32" y1="15.8" x2="32" y2="19.2"/>
+  </g>
+  <line x1="32" y1="32" x2="44.6" y2="19.4" stroke="#E4572E" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="4.2" fill="#F6F3EE"/>
+</svg>

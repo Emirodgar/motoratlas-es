@@ -6,11 +6,13 @@
     <title>Archivo de noticias de Porsche, por modelo y mes | MotorAtlas</title>
     <meta name="description" content="Archivo completo de noticias de Porsche, agrupadas por historia y filtrables por modelo (911, 718, Macan, Cayenne, Panamera, Taycan), con nuestra lectura de las más relevantes y guías relacionadas.">
     <link rel="canonical" href="https://motoratlas.es/porsche/noticias">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.png">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css">
+    <link rel="stylesheet" href="/assets/portal.css?v=2">
     <style>
         :root {
             --porsche-red: #7A5E32; --porsche-gold: #D9C39A; --porsche-black: #000000;
@@ -174,7 +176,7 @@
 <body class="theme-light">
 
     <header class="wrap site-header">
-        <a class="brand" href="/porsche/">motoratlas</a>
+        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
         <nav class="main-nav" aria-label="Principal">
             <a href="/porsche/" aria-current="true">Guía Porsche</a>
             <a href="/porsche/modelos">Modelos</a>
@@ -213,7 +215,7 @@
 
     <footer class="site-footer">
         <div class="wrap">
-            <a class="brand" href="/porsche/">motoratlas</a>
+            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
             <nav class="footer-links" aria-label="Pie">
                 <a href="/porsche/">Guía Porsche</a>
                 <a href="/porsche/concesionarios">Concesionarios</a>
@@ -407,7 +409,8 @@
         searchEl.addEventListener('input', applyFilter);
         load();
     });
-    </script>
+    </script>
+
     <script src="/assets/viaje.js" defer></script>
 </body>
 </html>

@@ -263,18 +263,20 @@ ${impactHtml(it, '            ')}            <a class="read-more-link" href="${e
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(desc)}">
     <link rel="canonical" href="${SITE}${weekUrl(key)}">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.png">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css">
+    <link rel="stylesheet" href="/assets/portal.css?v=2">
     <style>${WEEK_CSS}    </style>
     <link rel="stylesheet" href="/assets/porsche.css">
     <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
     <header class="wrap site-header">
-        <a class="brand" href="/porsche/">motoratlas</a>
+        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
         <nav class="main-nav" aria-label="Principal">
             <a href="/porsche/" aria-current="true">Guía Porsche</a>
             <a href="/porsche/modelos">Modelos</a>
@@ -304,7 +306,7 @@ ${itemsHtml}
     </div>
     <footer class="site-footer">
         <div class="wrap">
-            <a class="brand" href="/porsche/">motoratlas</a>
+            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
             <nav class="footer-links" aria-label="Pie">
                 <a href="/porsche/">Guía Porsche</a>
                 <a href="/porsche/concesionarios">Concesionarios</a>

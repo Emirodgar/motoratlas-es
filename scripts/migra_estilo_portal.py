@@ -8,12 +8,12 @@ SECCIONES = [('Herramientas','/porsche/#tools',None),('Modelos','/porsche/modelo
              ('Tendencias','/porsche/tendencias','tendencias'),('Opiniones','/porsche/analisis','analisis'),
              ('Concesionarios','/porsche/concesionarios','concesionarios'),('Blog','/porsche/blog','blog')]
 FONT = ('<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">\n'
-        '    <link rel="stylesheet" href="/assets/portal.css">')
+        '    <link rel="stylesheet" href="/assets/portal.css?v=2">')
 
 def header(seccion):
     sub = ''.join('\n    <a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if k and k == seccion else '', n) for n, u, k in SECCIONES)
     return '''<header class="wrap site-header">
-        <a class="brand" href="/porsche/">motoratlas</a>
+        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
         <nav class="main-nav" aria-label="Principal">
             <a href="/porsche/" aria-current="true">Guía Porsche</a>
             <a href="/porsche/modelos">Modelos</a>
@@ -27,7 +27,7 @@ def header(seccion):
 
 FOOTER = '''<footer class="site-footer">
         <div class="wrap">
-            <a class="brand" href="/porsche/">motoratlas</a>
+            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
             <nav class="footer-links" aria-label="Pie">
                 <a href="/porsche/">Guía Porsche</a>
                 <a href="/porsche/concesionarios">Concesionarios</a>

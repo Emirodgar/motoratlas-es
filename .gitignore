@@ -9,3 +9,4 @@ _site/
 .jekyll-cache/
 
 __pycache__/
+.impeccable/mocks/
