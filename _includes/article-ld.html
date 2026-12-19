@@ -1,0 +1,23 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+  {
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": "es",
+  "url": "https://motoratlas.es/{{ page.permalink }}",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://motoratlas.es/{{ page.permalink }}" },
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+  "articleSection": {{ page.folder | jsonify }},
+  "author": { "@id": "https://emirodgar.com/#person" },
+  "publisher": { "@type": "Organization", "@id": "https://motoratlas.es/#organization", "name": "MotorAtlas", "url": "https://motoratlas.es/", "logo": { "@type": "ImageObject", "url": "https://motoratlas.es/img/logo_mi_transparent.png" } },
+  "isPartOf": { "@type": "WebSite", "@id": "https://motoratlas.es/#website", "name": "MotorAtlas", "url": "https://motoratlas.es/" },
+  "image": {% if page.image and page.image != "" %}{{ page.image | prepend: "https://motoratlas.es" | jsonify }}{% else %}"https://motoratlas.es/img/logo_mi_transparent.png"{% endif %}
+  },
+  { "@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "alternateName": "Emirodgar", "url": "https://emirodgar.com/emilio-rodriguez", "image": "https://emirodgar.com/assets/images/emirodgar.jpg" }
+  ]
+}
+</script>
