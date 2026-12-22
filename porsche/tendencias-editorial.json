@@ -1,5 +1,78 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:4095814447516819174",
+    "url": "https://www.pistonheads.com/news/ph-germancars/porsche-confirms-718-gts-badge-for-boxster-ev/52060",
+    "source": "PistonHeads UK",
+    "published": "2026-12-22T17:09:35Z",
+    "headline": "Porsche confirma el emblema 718 GTS para el nuevo Boxster eléctrico",
+    "excerpt": "El histórico apellido deportivo formará parte del catálogo del Boxster a batería para posicionar una variante prestacional desde el inicio.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "Sugiere que el despliegue del nuevo 718 arrancará por escalones de alto rendimiento y precio elevado antes de versiones de acceso.",
+    "links": [
+      "sm_boxster",
+      "comparador"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1916359592662714620",
+    "url": "https://www.caradisiac.com/porsche-taycan-la-concurrence-le-bilan-global-tous-les-tarifs-225600.htm",
+    "source": "Caradisiac",
+    "published": "2026-12-22T16:38:17Z",
+    "headline": "Análisis del Porsche Taycan: tarifas, sensaciones y posición ante sus rivales",
+    "excerpt": "Un balance de la berlina eléctrica que pone a examen su propuesta frente a la competencia directa y su comportamiento dinámico real.",
+    "category": "Análisis",
+    "models": [
+      "taycan"
+    ],
+    "impact": "Permite contrastar si el sobreprecio del Taycan frente a alternativas eléctricas se justifica en agilidad y valor retenido en segunda mano.",
+    "links": [
+      "sm_taycan",
+      "comparativas",
+      "coste_real"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15185642799607778701",
+    "url": "https://www.kbb.com/car-news/porsche-base-prices-will-stay-flat-on-2027-models/",
+    "source": "Kelley Blue Book",
+    "published": "2026-12-22T16:05:51Z",
+    "headline": "Porsche planea mantener congelados los precios base en sus modelos de 2027",
+    "excerpt": "La marca no aplicará incrementos en las tarifas de partida de sus versiones base de cara al año modelo 2027.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Ofrece un respiro a quienes planifican la compra de un modelo nuevo, reduciendo la incertidumbre sobre posibles aumentos en los escalones de entrada.",
+    "links": [
+      "precios_ocasion",
+      "financiacion"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17217414228188748356",
+    "url": "https://www.motor16.com/las-ultimas-noticias/porsche-boxster-electrico-debut-2027-2/",
+    "source": "motor16.com",
+    "published": "2026-12-22T15:52:03Z",
+    "headline": "El Porsche Boxster eléctrico fija su estreno oficial para el 23 de febrero de 2027",
+    "excerpt": "La próxima generación del 718 descapotable debutará a comienzos de 2027 apoyada en una arquitectura eléctrica de 800 voltios.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Define un calendario claro para quienes duden entre adquirir los últimos 718 térmicos o aguardar a la tecnología eléctrica de carga rápida.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W52"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:15579820634533877854",
     "url": "https://carbuzz.com/porsche-gps-enabled-ev-shift-patent-december-2026/",
     "source": "carbuzz.com",
