@@ -1,5 +1,41 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:2738368470117724285",
+    "url": "https://autos.yahoo.com/ownership/articles/2025-porsche-911-gt3-rs-230045530.html",
+    "source": "autos.yahoo.com",
+    "published": "2026-12-23T23:10:21Z",
+    "headline": "El 911 GT3 RS mantiene primas desorbitadas en el mercado de reventa",
+    "excerpt": "Un ejemplar del 911 GT3 RS con 3.400 millas registra una apreciación superior a 140.000 dólares respecto a su tarifa original.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Muestra que comprar un GT3 RS a precio de catálogo sigue siendo casi inviable para la mayoría, empujando a los compradores a asumir sobrecostes muy elevados en el mercado de ocasión.",
+    "links": [
+      "precios_ocasion",
+      "sm_911"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10991001084890030772",
+    "url": "https://www.movilidadelectrica.es/articles/porsche-718-boxster-debut-electrico-el-23-de-febrero-de-2027",
+    "source": "movilidadelectrica.es",
+    "published": "2026-12-23T22:46:27Z",
+    "headline": "Porsche confirma la fecha de presentación del 718 Boxster eléctrico",
+    "excerpt": "La marca desvelará el 718 Boxster 100 % eléctrico el 23 de febrero de 2027 y deja ver por primera vez el puerto de carga central.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Anticipa la despedida comercial del biplaza con motor térmico; quienes busquen un Boxster de combustión deberían considerar el mercado actual antes de que suba la demanda de los ejemplares de ocasión.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W52"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:4095814447516819174",
     "url": "https://www.pistonheads.com/news/ph-germancars/porsche-confirms-718-gts-badge-for-boxster-ev/52060",
     "source": "PistonHeads UK",
