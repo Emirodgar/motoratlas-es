@@ -1,5 +1,96 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:9680718294603738681",
+    "url": "https://www.autohled.cz/fr/a/porsche/macan/macan-4s-9069500",
+    "source": "Autohled.cz",
+    "published": "2026-12-25T00:54:30Z",
+    "headline": "Porsche Macan 4S: datos técnicos y rendimiento con 380 kW",
+    "excerpt": "Se detallan las especificaciones técnicas del Macan 4S eléctrico, que entrega 380 kW de potencia junto a sus cifras de consumo, dimensiones y cotas frente al mercado.",
+    "category": "Modelos",
+    "models": [
+      "macan"
+    ],
+    "impact": "Una opción intermedia clave para quienes consideran comprar el nuevo SUV eléctrico sin llegar a los sobrecostes de adquisición de la versión Turbo.",
+    "links": [
+      "comparador",
+      "coste_real",
+      "sm_macan"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2979865927223754697",
+    "url": "https://pursuitist.com/2027-porsche-cayenne-electric-vs-turbo-electric/",
+    "source": "Pursuitist",
+    "published": "2026-12-25T00:06:04Z",
+    "headline": "Porsche Cayenne Electric frente a Turbo: autonomía y posicionamiento",
+    "excerpt": "Aparecen las primeras comparativas sobre la futura gama del Cayenne eléctrico, contrastando precios previstos, potencia y autonomía estimada entre la versión estándar y el Turbo.",
+    "category": "Análisis",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Ayuda a planificar compras futuras en el segmento de SUV grandes de lujo y a evaluar si merece la pena el salto de precio hacia las variantes superiores.",
+    "links": [
+      "comparador",
+      "sm_cayenne"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9923479454717554948",
+    "url": "https://www.autohled.cz/it/porovnavac/porsche-911-carrera-cabriolet-vs-mercedes-benz-cle-cabriolet-2027",
+    "source": "autohled.cz",
+    "published": "2026-12-24T22:15:34Z",
+    "headline": "Porsche 911 Cabriolet frente al Mercedes-Benz CLE Cabriolet",
+    "excerpt": "Frente a frente técnico y de tarifas entre el 911 Carrera Cabriolet y el Mercedes-Benz CLE Cabriolet, analizando consumos, medidas y propuesta deportiva descapotable.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Útil para compradores que dudan entre la deportividad pura del 911 descapotable y alternativas de gran turismo descapotables de otros fabricantes premium.",
+    "links": [
+      "comparativas",
+      "sm_911"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5635002064608371915",
+    "url": "https://autos.yahoo.com/ev-and-future-tech/articles/porsches-e-shift-virtual-transmission-070000283.html",
+    "source": "Yahoo Autos",
+    "published": "2026-12-24T21:14:58Z",
+    "headline": "Porsche desarrolla la transmisión virtual E-Shift para sus coches eléctricos",
+    "excerpt": "La marca trabaja en la tecnología E-Shift, un sistema de cambios virtuales diseñado para recrear sensaciones de conducción más tradicionales en su gama eléctrica.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Anticipa la experiencia de conducción de los próximos deportivos eléctricos de la marca y cómo Porsche busca mantener el dinamismo tradicional frente a sus rivales.",
+    "links": [
+      "comparativas",
+      "opiniones"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:504637240588879561",
+    "url": "https://www.speedsportlife.com/2026/12/24/electric-porsche-718-boxster-premiere-date/",
+    "source": "Speed:Sport:Life",
+    "published": "2026-12-24T19:52:12Z",
+    "headline": "El Porsche 718 Boxster eléctrico ya tiene fecha oficial de debut",
+    "excerpt": "Porsche ha fijado el 23 de febrero de 2027 como la fecha para la presentación oficial del nuevo 718 Boxster totalmente eléctrico, tras completar gran parte de su desarrollo.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Para quienes buscan un Boxster nuevo, marca el cambio definitivo hacia el tren motriz a batería; en el mercado usado, podría sostener la cotización de los 718 con motor de gasolina.",
+    "links": [
+      "precios_ocasion",
+      "sm_boxster"
+    ],
+    "week": "2026-W52"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:2738368470117724285",
     "url": "https://autos.yahoo.com/ownership/articles/2025-porsche-911-gt3-rs-230045530.html",
     "source": "autos.yahoo.com",

@@ -353,29 +353,29 @@
     "updated": "2026-12-18"
   },
   "2026-W52": {
-    "summary": "La transición eléctrica de la gama deportiva toma forma con la confirmación oficial del 718 Boxster a batería para febrero de 2027, modelo que contará de inicio con versión GTS y arquitectura de 800 voltios. En el apartado económico, Porsche planea congelar los precios de partida de sus versiones base para 2027, una previsión de estabilidad relevante para futuros compradores. Este control tarifario contrasta con el mercado de ocasión de altas prestaciones, donde el 911 GT3 RS continúa registrando primas de reventa superiores a los 140.000 dólares.",
+    "summary": "La estrategia eléctrica de Porsche concreta su calendario y especificaciones clave, marcando el debut del nuevo 718 Boxster eléctrico para febrero de 2027 junto a nuevos datos técnicos del Macan 4S y del futuro Cayenne a batería. Al mismo tiempo, la marca busca preservar el tacto de conducción tradicional mediante el desarrollo del cambio virtual E-Shift para sus modelos enchufables. En el plano económico, la previsión de congelar las tarifas base para 2027 contrasta con la fuerte especulación en el mercado de ocasión, donde modelos como el 911 GT3 RS siguen registrando sobreprecios de más de 140.000 dólares.",
     "highlights": [
       {
-        "url": "https://www.movilidadelectrica.es/articles/porsche-718-boxster-debut-electrico-el-23-de-febrero-de-2027",
-        "shortTitle": "Fecha del Boxster eléctrico",
-        "note": "El descapotable a batería se presentará el 23 de febrero de 2027 e incorporará un puerto de carga central."
-      },
-      {
-        "url": "https://www.pistonheads.com/news/ph-germancars/porsche-confirms-718-gts-badge-for-boxster-ev/52060",
-        "shortTitle": "Confirmado el 718 GTS",
-        "note": "La denominación GTS formará parte de la gama del nuevo Boxster eléctrico para ofrecer una variante de enfoque prestacional desde el inicio."
+        "url": "https://www.speedsportlife.com/2026/12/24/electric-porsche-718-boxster-premiere-date/",
+        "shortTitle": "Debut del 718 eléctrico",
+        "note": "La marca desvelará oficialmente el nuevo Boxster totalmente eléctrico el 23 de febrero de 2027."
       },
       {
         "url": "https://www.kbb.com/car-news/porsche-base-prices-will-stay-flat-on-2027-models/",
         "shortTitle": "Precios base congelados",
-        "note": "La marca no aplicará subidas en las tarifas de acceso de sus modelos para el año modelo 2027."
+        "note": "Porsche prevé no aplicar incrementos en las tarifas de entrada de sus versiones base para 2027."
       },
       {
         "url": "https://autos.yahoo.com/ownership/articles/2025-porsche-911-gt3-rs-230045530.html",
-        "shortTitle": "Sobreprecio del GT3 RS",
-        "note": "El mercado de reventa mantiene primas de más de 140.000 dólares sobre el coste original en unidades seminuevas del 911 GT3 RS."
+        "shortTitle": "Primas del GT3 RS",
+        "note": "El mercado secundario mantiene sobrecostes que superan los 140.000 dólares respecto al precio de tarifa original."
+      },
+      {
+        "url": "https://autos.yahoo.com/ev-and-future-tech/articles/porsches-e-shift-virtual-transmission-070000283.html",
+        "shortTitle": "Cambio virtual E-Shift",
+        "note": "El fabricante desarrolla una tecnología de marchas simuladas para replicar sensaciones mecánicas en sus deportivos eléctricos."
       }
     ],
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   }
 }
