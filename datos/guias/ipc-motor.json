@@ -3,6 +3,7 @@
  "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=76128",
  "base": "2025 = 100",
  "ultimo_mes": "2026-11",
+ "actualizado": "2026-12-26",
  "series": {
   "seguro": {
    "codigo": "IPC292167",

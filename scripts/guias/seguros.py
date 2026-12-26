@@ -170,5 +170,5 @@ $('f').addEventListener('input',calc);$('f').addEventListener('submit',function(
            f'El seguro de coche ha subido un {num(d23)} % desde mayo de 2023. Evolución desde 2002, precio por compañía y calculadora para saber si tu recibo ha subido de más.',
            'Cuánto cuesta el seguro de coche y cuánto ha subido',
            f'Un {num(d23)} % más que en mayo de 2023, según el INE. La media está entre 390 y 470 € al año, según quién la mida. Aquí tienes la evolución desde 2002, lo que publica cada compañía y una forma de saber si tu recibo ha subido más de la cuenta.',
-           cuerpo, pregs, max(FECHA, S['generado']), app='Comparador de subida del seguro de coche', script=js,
+           cuerpo, pregs, max(FECHA, S['generado'], IPC['actualizado']), app='Comparador de subida del seguro de coche', script=js,
            dataset=('Precio del seguro de coche en España', 'Índice mensual del INE y precios por fuente y compañía.', '/datos/guias/seguros.json'))
