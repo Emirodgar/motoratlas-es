@@ -1,0 +1,2356 @@
+{
+ "meta": {
+  "fecha_consulta": "2026-12-26",
+  "moneda": "EUR",
+  "nota": "null = no encontrado. Los campos con \"calc\" o \"calculado\" son operaciones propias sobre el dato de la fuente."
+ },
+ "1_ivtm": {
+  "cuota_legal_base": {
+   "turismos_eur": {
+    "<8 CVF": 12.62,
+    "8-11,99 CVF": 34.08,
+    "12-15,99 CVF": 71.94,
+    "16-19,99 CVF": 89.61,
+    ">=20 CVF": 112.0
+   },
+   "coeficiente_municipal_maximo": 2,
+   "maximo_legal_eur_calculado": {
+    "<8": 25.24,
+    "8-11,99": 68.16,
+    "12-15,99": 143.88,
+    "16-19,99": 179.22,
+    ">=20": 224.0
+   },
+   "nota": "País Vasco y Navarra tienen tarifas forales propias",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+   "fuente_nombre": "BOE, texto refundido Ley Haciendas Locales, art. 95",
+   "fecha_fuente": "consolidado, consultado 2026-12-26",
+   "confianza": "alta"
+  },
+  "bonificacion_maxima_motor": {
+   "valor_pct": 75,
+   "nota": "En régimen común; hasta 100% para históricos o más de 25 años. Las ordenanzas forales pueden superar el 75% (Bilbao y San Sebastián 95%, Vitoria 90%)",
+   "fuente": "https://aeaclub.org/wp-content/uploads/2026/03/INFORME-IVTM-2026-CEUTA.pdf",
+   "fuente_nombre": "AEA",
+   "fecha_fuente": "2026-03",
+   "confianza": "media"
+  },
+  "resumen_aea_2026": {
+   "coche_11_99_cvf": {
+    "Santa Cruz de Tenerife": 34.08,
+    "Madrid": 59,
+    "Barcelona": 68.16,
+    "San Sebastián": 89.25
+   },
+   "suben_2026": [
+    "Jaén",
+    "Pamplona",
+    "San Sebastián",
+    "Soria",
+    "Vitoria"
+   ],
+   "bajan_2026": [
+    "Almería",
+    "Huesca",
+    "Valladolid"
+   ],
+   "fuente": "https://aeaclub.org/wp-content/uploads/2026/03/INFORME-IVTM-2026-CEUTA.pdf",
+   "fuente_nombre": "AEA",
+   "fecha_fuente": "2026-03",
+   "confianza": "alta"
+  },
+  "mediana_50_capitales_8_11_99": {
+   "valor": 62.13,
+   "fuente": "https://guiafiscal.es/actualidad/mapa-ivtm-2026-donde-se-paga-mas/",
+   "fuente_nombre": "Guía Fiscal",
+   "fecha_fuente": "2026-07-03",
+   "confianza": "media"
+  },
+  "capitales_2026": [
+   {
+    "ciudad": "A Coruña",
+    "cuota_menos_8_cvf": 19.5,
+    "cuota_8_a_11_99_cvf": 62.62,
+    "cuota_12_a_15_99_cvf": 132.19,
+    "cuota_16_a_19_99_cvf": 179.2,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "60% ejercicio matriculación y siguiente, eléctricos/emisiones nulas (art. 5.2 OF 52; solicitar en 1 mes desde matriculación para aplicar ese año)",
+    "bonificacion_eco": "60% ejercicio matriculación y siguiente, híbridos de fábrica; también 60% biogás/GNC/metano/metanol/hidrógeno/GLP; no acumulables",
+    "ordenanza": "Libro ordenanzas fiscales 2026 A Coruña — OF 52 IVTM (Pleno 18-11-2024, BOP 9 15-01-2025). 2026: cuotas del libro oficial 2026 (pp. 177-183, DA 1ª cuadro de cuotas).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/a-coruna/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Albacete",
+    "cuota_menos_8_cvf": 23.98,
+    "cuota_8_a_11_99_cvf": 64.75,
+    "cuota_12_a_15_99_cvf": 136.69,
+    "cuota_16_a_19_99_cvf": 173.84,
+    "cuota_20_o_mas_cvf": 217.28,
+    "bonificacion_cero": "75% indefinido no contaminantes (CO2=0) desde 1ª matriculación; rogada (art. 12.2)",
+    "bonificacion_eco": "75% durante 5 períodos (híbridos matriculados desde 1-1-2017); turismos ≤120 g CO2/km: 50% 5 períodos; rogada",
+    "ordenanza": "OF IVTM Albacete (Pleno 3-11-2016, desde 1-1-2017) + compilación vigente 4-2-2025 + calendario GESTALBA 2026. Compilación oficial actualizada 4-2-2025; calendario 2026 GESTALBA; sin modificación 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/albacete/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Alicante",
+    "cuota_menos_8_cvf": 22.28,
+    "cuota_8_a_11_99_cvf": 60.47,
+    "cuota_12_a_15_99_cvf": 128.37,
+    "cuota_16_a_19_99_cvf": 162.32,
+    "cuota_20_o_mas_cvf": 204.75,
+    "bonificacion_cero": "Nueva matriculación 3 años por calificación energética (RD 837/2002): A 75/50/30%, B 60/35/25%, C 45/20/15%; sin calificación → C; rogada + corriente de pago",
+    "bonificacion_eco": "Sin categoría propia: misma vía turismos nuevos ≤160 g CO2/km, porcentajes A/B/C 3 años",
+    "ordenanza": "OF IVTM Alicante — Pleno 26-10-2023, BOP 245 26-12-2023, desde 1-1-2024. Vigente desde 1-1-2024 'hasta modificación'; listada hoy como vigente; sin cambios 2025-2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/alicante/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Almería",
+    "cuota_menos_8_cvf": 21.96,
+    "cuota_8_a_11_99_cvf": 59.3,
+    "cuota_12_a_15_99_cvf": 125.18,
+    "cuota_16_a_19_99_cvf": 155.92,
+    "cuota_20_o_mas_cvf": 194.88,
+    "bonificacion_cero": "75% durante 4 períodos desde ejercicio siguiente a 1ª matriculación: BEV, REEV, FCEV, HICEV; rogada (art. 8.2-8.3)",
+    "bonificacion_eco": "75% durante 4 períodos: PHEV, MHEV, HEV y GNC/GNL/GLP (art. 8.2)",
+    "ordenanza": "OF.04 IVTM Almería (Pleno 15/10/2025, definitiva BOP 245 23/12/2025). 2026 — vigor 1/1/2026 (leído en el texto).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/almeria/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Ávila",
+    "cuota_menos_8_cvf": 20.69,
+    "cuota_8_a_11_99_cvf": 60.66,
+    "cuota_12_a_15_99_cvf": 130.93,
+    "cuota_16_a_19_99_cvf": 171.15,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% CERO (BEV, REEV, PHEV ≥40km, pila) altas nuevas, 5 primeros años, previa solicitud (art. 4.3)",
+    "bonificacion_eco": "35% ECO (PHEV <40km, HEV, GNC/GNL/GLP incl. adaptaciones con ITV), 5 años, no acumulable (art. 4.3, 4.6)",
+    "ordenanza": "Ordenanzas Fiscales 2026 Ávila (OF nº 2 IVTM), sello 26/01/2026. 2026 — compendio firmado 26/01/2026; única modificación 2026 (BOP 4, 8/1/2026) afecta a tasas, NO IVTM.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/avila/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Badajoz",
+    "cuota_menos_8_cvf": 19.85,
+    "cuota_8_a_11_99_cvf": 53.61,
+    "cuota_12_a_15_99_cvf": 113.16,
+    "cuota_16_a_19_99_cvf": 140.96,
+    "cuota_20_o_mas_cvf": 176.18,
+    "bonificacion_cero": "75% durante 3 períodos siguientes a 1ª matriculación CERO; después 10% indefinido (rogada; art. 5.2)",
+    "bonificacion_eco": "50% durante 3 períodos ECO; después 10% indefinido (rogada; también adaptados a gas)",
+    "ordenanza": "OOFF Badajoz — OF IVTM (consolidado firmado 10/04/2025) + Calendario Fiscal 2026. Coef y bonif del consolidado 2025; plazo del calendario 2026; FAQ municipal 2026 reproduce cuotas; sin modificación.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/badajoz/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Barcelona",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% turismos Cero DGT primeros 5 años desde matriculación; motos eléctricas cero: 40% 5 años (art. 7.2 OF 1.2)",
+    "bonificacion_eco": "50% primeros 5 años turismos ECO gasolina ≤120 g CO2/km; sin clasificación DGT: híbridos gasolina ≤120 y biogás/GNC/GLP/metano/metanol/hidrógeno (art. 7.3)",
+    "ordenanza": "OF 1.2 IVTM Barcelona — BOPB 23-12-2024 (CVE 202410197054), vigente desde 1-1-2025; padrón 2026. Plenari 20-12-2024, vigor 1-1-2025; OOFF 2026 NO modificaron la 1.2 (CIDO + IMH); padrón 2026 aprobado 12-02-2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/barcelona/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Bilbao",
+    "cuota_menos_8_cvf": 26.05,
+    "cuota_8_a_11_99_cvf": 71.45,
+    "cuota_12_a_15_99_cvf": null,
+    "cuota_16_a_19_99_cvf": 282.7,
+    "cuota_20_o_mas_cvf": 361.7,
+    "bonificacion_cero": "95% eléctricos INDEFINIDO; otros emisiones nulas 75% indefinido (art. 8.4.a ord 2026); rogada",
+    "bonificacion_eco": "75% durante 5 ejercicios desde 1ª matriculación; también gas (GNC/GLP/bioetanol) (art. 8.4.b); incompatible con otros beneficios",
+    "ordenanza": "OF nº 02 IVTM — Ordenanzas Fiscales 2026 Bilbao (PDF oficial leído íntegro). 2026 — 'Ordenanzas Fiscales 2026'; última modificación Pleno 26-06-2025 efectos 1-1-2026, BOB 192 8-10-2025.",
+    "nota": "Tramo 12-15,99 desdoblado (foral)",
+    "tramos_propios": {
+     "12-13,99": 153.25,
+     "14-15,99": 216.95
+    },
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/bilbao/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Burgos",
+    "cuota_menos_8_cvf": 23.19,
+    "cuota_8_a_11_99_cvf": 62.62,
+    "cuota_12_a_15_99_cvf": 132.2,
+    "cuota_16_a_19_99_cvf": 164.66,
+    "cuota_20_o_mas_cvf": 205.8,
+    "bonificacion_cero": "75% eléctricos (art. 7.1.a); sin límite temporal expreso, se mantiene mientras requisitos (art. 7.4)",
+    "bonificacion_eco": "65% primeros 4 años (art. 7.1.b); 65% GLP/GNC sin límite expreso (7.1.c)",
+    "ordenanza": "OF nº 504 IVTM Burgos (BOP 235, 29-12-2020) + calendario 2026. Texto BOP 29-12-2020 verificado como vigente a 03-07-2026 (ficha oficial OF 504 + barrido BOP 2024-2025 sin modificaciones de la 504); plazo 2026 del calendario fiscal oficial.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/burgos/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Cáceres",
+    "cuota_menos_8_cvf": 19.0,
+    "cuota_8_a_11_99_cvf": 54.0,
+    "cuota_12_a_15_99_cvf": 113.0,
+    "cuota_16_a_19_99_cvf": 140.0,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% durante 2 años incluido el de matriculación (art. 4.2.b); rogada (pedir antes de matricular para el 1er año)",
+    "bonificacion_eco": "75% 2 años (misma bonificación: eléctrico-gasolina/diésel/gas de fábrica)",
+    "ordenanza": "OF IVTM Cáceres — BOP Cáceres nº 246 28-12-2021 (anuncio BOP-2021-5782, Pleno 16-12-2021) + PDF 'VIGENTE - 2022' de ayto-caceres.es. Texto BOP 28-12-2021 (vigor 01-01-2022, 'hasta su modificación o derogación expresa') verificado como vigente a 03-07-2026: barrido de la API del BOP (entidad Ayto. Cáceres) sin más anuncios IVTM que los de 2021.",
+    "nota": "Importes redondeados en la fuente; comprobar en la ordenanza",
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/caceres/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-07",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Cádiz",
+    "cuota_menos_8_cvf": 24.9,
+    "cuota_8_a_11_99_cvf": 67.25,
+    "cuota_12_a_15_99_cvf": 142.0,
+    "cuota_16_a_19_99_cvf": 177.05,
+    "cuota_20_o_mas_cvf": 220.9,
+    "bonificacion_cero": "50% desde matriculación/instalación (eléctricos, bimodales, híbridos; art. 6.2.a red. Pleno 14-12-2023); indefinida mientras requisitos; rogada + corriente de pago; efectos en ejercicio corriente si se pide en autoliquidación de alta o 30 días hábiles",
+    "bonificacion_eco": "50% mismo supuesto; también solares y biogás/GN/GLP/metano/metanol/hidrógeno/aceites vegetales",
+    "ordenanza": "Ord nº 03 IVTM Cádiz (consolidado) + Calendario Fiscal 2026. Base desde 01-01-2016; art. 6 red. 14-12-2023 (BOP 239 19-12-2023); calendario 2026 oficial.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/cadiz/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Castelló de la Plana",
+    "cuota_menos_8_cvf": 24.23,
+    "cuota_8_a_11_99_cvf": 65.43,
+    "cuota_12_a_15_99_cvf": 138.12,
+    "cuota_16_a_19_99_cvf": 172.05,
+    "cuota_20_o_mas_cvf": 215.04,
+    "bonificacion_cero": "75% etiqueta Cero, duración según plazas: 2pl 5a, 4pl 7a, 5pl 8a, 7pl 9a, 9pl 10a; efectos desde el período siguiente a la solicitud (art. 8.3)",
+    "bonificacion_eco": "75% etiqueta ECO (incluye híbridos no enchufables), misma duración por cuadro de plazas",
+    "ordenanza": "OF IVTM Castelló (Pleno 24/10/2024, BOP 153 19-12-2024) + Calendario Contribuyente 2026. Vigente desde 1-1-2025 sin modificación posterior; autoliquidación municipal la aplica a 2026. Plazo del calendario oficial 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/castellon/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Ciudad Real",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% no-combustión (eléctricos, pila combustible, emisiones nulas) y gas, indefinida; rogada, efectos período siguiente (art. 5.4-5.5 Ord C-2)",
+    "bonificacion_eco": "75% solo PHEV y rango extendido, indefinida; híbridos convencionales NO bonificados",
+    "ordenanza": "Ordenanzas Fiscales 2026 Ciudad Real, Ord C-2 IVTM + Calendario 2026 (BOP CR 48). Compilación oficial 2026; C-2 desde 1-1-2025 sin cambios 2026. Calendario 2026 leído del BOP.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/ciudad-real/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Córdoba",
+    "cuota_menos_8_cvf": 21.08,
+    "cuota_8_a_11_99_cvf": 56.91,
+    "cuota_12_a_15_99_cvf": 125.9,
+    "cuota_16_a_19_99_cvf": 156.82,
+    "cuota_20_o_mas_cvf": 196.0,
+    "bonificacion_cero": "75% durante 5 años (desde ejercicio siguiente a 1ª matriculación) distintivo 0 emisiones: BEV, REEV, PHEV ≥40km, pila combustible, solares (art. 2.5.b OF 302/2026)",
+    "bonificacion_eco": "75% durante 3 años distintivo ECO: híbridos no enchufables, PHEV <40km, GNC/GNL/GLP (art. 2.5.c)",
+    "ordenanza": "OF nº 302 Ejercicio 2026 IVTM Córdoba (aprobación definitiva BOP 16-12-2025). 2026 confirmado en el propio PDF: Pleno 16-12-2025, aplicación desde 1-1-2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/cordoba/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Cuenca",
+    "cuota_menos_8_cvf": 22.97,
+    "cuota_8_a_11_99_cvf": 62.03,
+    "cuota_12_a_15_99_cvf": 130.93,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "50% indefinida 0 emisiones (CO2=0) desde 1ª matriculación (art. 7.2.a; rogada)",
+    "bonificacion_eco": "50% durante 5 años (desde año siguiente a matriculación) ECO: híbridos no enchufables, PHEV <40km, GNC, GN, GLP (art. 7.2.b; rogada)",
+    "ordenanza": "OF nº 3 IVTM Cuenca (última modificación BOP 149, 27-12-2024). Pleno 23-12-2024, BOP 27-12-2024, aplicable desde 1-1-2025; sin modificación IVTM 2026 (solo ICIO). Calendario oficial 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/cuenca/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Girona",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 67.24,
+    "cuota_12_a_15_99_cvf": 142.4,
+    "cuota_16_a_19_99_cvf": 178.0,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "50% durante 3 años, del 2º al 4º año desde el ejercicio siguiente a 1ª matriculación o conversión (art. 3.3.a ord 2026; rogada, posible de oficio vía DGT)",
+    "bonificacion_eco": "50% durante 3 años (2º-4º), mismas condiciones (art. 3.3.a)",
+    "ordenanza": "Ordenances fiscals 2026 Girona — Ordenança IVTM (pp. 167-170). Ordenanza 2026 leída: 'entraran en vigor el dia 1 de gener de 2026'. Calendario oficial 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/girona/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Granada",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% durante 5 períodos siguientes a matriculación o reforma (art. 6.2 OF 6; BEV, PHEV, GLP, GN, solares)",
+    "bonificacion_eco": "75% durante 5 períodos (mismo art. 6.2)",
+    "ordenanza": "OF nº 6 IVTM Granada + Calendario Fiscal 2026. Cuotas en vigor desde 1-1-2020 (BOP 246, 27-12-2019), no pueden subir (coef máx 2,0); calendario 2026 confirma padrón.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/granada/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Guadalajara",
+    "cuota_menos_8_cvf": 23.03,
+    "cuota_8_a_11_99_cvf": 62.22,
+    "cuota_12_a_15_99_cvf": 131.34,
+    "cuota_16_a_19_99_cvf": 163.6,
+    "cuota_20_o_mas_cvf": 204.48,
+    "bonificacion_cero": "75% INDEFINIDO mientras de alta (art. 4.4.a: BEV, REEV, PHEV ≥40km, pila combustible)",
+    "bonificacion_eco": "75% durante 6 años incluido el de 1ª matriculación (art. 4.4.b; mismo régimen GLP y adaptados a gas, 4.4.c-d)",
+    "ordenanza": "OF nº 4 IVTM Guadalajara + Calendario 2026. 2026: diligencia final cita BOP 245 de 23-12-2025 con vigor 1-1-2026; calendario BOP 26 09-02-2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/guadalajara/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Huelva",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% 0 emisiones (etiqueta azul), sin límite temporal; efectos período siguiente a solicitud (art. 3 ORD 1.3/24)",
+    "bonificacion_eco": "SUPRIMIDA: el 25% ECO (4 períodos) de ORD 1.3/23 desapareció en ORD 1.3/24; informe municipal beneficios fiscales 19-11-2024 lo confirma",
+    "ordenanza": "OF 1.3 IVTM Huelva (texto consolidado ORD 1.3/24, publicado 28-05-2024). ORD 1.3/24 verificada como texto vigente a 03-07-2026 (proyectos de ordenanzas 2025/2026 de huelva.es solo tocan tasas, no el IVTM); supresiones confirmadas comparando 1.3/23 vs 1.3/24.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/huelva/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Huesca",
+    "cuota_menos_8_cvf": 23.6,
+    "cuota_8_a_11_99_cvf": 63.73,
+    "cuota_12_a_15_99_cvf": 134.53,
+    "cuota_16_a_19_99_cvf": 167.57,
+    "cuota_20_o_mas_cvf": 209.44,
+    "bonificacion_cero": "75% eléctricos, híbridos, gas y biocombustibles (art. 3.3 OF 2), sin límite temporal; a solicitud con autoliquidación de alta (después: desde ejercicio siguiente)",
+    "bonificacion_eco": "75% (misma bonificación conjunta)",
+    "ordenanza": "Ordenanzas Fiscales 2026 Huesca — OF nº 2 IVTM. 2026 confirmado en texto: 'modificada por Pleno 22-12-2025, aplicación a partir de 1-1-2026'.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/huesca/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Jaén",
+    "cuota_menos_8_cvf": 17.67,
+    "cuota_8_a_11_99_cvf": 51.12,
+    "cuota_12_a_15_99_cvf": 114.38,
+    "cuota_16_a_19_99_cvf": 152.34,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% solo motor eléctrico (art. 5.4; rogada antes del 31 de enero; sin límite mientras la mantenga la ordenanza)",
+    "bonificacion_eco": "75% híbridos (eléctrico+gasolina), rogada antes del 31-ene; también 75% GLP y etanol E85 (motores gasolina adaptados), 25% biodiésel 100%",
+    "ordenanza": "OF IVTM Jaén — BOP Jaén nº 24 05-02-2019 (edicto 2019/410); calendario dipujaen.es. Texto 2019 verificado como vigente a 03-07-2026 (sede lo enlaza, página actualizada 23-12-2025; los anuncios IVTM del BOP 2024-2026 son de Montizón/Santiago de Calatrava/Arjonilla, no de la capital). Calendario 2026 confirmado (Diputación).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/jaen/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Las Palmas de Gran Canaria",
+    "cuota_menos_8_cvf": 20.95,
+    "cuota_8_a_11_99_cvf": 56.57,
+    "cuota_12_a_15_99_cvf": 119.42,
+    "cuota_16_a_19_99_cvf": 148.75,
+    "cuota_20_o_mas_cvf": 185.92,
+    "bonificacion_cero": "75% eléctricos (art. 3.2.2; de oficio con datos DGT; sin límite); también 75% autogás exclusivo",
+    "bonificacion_eco": "75% híbridos (de oficio, sin límite)",
+    "ordenanza": "OF IVTM Las Palmas GC — consolidado (última modif BOP 157, 29-12-2023); calendario: nota de prensa 12-01-2026. Consolidado BOP 157 29-12-2023, vigente 2026 (DT regula expresamente 2026); calendario 2026 en nota municipal.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/las-palmas/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "León",
+    "cuota_menos_8_cvf": 20.95,
+    "cuota_8_a_11_99_cvf": 58.5,
+    "cuota_12_a_15_99_cvf": 128.95,
+    "cuota_16_a_19_99_cvf": 167.5,
+    "cuota_20_o_mas_cvf": 209.4,
+    "bonificacion_cero": "50% indefinida 'no contaminantes' (CO2 oficial = 0); rogada, efectos ejercicio siguiente (art. 8.9)",
+    "bonificacion_eco": "Sin categoría específica; 50% durante 4 primeros períodos desde 1ª matriculación para CO2 ≤120 g/km (art. 8.10), cubre muchos híbridos; rogada",
+    "ordenanza": "OF IVTM León (consolidado) + Calendario Contribuyente 2026. Cuadro en vigor desde 1-1-2020 (Pleno 25-10-2019, BOP 246 30-12-2019), prorrogado; calendario 2026 leído en BOP (09-01-2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/leon/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Lleida",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.15,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% Cero Emisiones DGT, ejercicio de 1ª matriculación + 2 posteriores (3 ejercicios); rogada (art. 6.d OF 1.3)",
+    "bonificacion_eco": "25% etiqueta ECO, mismo período; rogada (art. 6.e)",
+    "ordenanza": "Text refós Ordenances fiscals vigents des de l'1/1/2026 — Lleida (OF 1.3 IVTM), publicado 30-12-2025. Refundido oficial vigente 1-1-2026 (aprobación inicial Pleno 21-10-2025, definitiva BOP dic-2025).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/lleida/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-21",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Logroño",
+    "cuota_menos_8_cvf": 22.81,
+    "cuota_8_a_11_99_cvf": 61.59,
+    "cuota_12_a_15_99_cvf": 130.0,
+    "cuota_16_a_19_99_cvf": 161.93,
+    "cuota_20_o_mas_cvf": 202.4,
+    "bonificacion_cero": "55% durante 4 ejercicios desde matriculación etiqueta 0; +20 puntos si autónomo con vehículo afecto, tope 75%. Rogada",
+    "bonificacion_eco": "ECO 30% durante 4 ejercicios desde matriculación. Rogada",
+    "ordenanza": "Ordenanzas Fiscales 2026 Logroño (texto íntegro a 1-1-2026), OF nº 4 IVTM, art. 7. 2026 (libro oficial 'actualizadas a 1 de enero de 2026'; Pleno 30/10/2025 mantuvo IVTM congelado).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/logrono/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Lugo",
+    "cuota_menos_8_cvf": 21.72,
+    "cuota_8_a_11_99_cvf": 59.32,
+    "cuota_12_a_15_99_cvf": 123.72,
+    "cuota_16_a_19_99_cvf": 154.72,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% durante 3 años (año 1ª matriculación + 2) eléctricos/emisiones nulas o biogás/GN/GLP/metano/metanol/hidrógeno. Rogada",
+    "bonificacion_eco": "50% durante 3 años híbridos de fábrica. Rogada",
+    "ordenanza": "OF núm. 200 IVTM (Ordenanzas 2026) Concello de Lugo, art. 6. 2026 (Pleno 29/09/2025 'para rexer a partir do 1 de xaneiro de 2026', BOP Lugo 281 09-12-2025).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/lugo/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Madrid",
+    "cuota_menos_8_cvf": 20.0,
+    "cuota_8_a_11_99_cvf": 59.0,
+    "cuota_12_a_15_99_cvf": 129.0,
+    "cuota_16_a_19_99_cvf": 179.0,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% CERO indefinido (matriculados desde 1-1-2026); para anteriores: 75% indefinido BEV/pila/PHEV/REEV. De oficio (DGT)",
+    "bonificacion_eco": "75% durante 6 años ECO (matriculados desde 1-1-2026); anteriores: 75% 6 años híbridos/gas/bioetanol. De oficio",
+    "ordenanza": "Agencia Tributaria Madrid — IVTM tarifa 2026 + bonificaciones + pago voluntario 2026. 2026 (página de tarifas indica vigencia 2026; bonificaciones distinguen matriculados desde 1-1-2026; página oficial pago 1-abr a 1-jun-2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/madrid/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Málaga",
+    "cuota_menos_8_cvf": 24.35,
+    "cuota_8_a_11_99_cvf": 65.8,
+    "cuota_12_a_15_99_cvf": 138.9,
+    "cuota_16_a_19_99_cvf": 173.05,
+    "cuota_20_o_mas_cvf": 216.25,
+    "bonificacion_cero": "75% durante los 5 períodos siguientes a matriculación o reforma (art. 6.2 Ord nº 3): BEV, PHEV, EREV, HEV, GLP, GN, solar. ROGADA (plazo máx 4º período posterior) + corriente de pago + tributos domiciliados (art. 7)",
+    "bonificacion_eco": "Incluidos en el mismo 75% × 5 períodos (HEV y GLP/GNC 'sean híbridos o no')",
+    "ordenanza": "GESTRISAM — Tarifas 2026 IVTM (PDF oficial 'Periodo de vigencia: 2026') + Ord fiscal nº 3 (DocumentoNormativa671). 2026 (PDF de tarifas literal 'TARIFAS 2026'; coincide con Ord nº 3 vigente, coef 1,931; calendario 2026 web GESTRISAM).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/malaga/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Murcia",
+    "cuota_menos_8_cvf": 24.71,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% durante 3 años desde ejercicio de 1ª matriculación, distintivo Cero (rogada, art. 4.2.B.1)",
+    "bonificacion_eco": "30% durante 3 años, distintivo ECO (rogada, art. 4.2.B.2)",
+    "ordenanza": "Ord 3.3 IVTM — AMT Murcia (versión 2026); calendario amt.murcia.es/es/padron/vehiculos-2026. 2026 (PDF AMT como ordenanza 2026; última modif Pleno 26/12/2024, BORM 28/12/2024, efectos 01/01/2025).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/murcia/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-04",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Ourense",
+    "cuota_menos_8_cvf": 21.35,
+    "cuota_8_a_11_99_cvf": 57.8,
+    "cuota_12_a_15_99_cvf": 127.35,
+    "cuota_16_a_19_99_cvf": 174.5,
+    "cuota_20_o_mas_cvf": 218.1,
+    "bonificacion_cero": "60% durante los 4 años siguientes a 1ª matriculación: eléctricos, GNC, metano, hidrógeno, solar (rogada, art. 6.5 OF 2)",
+    "bonificacion_eco": "60% durante 4 años — el art. 6.5 incluye híbridos expresamente",
+    "ordenanza": "OF nº 2 IVTM — sede Concello de Ourense (consolidado vigente). Consolidado publicado como vigente; última modificación Pleno 02/12/2011 (BOP 290, 24/12/2011), efectos 01/01/2012 — tarifas PRORROGADAS desde 2012, sin modificaciones 2024-2026 listadas.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/ourense/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Oviedo",
+    "cuota_menos_8_cvf": 23.0,
+    "cuota_8_a_11_99_cvf": 64.0,
+    "cuota_12_a_15_99_cvf": 141.0,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "50% eléctricos y PHEV; rogada; sin límite temporal (art. 4.4 Ord 402)",
+    "bonificacion_eco": "PHEV 50% indefinida; híbridos no enchufables (y gas/bioetanol con catalizador): 25% durante 3 ejercicios desde 1ª matriculación (art. 4.5)",
+    "ordenanza": "OF nº 402 IVTM — Oviedo, Ordenanzas Fiscales 2026. 2026 en el propio texto: Pleno 15-12-2025, aplicación 1-1-2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/oviedo/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Palencia",
+    "cuota_menos_8_cvf": 18.04,
+    "cuota_8_a_11_99_cvf": 51.04,
+    "cuota_12_a_15_99_cvf": 119.72,
+    "cuota_16_a_19_99_cvf": 172.06,
+    "cuota_20_o_mas_cvf": 215.25,
+    "bonificacion_cero": "75% eléctricos/cero emisiones; de oficio con datos DGT; sin límite temporal",
+    "bonificacion_eco": "75% híbridos y también 75% GLP/autogás; de oficio, sin límite",
+    "ordenanza": "OF IVTM Palencia — sección Ordenanzas Fiscales 2026. 2026: PDF publicado como vigente 2026; tarifas de 2023 congeladas (DF: vigor desde 1-1-2023).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/palencia/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Palma",
+    "cuota_menos_8_cvf": 23.61,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% distintivo 0 (BEV, REEV, PHEV ≥40km, FCEV, HICEV); de oficio si consta en DGT; sin límite; incompatible con las demás (art. 5)",
+    "bonificacion_eco": "50% ECO (HEV, PHEV <40km, GNC/GNL/GLP); de oficio, sin límite; incompatible",
+    "ordenanza": "Palma — Ordenances fiscals 2026, IVTM (concepte 113,00, art. 8); plazo: anuncio ATIB 2026 (idTexto=12199). 2026: cuadro leído del PDF oficial (consolidado desde 02-01-2026; última modif IVTM vigor 1-1-2025, BOIB 165 17/12/2024); anuncio ATIB cita 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/palma/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Pamplona / Iruña",
+    "cuota_menos_8_cvf": 23.57,
+    "cuota_8_a_11_99_cvf": 66.28,
+    "cuota_12_a_15_99_cvf": 141.38,
+    "cuota_16_a_19_99_cvf": 176.8,
+    "cuota_20_o_mas_cvf": 176.8,
+    "bonificacion_cero": "50% '0 emisiones' según página municipal tarifas 2026 (marco foral art. 162.4 LF 2/1995 permite hasta 100%); duración no especificada",
+    "bonificacion_eco": "25% ECO (marco foral permite hasta 50%); duración no especificada",
+    "ordenanza": "Pamplona — IVTM Tarifas 2026 (BON 260 31/12/2025; LF 17/2025 +2,7% desde 1-1-2026; art. 162 LF 2/1995). 2026: página 'Tarifas 2026' + BON 260 31/12/2025; texto consolidado art. 162 con estas cifras.",
+    "nota": "Tramos navarros: 8-12, 12-16 y más de 16 CVF",
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/pamplona/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Pontevedra",
+    "cuota_menos_8_cvf": 20.29,
+    "cuota_8_a_11_99_cvf": 55.85,
+    "cuota_12_a_15_99_cvf": 118.5,
+    "cuota_16_a_19_99_cvf": 151.25,
+    "cuota_20_o_mas_cvf": 190.86,
+    "bonificacion_cero": "la ordenanza vigente de Pontevedra no recoge bonificación específica.",
+    "bonificacion_eco": "sin bonificación específica en la ordenanza vigente.",
+    "ordenanza": "OF 23 IVTM Pontevedra (sede electrónica; ficha vigente 7424499). Texto de 2013 (Pleno 28-10-2013, vigor 1-1-2014 'ata a súa modificación'); aplicación 2026 corroborada por ficha de sede + prensa abril 2026 (118,50 tramo 12-15,99).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/pontevedra/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Salamanca",
+    "cuota_menos_8_cvf": 25.12,
+    "cuota_8_a_11_99_cvf": 67.76,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "75% INDEFINIDO desde 1ª matriculación Cero (BEV, REEV, PHEV ≥40km, pila) matriculados desde 22-04-2016; rogada (art. 5.5-5.6)",
+    "bonificacion_eco": "75% durante 6 años ECO (HEV, PHEV <40km, GNC, GNL, GLP); rogada",
+    "ordenanza": "OF nº 2 IVTM — OAGER Salamanca (documento vigente). 'aplicarse a partir del 1 de enero de 2025'; 2026 corroborado por congelación municipal 2026 (12º año) + secundaria 2026 idéntica.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/salamanca/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Donostia / San Sebastián",
+    "cuota_menos_8_cvf": null,
+    "cuota_8_a_11_99_cvf": 89.25,
+    "cuota_12_a_15_99_cvf": null,
+    "cuota_16_a_19_99_cvf": 303.45,
+    "cuota_20_o_mas_cvf": 384.71,
+    "bonificacion_cero": "95% motor eléctrico (subida del 90 al 95% para 2026, Pleno 25-9-2025); rogada; efectos 3 ejercicios desde matriculación (art. 10.3.2)",
+    "bonificacion_eco": "75% híbridos de fábrica con catalizador y vehículos a gas; PDF municipal 'Híbridos 2026' confirma cuotas = 25% de la general",
+    "ordenanza": "Donostia — 'Impuesto sobre Vehículos - Cuotas Año 2026' (anexo OF IVTM, vigor 1-1-2026; Pleno 25-9-2025, BOG 236 10-12-2025). 2026: PDF 'Cuotas Año 2026' + diligencia 25-9-2025 + BOG 10-12-2025 + calendario 2026.",
+    "nota": "Tramos forales propios: no hay tramo 8-11,99 exacto; el valor puesto en 8-11,99 es el de 9-11,99 (de 8 a 8,99 se paga 43,53)",
+    "tramos_propios": {
+     "<9": 43.53,
+     "9-11,99": 89.25,
+     "12-13,99": 156.56,
+     "14-15,99": 226.31
+    },
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/san-sebastian/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Santa Cruz de Tenerife",
+    "cuota_menos_8_cvf": 12.62,
+    "cuota_8_a_11_99_cvf": 34.08,
+    "cuota_12_a_15_99_cvf": 71.94,
+    "cuota_16_a_19_99_cvf": 89.61,
+    "cuota_20_o_mas_cvf": 112.0,
+    "bonificacion_cero": "Por CO2 durante 6 años desde 1ª matriculación: 75% si <95 g/km, 50% si 95-100; 1er año en autoliquidación, 2º-6º rogada. Eléctricos tributan como turismo <8 CVF (12,62), art. 9.1.c",
+    "bonificacion_eco": "Mismo régimen (art. 7.2.a híbridos de fábrica con catalizador): 75%/<95, 50%/95-100, 6 años; también gas (7.2.b)",
+    "ordenanza": "OF IVTM S/C Tenerife (ficha n533; calendario fiscal 2026 web municipal). Texto 2022 (Pleno 24-09-2021, vigor 01-01-2022, BOP 153/2021); listado hoy como vigente sin modificaciones; cuotas = estatal (coef 1). Calendario 2026 oficial.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/santa-cruz-de-tenerife/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Santander",
+    "cuota_menos_8_cvf": 25.16,
+    "cuota_8_a_11_99_cvf": 67.96,
+    "cuota_12_a_15_99_cvf": 143.45,
+    "cuota_16_a_19_99_cvf": 178.68,
+    "cuota_20_o_mas_cvf": 223.33,
+    "bonificacion_cero": "75% sin fecha fin (eléctricos/emisiones nulas); rogada",
+    "bonificacion_eco": "75% durante 4 años naturales desde 1ª matriculación (híbridos de fábrica); GLP/GNC/GNL: 50% solo año de 1ª matriculación",
+    "ordenanza": "OF 3-I IVTM Santander — Ejercicio 2026 (Pleno 11-10-2023, BOC 246 27-12-2023). 2026: PDF rotulado 'Ejercicio 2026'; texto de 2023 (desde 1-1-2024, vigente hasta modificación).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/santander/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Segovia",
+    "cuota_menos_8_cvf": 22.46,
+    "cuota_8_a_11_99_cvf": 60.66,
+    "cuota_12_a_15_99_cvf": 128.05,
+    "cuota_16_a_19_99_cvf": 159.51,
+    "cuota_20_o_mas_cvf": 199.36,
+    "bonificacion_cero": "75% durante 7 primeros años desde 1ª matriculación (eléctricos); aplica a altas desde 1-1-2018",
+    "bonificacion_eco": "75% durante 7 años (híbridos/bimodales, mismo apartado); GLP/GN/biocombustibles 50% durante 5 años, incompatible",
+    "ordenanza": "Ordenanzas Fiscales Año 2025 Segovia (IVTM, última modif 16-10-2024, BOP 18-12-2024). Texto 2025 PRORROGADO a 2026: Pleno extraordinario 15-10-2025 RECHAZÓ las modificaciones para 2026 → rigen tarifas 2025.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/segovia/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Sevilla",
+    "cuota_menos_8_cvf": 21.45,
+    "cuota_8_a_11_99_cvf": 61.0,
+    "cuota_12_a_15_99_cvf": 130.93,
+    "cuota_16_a_19_99_cvf": 176.53,
+    "cuota_20_o_mas_cvf": 220.64,
+    "bonificacion_cero": "75% durante 5 primeros años desde matriculación (eléctricos, bimodales/híbridos, solar y combustibles alternativos). Rogada; aplicable en autoliquidación de alta",
+    "bonificacion_eco": "75% durante 5 años (mismo supuesto)",
+    "ordenanza": "OF IVTM Sevilla (aplicable desde 1-1-2024, enlazada como vigente en índice OOFF 2026 ATSE) + Edicto Cobranza 2026. 2026 (ordenanza 2024 sin modificación posterior, vigente para 2026; plazo del Edicto 2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/sevilla/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Soria",
+    "cuota_menos_8_cvf": 24.03,
+    "cuota_8_a_11_99_cvf": 64.88,
+    "cuota_12_a_15_99_cvf": 136.97,
+    "cuota_16_a_19_99_cvf": 174.48,
+    "cuota_20_o_mas_cvf": 218.05,
+    "bonificacion_cero": "Vía CO2 durante 4 años desde 1ª matriculación: ≤80 g/km → 75% (eléctrico puro encaja). Rogada",
+    "bonificacion_eco": "Vía CO2: 75% ≤80 g/km; 50% 80-100; 4 años. >100 sin bonificación",
+    "ordenanza": "OF nº 23 IVTM Soria, BOP 143 19-12-2025 (definitiva, pleno 20-10-2025) + cobranza BOP 48 24-04-2026. 2026 (DF del texto BOP 19-12-2025: 'aplicación a partir del 1 de enero de 2026').",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/soria/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Tarragona",
+    "cuota_menos_8_cvf": 25.24,
+    "cuota_8_a_11_99_cvf": 68.16,
+    "cuota_12_a_15_99_cvf": 143.88,
+    "cuota_16_a_19_99_cvf": 179.22,
+    "cuota_20_o_mas_cvf": 224.0,
+    "bonificacion_cero": "50% motor eléctrico (art. 6.2 OF 19; rogada, sin límite indicado). Gas (GNC, GLP/biogás) validados ICAEN: 50%",
+    "bonificacion_eco": "Bimodales por potencia: 70% (8-11,99), 50% (12-15,99), 25% (16-19,99), 0% (≥20). Sin tramo <8 en el texto. Sin límite indicado",
+    "ordenanza": "OF 19 IVTM (libro consolidado 'edició desembre 2025') + Edicte BOPT 10-04-2026 (CVE 2026-02965). 2026 (consolidado dic-2025; OF 19 sin cambios desde 2016 — 2026 solo modificó OF 7 residuos; calendario BOPT 10-04-2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/tarragona/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Teruel",
+    "cuota_menos_8_cvf": 22.33,
+    "cuota_8_a_11_99_cvf": 60.29,
+    "cuota_12_a_15_99_cvf": 127.25,
+    "cuota_16_a_19_99_cvf": 158.49,
+    "cuota_20_o_mas_cvf": 198.11,
+    "bonificacion_cero": "75% eléctricos/emisiones nulas (art. 4.2; rogada, sin límite indicado; solicitud hasta el día anterior al voluntario)",
+    "bonificacion_eco": "75% SOLO PHEV con etiqueta CERO (art. 4.2.b); híbridos ECO sin bonificación",
+    "ordenanza": "OF nº 4 IVTM Teruel (consolidado) + BOP TE 246 30-12-2025 (modificación) y BOP TE 44 05-03-2026 (cobranza). 2026 (DF: última modif Pleno 3-11-2025, BOP 246 30-12-2025, 'vigor 1 de enero de 2026'; BOP verificado).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/teruel/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Toledo",
+    "cuota_menos_8_cvf": 22.97,
+    "cuota_8_a_11_99_cvf": 62.03,
+    "cuota_12_a_15_99_cvf": 130.93,
+    "cuota_16_a_19_99_cvf": 178.5,
+    "cuota_20_o_mas_cvf": 223.1,
+    "bonificacion_cero": "75% indefinido (eléctricos/emisiones nulas); rogada",
+    "bonificacion_eco": "75% durante 4 ejercicios desde 1ª matriculación (híbridos y gas: GN, GLP, bioetanol); rogada. Además 50% 2 ejercicios turismos nuevos <110 g CO2/km y 25% 2 ejercicios 110-120",
+    "ordenanza": "OF nº 3 IVTM Toledo + calendario tributario 2026. Vigente desde 01-01-2020 (definitiva 23-12-2019), sin cambios; congelación 2026 confirmada oficialmente sep-2025. Calendario 2026 leído.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/toledo/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "València",
+    "cuota_menos_8_cvf": 21.2,
+    "cuota_8_a_11_99_cvf": 58.87,
+    "cuota_12_a_15_99_cvf": 128.05,
+    "cuota_16_a_19_99_cvf": 167.27,
+    "cuota_20_o_mas_cvf": 219.01,
+    "bonificacion_cero": "75% turismos eléctricos, sin límite (art. 7.1); rogada, 1 vehículo por sujeto. Solicitud antes 31-12 del ejercicio anterior (o 1 mes desde alta)",
+    "bonificacion_eco": "75% híbridos sin límite (art. 7.1); también 75% gas (GLP/GNC) y 30% 3 años gasolina <95 g CO2/km; incompatibles entre sí",
+    "ordenanza": "OF IVTM València (consolidado sede) + calendario 2026. Última modif 29-10-2024 (BOP 251, 31-12-2024), desde 01-01-2025; OOFF 2026 NO tocaron IVTM ('se mantiene' la rebaja).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/valencia/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Valladolid",
+    "cuota_menos_8_cvf": 22.72,
+    "cuota_8_a_11_99_cvf": 61.34,
+    "cuota_12_a_15_99_cvf": 129.49,
+    "cuota_16_a_19_99_cvf": 161.3,
+    "cuota_20_o_mas_cvf": 201.6,
+    "bonificacion_cero": "75% motor eléctrico (art. 7.5), sin límite (mientras persistan circunstancias); rogada antes de fin del voluntario (nuevas matriculaciones: todo el ejercicio), sin retroactivo",
+    "bonificacion_eco": "50% híbridos excepto diésel (art. 7.5), sin límite; rogada. Además 40% GLP/no-diésel ≤120 g CO2/km (art. 7.6)",
+    "ordenanza": "Texto íntegro OG y OOFF 2026 Valladolid (aprobación 29-09-2025, BOP 238 15-12-2025). 2026 (vigor 1-1-2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/valladolid/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Vitoria-Gasteiz",
+    "cuota_menos_8_cvf": 28.43,
+    "cuota_8_a_11_99_cvf": 76.17,
+    "cuota_12_a_15_99_cvf": 169.27,
+    "cuota_16_a_19_99_cvf": 225.85,
+    "cuota_20_o_mas_cvf": 364.92,
+    "bonificacion_cero": "90% distintivo cero (BEV, REEV, PHEV ≥40km), durante 6 años; familias numerosas +10% adicional. De oficio si constan datos",
+    "bonificacion_eco": "50% ECO (HEV, PHEV <40km, GNC/GNL/GLP), 6 años; familias numerosas +10%",
+    "ordenanza": "Vitoria-Gasteiz — Impuesto de vehículos: importes (OF nº 2; definitiva 2026 BOTHA 146, 26-12-2025). 2026 (página de tarifas actualizada 02-01-2026; OOFF 2026 BOTHA 146 26-12-2025; calendario 2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/vitoria/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-11-08",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Zamora",
+    "cuota_menos_8_cvf": 12.62,
+    "cuota_8_a_11_99_cvf": 45.67,
+    "cuota_12_a_15_99_cvf": 120.86,
+    "cuota_16_a_19_99_cvf": 150.54,
+    "cuota_20_o_mas_cvf": 188.16,
+    "bonificacion_cero": "75% '0 emisiones' DGT (art. 9.2, BOP 143 11-12-2020, vigor 1-1-2021), sin límite; DE OFICIO desde el ejercicio de matriculación (art. 9.3)",
+    "bonificacion_eco": "75% ECO (mismo art., de oficio, sin límite). Transitoria: híbridos con bonif a 31-12-2020 la conservan aunque etiqueta C",
+    "ordenanza": "OF nº 3 IVTM Zamora consolidado (BOP 151 12-12-2011; modif BOP 98 21-08-2019 y 150 30-12-2019) + BOP 143 11-12-2020 (bonificaciones). Vigente; última modificación BOP 11-12-2020 (vigor 1-1-2021). Sin cambios posteriores; corroborado por web tributaria y padrón 2026.",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/zamora/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Zaragoza",
+    "cuota_menos_8_cvf": 20.3,
+    "cuota_8_a_11_99_cvf": 56.1,
+    "cuota_12_a_15_99_cvf": 123.6,
+    "cuota_16_a_19_99_cvf": 161.3,
+    "cuota_20_o_mas_cvf": 201.6,
+    "bonificacion_cero": "75% eléctricos/cero, sin fecha fin; PHEV etiqueta CERO: 75% durante 10 años naturales desde 1ª matriculación (art. 4 OF 6)",
+    "bonificacion_eco": "75% durante 6 años naturales desde 1ª matriculación",
+    "ordenanza": "OF nº 6 IVTM Zaragoza (definitiva 23-12-2025, aplicable desde 1-1-2026). 2026 (aprobada 23-12-2025, aplicación 1-enero; calendario 2026).",
+    "nota": null,
+    "fuente": "https://guiafiscal.es/patrimonio/ivtm/zaragoza/",
+    "fuente_nombre": "Guía Fiscal (a partir de la ordenanza municipal)",
+    "fecha_fuente": "2026-10-20",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Ceuta",
+    "cuota_menos_8_cvf": null,
+    "cuota_8_a_11_99_cvf": 34.1,
+    "cuota_12_a_15_99_cvf": null,
+    "cuota_16_a_19_99_cvf": null,
+    "cuota_20_o_mas_cvf": null,
+    "bonificacion_cero": null,
+    "bonificacion_eco": null,
+    "ordenanza": null,
+    "nota": "Coche medio según AEA",
+    "fuente": "https://aeaclub.org/wp-content/uploads/2026/03/INFORME-IVTM-2026-CEUTA.pdf",
+    "fuente_nombre": "AEA, informe IVTM 2026",
+    "fecha_fuente": "2026-03",
+    "confianza": "media"
+   },
+   {
+    "ciudad": "Melilla",
+    "cuota_menos_8_cvf": null,
+    "cuota_8_a_11_99_cvf": null,
+    "cuota_12_a_15_99_cvf": null,
+    "cuota_16_a_19_99_cvf": null,
+    "cuota_20_o_mas_cvf": null,
+    "nota": "No encontrado; AEA la cita entre las más baratas",
+    "fuente": null,
+    "fuente_nombre": null,
+    "fecha_fuente": null,
+    "confianza": null
+   }
+  ]
+ },
+ "2_itv": {
+  "tarifas_2026": [
+   {
+    "territorio": "Andalucía (más de 1.600 cc)",
+    "gasolina_con_iva": 39.34,
+    "diesel_con_iva": 44.44,
+    "gasolina_total_con_tasa_calculado": 43.52,
+    "diesel_total_con_tasa_calculado": 48.62,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Andalucía (menos de 1.600 cc)",
+    "gasolina_con_iva": 29.1,
+    "diesel_con_iva": 34.21,
+    "gasolina_total_con_tasa_calculado": 33.28,
+    "diesel_total_con_tasa_calculado": 38.39,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Aragón",
+    "gasolina_con_iva": 45.38,
+    "diesel_con_iva": 56.58,
+    "gasolina_total_con_tasa_calculado": 49.56,
+    "diesel_total_con_tasa_calculado": 60.76,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Asturias",
+    "gasolina_con_iva": 41.14,
+    "diesel_con_iva": 41.14,
+    "gasolina_total_con_tasa_calculado": 45.32,
+    "diesel_total_con_tasa_calculado": 45.32,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Baleares - Mallorca",
+    "gasolina_con_iva": 17.01,
+    "diesel_con_iva": 30.92,
+    "gasolina_total_con_tasa_calculado": 21.19,
+    "diesel_total_con_tasa_calculado": 35.1,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Baleares - Menorca",
+    "gasolina_con_iva": 30.92,
+    "diesel_con_iva": 30.92,
+    "gasolina_total_con_tasa_calculado": 35.1,
+    "diesel_total_con_tasa_calculado": 35.1,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Canarias",
+    "gasolina_con_iva": 39.34,
+    "diesel_con_iva": 49.08,
+    "gasolina_total_con_tasa_calculado": 43.52,
+    "diesel_total_con_tasa_calculado": 53.26,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Cantabria",
+    "gasolina_con_iva": 51.07,
+    "diesel_con_iva": 57.8,
+    "gasolina_total_con_tasa_calculado": 55.25,
+    "diesel_total_con_tasa_calculado": 61.98,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Castilla-La Mancha",
+    "gasolina_con_iva": 39.28,
+    "diesel_con_iva": 52.01,
+    "gasolina_total_con_tasa_calculado": 43.46,
+    "diesel_total_con_tasa_calculado": 56.19,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Castilla y León",
+    "gasolina_con_iva": 47.0,
+    "diesel_con_iva": 56.33,
+    "gasolina_total_con_tasa_calculado": 51.18,
+    "diesel_total_con_tasa_calculado": 60.51,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Cataluña",
+    "gasolina_con_iva": 36.42,
+    "diesel_con_iva": 41.41,
+    "gasolina_total_con_tasa_calculado": 40.6,
+    "diesel_total_con_tasa_calculado": 45.59,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Ceuta",
+    "gasolina_con_iva": 50.14,
+    "diesel_con_iva": 59.48,
+    "gasolina_total_con_tasa_calculado": 54.32,
+    "diesel_total_con_tasa_calculado": 63.66,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Comunidad Valenciana",
+    "gasolina_con_iva": 37.29,
+    "diesel_con_iva": 51.97,
+    "gasolina_total_con_tasa_calculado": 41.47,
+    "diesel_total_con_tasa_calculado": 56.15,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Extremadura (estaciones de la Administración)",
+    "gasolina_con_iva": 29.25,
+    "diesel_con_iva": 29.25,
+    "gasolina_total_con_tasa_calculado": 33.43,
+    "diesel_total_con_tasa_calculado": 33.43,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Extremadura (estaciones privadas)",
+    "gasolina_con_iva": 42.48,
+    "diesel_con_iva": 42.48,
+    "gasolina_total_con_tasa_calculado": 46.66,
+    "diesel_total_con_tasa_calculado": 46.66,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Galicia",
+    "gasolina_con_iva": 39.58,
+    "diesel_con_iva": 48.12,
+    "gasolina_total_con_tasa_calculado": 43.76,
+    "diesel_total_con_tasa_calculado": 52.3,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "La Rioja",
+    "gasolina_con_iva": 37.62,
+    "diesel_con_iva": 43.43,
+    "gasolina_total_con_tasa_calculado": 41.8,
+    "diesel_total_con_tasa_calculado": 47.61,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Comunidad de Madrid",
+    "gasolina_con_iva": 37.83,
+    "diesel_con_iva": 46.86,
+    "gasolina_total_con_tasa_calculado": 42.01,
+    "diesel_total_con_tasa_calculado": 51.04,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Melilla",
+    "gasolina_con_iva": 38.91,
+    "diesel_con_iva": 38.91,
+    "gasolina_total_con_tasa_calculado": 43.09,
+    "diesel_total_con_tasa_calculado": 43.09,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Murcia",
+    "gasolina_con_iva": 38.0,
+    "diesel_con_iva": 49.83,
+    "gasolina_total_con_tasa_calculado": 42.18,
+    "diesel_total_con_tasa_calculado": 54.01,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Navarra",
+    "gasolina_con_iva": 45.34,
+    "diesel_con_iva": 50.54,
+    "gasolina_total_con_tasa_calculado": 49.52,
+    "diesel_total_con_tasa_calculado": 54.72,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   },
+   {
+    "territorio": "Euskadi",
+    "gasolina_con_iva": 55.28,
+    "diesel_con_iva": 57.74,
+    "gasolina_total_con_tasa_calculado": 59.46,
+    "diesel_total_con_tasa_calculado": 61.92,
+    "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+    "fuente_nombre": "FACUA, Tarifas de ITV en 2026",
+    "fecha_fuente": "2026-09-24",
+    "confianza": "alta"
+   }
+  ],
+  "nota_tarifas": "IVA (o impuesto equivalente) incluido, tasa de Tráfico de 4,18 € no incluida. Gasolina = con catalizador. Madrid es media con ofertas a 16-09-2026.",
+  "media_estatal": {
+   "gasolina": 39.18,
+   "diesel": 46.09,
+   "motocicleta": 24.28,
+   "nota": "Sin Ceuta ni Melilla",
+   "fuente": "https://facua.org/es/tablas/ITV2026.pdf",
+   "fuente_nombre": "FACUA",
+   "fecha_fuente": "2026-09-24",
+   "confianza": "alta"
+  },
+  "tasa_trafico": {
+   "valor": 4.18,
+   "fuente": "https://www.motor16.com/las-ultimas-noticias/precio-itv-segun-comunidad/",
+   "fuente_nombre": "Motor16, citando FACUA",
+   "fecha_fuente": "2026-09",
+   "confianza": "media"
+  },
+  "electrico_media": {
+   "electrico": 40,
+   "gasolina_hibrido_glp": 44,
+   "diesel": 51,
+   "nota": "Medias OCU de octubre de 2025; no son comparables con las medias de FACUA",
+   "fuente": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/itv121125",
+   "fuente_nombre": "OCU, 200 estaciones",
+   "fecha_fuente": "2025-11-12",
+   "confianza": "alta"
+  },
+  "electrico_por_ccaa_sin_iva": [
+   {
+    "territorio": "Andalucía",
+    "valor_sin_iva": 20.6,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "Aragón",
+    "valor_sin_iva": 28.35,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "Castilla y León",
+    "valor_sin_iva": 13.14,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "Comunidad Valenciana",
+    "valor_sin_iva": 25.05,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "Navarra",
+    "valor_sin_iva": 31.09,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "País Vasco",
+    "valor_sin_iva": 37.64,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   },
+   {
+    "territorio": "Murcia",
+    "valor_sin_iva": 33.49,
+    "fuente": "https://www.motorpasion.com/industria/precio-itv-2025-espana-ccaa",
+    "fuente_nombre": "Motorpasión",
+    "fecha_fuente": "2026-08-07",
+    "confianza": "baja"
+   }
+  ],
+  "electrico_euskadi_2026_con_iva": {
+   "valor": 53.08,
+   "fuente": "https://talent24h.okdiario.com/facua-alerta-de-grandes-diferencias-en-la-itv-y-pasarla-puede-costar-hasta-38-euros-mas/",
+   "fuente_nombre": "OKDiario, citando la resolución vasca de tarifas 2026",
+   "fecha_fuente": "2026-09",
+   "confianza": "media"
+  },
+  "electrico_resto": "Donde no hay tarifa propia se aplica normalmente la de gasolina (Motorpasión)",
+  "periodicidad_turismos": {
+   "hasta_4_anos": "exento",
+   "mas_de_4_anos": "cada 2 años",
+   "mas_de_10_anos": "cada año",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+   "fuente_nombre": "BOE, RD 920/2017, art. 6",
+   "fecha_fuente": "consolidado, consultado 2026-12-26",
+   "confianza": "alta"
+  },
+  "multa_itv_caducada": {
+   "valor": 200,
+   "fuente": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/itv121125",
+   "fuente_nombre": "OCU",
+   "fecha_fuente": "2025-11-12",
+   "confianza": "alta"
+  }
+ },
+ "3_energia": {
+  "carburante_semanal": {
+   "gasolina_95": 1.428,
+   "diesel_a": 1.606,
+   "gasolina_95_exacto": 1.427885,
+   "diesel_a_exacto": 1.606167,
+   "media_ue_gasolina": 1.732,
+   "media_ue_diesel": 1.876,
+   "unidad": "€/l con impuestos",
+   "fuente": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+   "fuente_nombre": "Comisión Europea, Weekly Oil Bulletin (xlsx con impuestos)",
+   "fecha_fuente": "2026-12-24",
+   "confianza": "alta"
+  },
+  "carburante_diario": {
+   "gasolina_95": 1.432,
+   "diesel_a": 1.602,
+   "nota": "Media simple de unas 11.000 estaciones",
+   "fuente": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-23-de-diciembre-1432-euros-la-gasolina-y-1602-el-diesel.html",
+   "fuente_nombre": "Vozpópuli, con datos del Geoportal MITECO",
+   "fecha_fuente": "2026-12-23",
+   "confianza": "media"
+  },
+  "rebaja_fiscal": {
+   "vigencia": "1 al 31 de enero de 2027",
+   "rebaja_diesel_eur_l": 0.2,
+   "rebaja_gasolina_eur_l": 0.15,
+   "nota": "La rebaja de gasolina pasa a 15 céntimos en enero; el diésel mantiene 20. Sin norma posterior, los precios subirían en febrero de 2027.",
+   "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+   "fuente_nombre": "BOE, Real Decreto-ley 49/2026",
+   "fecha_fuente": "2026-12-22",
+   "confianza": "alta"
+  },
+  "rebaja_gasolina_diciembre": {
+   "valor_eur_l": 0.2,
+   "fuente": "https://www.motor16.com/lo-mas-compartido/precio-gasolina-octava-bajada/",
+   "fuente_nombre": "Motor16",
+   "fecha_fuente": "2026-12",
+   "confianza": "media"
+  },
+  "pvpc": {
+   "unidad": "€/kWh, término de energía con peajes y cargos",
+   "meses": [
+    {
+     "periodo": "2026-01",
+     "media_sin_impuestos": 0.1386,
+     "valle": 0.1065,
+     "llano": 0.1429,
+     "punta": 0.2196,
+     "media_con_impuestos_calc": 0.1763,
+     "valle_con_impuestos_calc": 0.1355,
+     "llano_con_impuestos_calc": 0.1817,
+     "punta_con_impuestos_calc": 0.2793
+    },
+    {
+     "periodo": "2026-02",
+     "media_sin_impuestos": 0.1173,
+     "valle": 0.0857,
+     "llano": 0.1096,
+     "punta": 0.1947,
+     "media_con_impuestos_calc": 0.1492,
+     "valle_con_impuestos_calc": 0.109,
+     "llano_con_impuestos_calc": 0.1394,
+     "punta_con_impuestos_calc": 0.2476
+    },
+    {
+     "periodo": "2026-03",
+     "media_sin_impuestos": 0.1379,
+     "valle": 0.1078,
+     "llano": 0.1267,
+     "punta": 0.2159,
+     "media_con_impuestos_calc": 0.1754,
+     "valle_con_impuestos_calc": 0.1371,
+     "llano_con_impuestos_calc": 0.1611,
+     "punta_con_impuestos_calc": 0.2746
+    },
+    {
+     "periodo": "2026-04",
+     "media_sin_impuestos": 0.1229,
+     "valle": 0.1045,
+     "llano": 0.1104,
+     "punta": 0.1776,
+     "media_con_impuestos_calc": 0.1563,
+     "valle_con_impuestos_calc": 0.1329,
+     "llano_con_impuestos_calc": 0.1404,
+     "punta_con_impuestos_calc": 0.2259
+    },
+    {
+     "periodo": "2026-05",
+     "media_sin_impuestos": 0.1213,
+     "valle": 0.1065,
+     "llano": 0.11,
+     "punta": 0.1716,
+     "media_con_impuestos_calc": 0.1543,
+     "valle_con_impuestos_calc": 0.1355,
+     "llano_con_impuestos_calc": 0.1399,
+     "punta_con_impuestos_calc": 0.2183
+    },
+    {
+     "periodo": "2026-06",
+     "media_sin_impuestos": 0.1293,
+     "valle": 0.1124,
+     "llano": 0.1148,
+     "punta": 0.1791,
+     "media_con_impuestos_calc": 0.1645,
+     "valle_con_impuestos_calc": 0.143,
+     "llano_con_impuestos_calc": 0.146,
+     "punta_con_impuestos_calc": 0.2278
+    },
+    {
+     "periodo": "2026-07",
+     "media_sin_impuestos": 0.1606,
+     "valle": 0.1427,
+     "llano": 0.1465,
+     "punta": 0.2112,
+     "media_con_impuestos_calc": 0.2043,
+     "valle_con_impuestos_calc": 0.1815,
+     "llano_con_impuestos_calc": 0.1863,
+     "punta_con_impuestos_calc": 0.2686
+    },
+    {
+     "periodo": "2026-08",
+     "media_sin_impuestos": 0.1665,
+     "valle": 0.156,
+     "llano": 0.1468,
+     "punta": 0.2114,
+     "media_con_impuestos_calc": 0.2118,
+     "valle_con_impuestos_calc": 0.1984,
+     "llano_con_impuestos_calc": 0.1867,
+     "punta_con_impuestos_calc": 0.2689
+    },
+    {
+     "periodo": "2026-09",
+     "media_sin_impuestos": 0.184,
+     "valle": 0.1698,
+     "llano": 0.1613,
+     "punta": 0.2362,
+     "media_con_impuestos_calc": 0.234,
+     "valle_con_impuestos_calc": 0.216,
+     "llano_con_impuestos_calc": 0.2052,
+     "punta_con_impuestos_calc": 0.3004
+    },
+    {
+     "periodo": "2026-10",
+     "media_sin_impuestos": 0.1992,
+     "valle": 0.1779,
+     "llano": 0.1867,
+     "punta": 0.2636,
+     "media_con_impuestos_calc": 0.2534,
+     "valle_con_impuestos_calc": 0.2263,
+     "llano_con_impuestos_calc": 0.2375,
+     "punta_con_impuestos_calc": 0.3353
+    },
+    {
+     "periodo": "2026-11",
+     "media_sin_impuestos": 0.2109,
+     "valle": 0.1796,
+     "llano": 0.2122,
+     "punta": 0.281,
+     "media_con_impuestos_calc": 0.2682,
+     "valle_con_impuestos_calc": 0.2284,
+     "llano_con_impuestos_calc": 0.2699,
+     "punta_con_impuestos_calc": 0.3574
+    },
+    {
+     "periodo": "2026-12 (días 1-25)",
+     "media_sin_impuestos": 0.2211,
+     "valle": 0.1824,
+     "llano": 0.2311,
+     "punta": 0.3046,
+     "media_con_impuestos_calc": 0.2812,
+     "valle_con_impuestos_calc": 0.232,
+     "llano_con_impuestos_calc": 0.2939,
+     "punta_con_impuestos_calc": 0.3874
+    },
+    {
+     "periodo": "2026 (1 ene - 25 dic)",
+     "media_sin_impuestos": 0.1584,
+     "valle": 0.1355,
+     "llano": 0.1487,
+     "punta": 0.221,
+     "media_con_impuestos_calc": 0.2015,
+     "valle_con_impuestos_calc": 0.1723,
+     "llano_con_impuestos_calc": 0.1891,
+     "punta_con_impuestos_calc": 0.2811
+    }
+   ],
+   "nota": "Medias simples (no ponderadas por consumo) calculadas aquí a partir de los precios horarios. Valle: 0-8 h laborables, fines de semana y festivos nacionales. Con impuestos = x1,0511269632 (impuesto eléctrico) x1,21 (IVA). No incluye potencia ni alquiler de contador. El tipo del 5,11% y el 21% se aplican a todo el año como simplificación: hubo rebajas fiscales temporales en 2026.",
+   "fuente": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real",
+   "fuente_nombre": "Red Eléctrica (API REData), PVPC horario peninsular",
+   "fecha_fuente": "2026-12-25",
+   "confianza": "media"
+  },
+  "impuesto_electricidad": {
+   "valor_pct": 5.11269632,
+   "periodo": "noviembre y diciembre de 2026",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/impuestos-especiales-medioambientales/impuesto-especial-sobre-electricidad/medidas-tributarias-combatir-crisis-energetica-electricidad.html",
+   "fuente_nombre": "Agencia Tributaria",
+   "fecha_fuente": "2026-11-25",
+   "confianza": "alta"
+  },
+  "iva_electricidad": {
+   "valor_pct": 21,
+   "periodo": "diciembre de 2026",
+   "fuente": "https://roams.es/actualidad/energia/iva-luz-gas-seguira-21-diciembre-suben-11-1-5-3-anual-menos-15/",
+   "fuente_nombre": "Roams",
+   "fecha_fuente": "2026-11",
+   "confianza": "media"
+  },
+  "carga_publica": {
+   "rapida_menos_150kw_mediana": 0.48,
+   "ultrarrapida_150kw_o_mas_mediana": 0.6,
+   "areas_servicio_mediana": 0.55,
+   "ejemplos": {
+    "Fastned": 0.59,
+    "Ionity directa": 0.69,
+    "Iberdrola 61-200 kW": 0.6,
+    "Iberdrola 201-400 kW": 0.67,
+    "Ionity con suscripción, desde": 0.37
+   },
+   "nota": "Segunda fuente coincidente: https://www.motor16.com/noticias/precio-recarga-coche-electrico-francia/ (precios a 11-12-2026, 5.075 cargadores)",
+   "fuente": "https://www.hibridosyelectricos.com/coches/cuanto-cuesta-recargar-un-coche-electrico-a-mas-de-100-kw-en-espana-el-precio-de-ahorrar-tiempo-en-carretera_91209_102.html",
+   "fuente_nombre": "Híbridos y Eléctricos, barómetro Kargit",
+   "fecha_fuente": "2026-12",
+   "confianza": "media"
+  },
+  "instalacion_wallbox": {
+   "rango_eur": [
+    900,
+    2000
+   ],
+   "fuente": "https://www.motor.es/noticias/coche-electrico-ahorro-euros-100000-kilometros-gasolina-2026115912.html",
+   "fuente_nombre": "Motor.es, citando Ritest",
+   "fecha_fuente": "2026-08-20",
+   "confianza": "baja"
+  }
+ },
+ "4_consumos_reales": {
+  "gasolina": {
+   "real_l_100km": 7.89,
+   "wltp_l_100km": 6.38,
+   "diferencia_pct": 23.7,
+   "nota": "Coches nuevos de 2021 en la UE. Incluye híbridos no enchufables de gasolina",
+   "fuente": "https://climate.ec.europa.eu/document/download/5b8549e4-9218-4b55-9429-ae609aca84bc_en",
+   "fuente_nombre": "Comisión Europea SWD(2024) 59, datos OBFCM, tabla 11",
+   "fecha_fuente": "2024-03-18",
+   "confianza": "alta"
+  },
+  "diesel": {
+   "real_l_100km": 6.88,
+   "wltp_l_100km": 5.82,
+   "diferencia_pct": 18.1,
+   "fuente": "https://climate.ec.europa.eu/document/download/5b8549e4-9218-4b55-9429-ae609aca84bc_en",
+   "fuente_nombre": "Comisión Europea SWD(2024) 59, tabla 11",
+   "fecha_fuente": "2024-03-18",
+   "confianza": "alta"
+  },
+  "hibrido_enchufable": {
+   "real_l_100km_gasolina": 5.97,
+   "wltp_l_100km_gasolina": 1.76,
+   "real_l_100km_diesel": 5.83,
+   "electricidad_kwh_100km": null,
+   "nota": "Depende de cuánto se cargue. Hay consumo eléctrico adicional que no se extrajo",
+   "fuente": "https://climate.ec.europa.eu/document/download/5b8549e4-9218-4b55-9429-ae609aca84bc_en",
+   "fuente_nombre": "Comisión Europea SWD(2024) 59, tabla 11",
+   "fecha_fuente": "2024-03-18",
+   "confianza": "alta"
+  },
+  "hibrido_no_enchufable": {
+   "media_oficial": null,
+   "pruebas_l_100km": {
+    "Renault Clio E-Tech 160": 3.75,
+    "Toyota Aygo X Hybrid": 3.75,
+    "Dacia Jogger hybrid 155": 4.0,
+    "Honda Civic i-MMD": 4.3,
+    "Jaecoo 5 SHS-H": 4.7,
+    "Toyota Corolla Cross 2.0 AWD-i": 5.25
+   },
+   "nota": "No hay media oficial separada para HEV: la UE no los distingue de los de combustión. Son pruebas de seis modelos con conducción eficiente, no media de parque.",
+   "fuente": "https://es.motor1.com/reviews/800146/resultados-prueba-consumo-coches-combustibles-2026/",
+   "fuente_nombre": "Motor1, ruta Roma-Forlì de 360 km",
+   "fecha_fuente": "2026-07-01",
+   "confianza": "baja"
+  },
+  "electrico": {
+   "real_kwh_100km": 21,
+   "desviacion": 4,
+   "homologado_kwh_100km": 19,
+   "nota": "Media de modelos (incluye furgonetas ligeras), no ponderada por ventas",
+   "fuente": "https://www.mdpi.com/2071-1050/16/17/7529",
+   "fuente_nombre": "Sustainability 16(17) 7529, 342 modelos (EV Database y Spritmonitor)",
+   "fecha_fuente": "2024-08-30",
+   "confianza": "media"
+  },
+  "electrico_ocu": {
+   "kwh_100km": 18,
+   "gasolina_equivalente_l_100km": 7.5,
+   "fuente": "https://www.motor.es/noticias/coche-electrico-ahorro-euros-100000-kilometros-gasolina-2026115912.html",
+   "fuente_nombre": "Motor.es, supuesto de OCU",
+   "fecha_fuente": "2026-08-20",
+   "confianza": "media"
+  },
+  "brecha_reciente": {
+   "combustion_incl_hibridos_2023_pct": 19,
+   "enchufables_2023_pct": 401,
+   "fuente": "https://theicct.org/wp-content/uploads/2026/06/ID-627-%E2%80%93-Real-world-CO2-values_report_final.pdf",
+   "fuente_nombre": "ICCT, 8 millones de coches OBFCM",
+   "fecha_fuente": "2026-06",
+   "confianza": "alta"
+  }
+ },
+ "5_mantenimiento": {
+  "gasto_anual_hogar_taller": {
+   "valor_2025": 754.87,
+   "valor_2021": 563.46,
+   "nota": "Por hogar, no por coche",
+   "fuente": "https://www.hibridosyelectricos.com/coches/factura-taller-mecanico-no-deja-crecer-espanoles-gastan-34-mas-en-mantener-su-coche-hace-cinco-anos_89978_102.html",
+   "fuente_nombre": "Híbridos y Eléctricos, CONEPA con datos INE (EPF)",
+   "fecha_fuente": "2026-10-19",
+   "confianza": "media"
+  },
+  "revision_anual": {
+   "taller_oficial_media": 249,
+   "multimarca_media": 200,
+   "mas_cara": {
+    "Mercedes-Benz": 490,
+    "Audi": 377,
+    "Lexus": 338
+   },
+   "mas_barata": {
+    "Hyundai": 160,
+    "Renault y Volkswagen, aprox.": 180
+   },
+   "fuente": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/tallerescoches280426",
+   "fuente_nombre": "OCU",
+   "fecha_fuente": "2026-04-28",
+   "confianza": "alta"
+  },
+  "revision_electrico_vs_combustion": {
+   "electrico": 140,
+   "combustion": 250,
+   "fuente": "https://www.motor.es/noticias/coche-electrico-ahorro-euros-100000-kilometros-gasolina-2026115912.html",
+   "fuente_nombre": "Motor.es, citando OCU",
+   "fecha_fuente": "2026-08-20",
+   "confianza": "media"
+  },
+  "hora_taller_sin_iva": {
+   "oficial_anunciada": 70.9,
+   "oficial_aplicada": 64.0,
+   "independiente_sin_red_anunciada": 42.9,
+   "independiente_sin_red_aplicada": 41.8,
+   "independiente_en_red_anunciada": 44.9,
+   "independiente_en_red_aplicada": 42.9,
+   "rapidos_autocentros_aplicada": 48.1,
+   "chapa_anunciada": 43.6,
+   "chapa_aplicada": 38.8,
+   "nota": "Que las cifras van sin IVA lo indica cocheconomia.es/precio-hora-taller, no Infotaller",
+   "fuente": "https://www.infotaller.tv/reparacion/la-doble-tarifa-de-la-mano-de-obra-en-los-talleres-espanoles-lo-que-dicen-cobrar-vs-lo-que-realmente-ingresan.html",
+   "fuente_nombre": "Infotaller, 4ª Diagnosis de la posventa (Ganvam-GiPA)",
+   "fecha_fuente": "2026-06",
+   "confianza": "media"
+  },
+  "hora_taller_enchufables": {
+   "oficial_mas_de": 75,
+   "independiente": 47,
+   "fuente": "https://www.hibridosyelectricos.com/coches/coche-electrico-tenia-ser-mas-barato-mantener-algunos-talleres-oficiales-han-encontrado-forma-borrar-esa-ventaja-factura_90293_102.html",
+   "fuente_nombre": "Híbridos y Eléctricos, Ganvam-GiPA",
+   "fecha_fuente": "2026-11-05",
+   "confianza": "media"
+  },
+  "neumaticos_juego_4": {
+   "media": 470,
+   "minimo_provincial": 281,
+   "maximo_provincial": 692,
+   "nota": "Artículo sin fecha visible",
+   "fuente": "https://www.autofacil.es/provincia-espanola-cara-cambiar-neumaticos-coche/",
+   "fuente_nombre": "Autofácil, estudio Tallerator",
+   "fecha_fuente": null,
+   "confianza": "baja"
+  },
+  "neumaticos_duracion_km": {
+   "valor": 43390,
+   "fuente": "https://www.ocu.org/coches/neumaticos/noticias/los-mejores-y-los-peores-neumaticos575784",
+   "fuente_nombre": "OCU",
+   "fecha_fuente": null,
+   "confianza": "media"
+  },
+  "encarecimiento": {
+   "mantenimiento_desde_2020_pct": 27,
+   "neumaticos_pct": 25,
+   "seguro_pct": 28,
+   "fuente": "https://www.motor16.com/las-ultimas-noticias/coste-mantenimiento-coche-2/",
+   "fuente_nombre": "Motor16, Arval Mobility Observatory",
+   "fecha_fuente": "2026-11-05",
+   "confianza": "media"
+  }
+ },
+ "6_impuestos_y_tasas": {
+  "impuesto_matriculacion": {
+   "tramos": [
+    {
+     "co2": "hasta 120 g/km, y eléctricos",
+     "peninsula_baleares": 0,
+     "canarias": 0,
+     "ceuta_melilla": 0
+    },
+    {
+     "co2": "más de 120 y menos de 160 g/km",
+     "peninsula_baleares": 4.75,
+     "canarias": 3.75,
+     "ceuta_melilla": 0
+    },
+    {
+     "co2": "de 160 a menos de 200 g/km",
+     "peninsula_baleares": 9.75,
+     "canarias": 8.75,
+     "ceuta_melilla": 0
+    },
+    {
+     "co2": "200 g/km o más, o sin acreditar",
+     "peninsula_baleares": 14.75,
+     "canarias": 13.75,
+     "ceuta_melilla": 0
+    }
+   ],
+   "unidad": "%",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28741",
+   "fuente_nombre": "BOE, Ley 38/1992 de Impuestos Especiales, art. 70",
+   "fecha_fuente": "consolidado, consultado 2026-12-26",
+   "confianza": "alta"
+  },
+  "tipo_autonomico_tramo_alto": {
+   "tipos_pct": {
+    "Andalucía": 16.9,
+    "Asturias": 16,
+    "Cataluña": 16,
+    "Comunidad Valenciana": 16,
+    "Baleares": 16,
+    "Murcia": 15.9,
+    "Cantabria": 15,
+    "Canarias": 13.75,
+    "Ceuta y Melilla": 0,
+    "resto régimen común": 14.75,
+    "Navarra": null,
+    "País Vasco": null
+   },
+   "nota": "Solo tramo de 200 g/km o más. No se comprobó si alguna comunidad modifica el tramo 160-199",
+   "fuente": "https://guiafiscal.es/actualidad/mapa-impuesto-matriculacion-2026/",
+   "fuente_nombre": "Guía Fiscal, con textos refundidos autonómicos",
+   "fecha_fuente": "2026-09-07",
+   "confianza": "media"
+  },
+  "tasas_dgt_2026": {
+   "matriculacion_1_1": 99.77,
+   "transferencia_1_5": 55.7,
+   "ciclomotor_1_2": 27.85,
+   "duplicado_4_4": 20.81,
+   "fuente": "https://www.race.es/pago-tasas-dgt",
+   "fuente_nombre": "RACE",
+   "fecha_fuente": "2026-02-18",
+   "confianza": "media"
+  },
+  "itp_turismo_usado_2026": [
+   {
+    "territorio": "Andalucía",
+    "tipo_general_pct": 4,
+    "excepciones": "8% turismos de más de 15 CVF; 1% cero emisiones",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Aragón",
+    "tipo_general_pct": 4,
+    "excepciones": "Más de 10 años: 0 € hasta 1.000 cc, 20 € hasta 1.500 cc, 30 € hasta 2.000 cc",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Asturias",
+    "tipo_general_pct": 4,
+    "excepciones": "8% más de 15 CVF",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Baleares",
+    "tipo_general_pct": 4,
+    "excepciones": "8% más de 15 CVF; 0% CERO; 2% ECO. Norma con más de una lectura según Tasómetro",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Canarias",
+    "tipo_general_pct": 5.5,
+    "excepciones": "Más de 10 años: 40 € hasta 1.000 cc, 70 € hasta 1.500 cc, 115 € hasta 2.000 cc",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Cantabria",
+    "tipo_general_pct": 6,
+    "excepciones": "Más de 10 años: 45, 60 o 90 € según cilindrada (menos de 2.000 cc). Discrepancia: cuota fija o mínimo",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Castilla-La Mancha",
+    "tipo_general_pct": 6,
+    "excepciones": null,
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Castilla y León",
+    "tipo_general_pct": 5,
+    "excepciones": "8% más de 15 CVF",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Cataluña",
+    "tipo_general_pct": 5,
+    "excepciones": "0% CERO; sin pago con 10 años o más si el valor BOE inicial es inferior a 40.000 €",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Ceuta",
+    "tipo_general_pct": 4,
+    "excepciones": "Bonificación del 50% a residentes",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Comunidad Valenciana",
+    "tipo_general_pct": 6,
+    "excepciones": "8% hasta 12 años con más de 2.000 cc o valor desde 20.000 €; valor inferior a 20.000 €: 5-12 años 120/180/280 €, más de 12 años 40/60/140 € (hasta 1.500 cc / hasta 2.000 cc / más)",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Extremadura",
+    "tipo_general_pct": 6,
+    "excepciones": "4% comerciales ligeros afectos a actividad",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Galicia",
+    "tipo_general_pct": 3,
+    "excepciones": "0% CERO; 15 años o más: 22 € hasta 1.199 cc, 38 € de 1.200 a 1.599 cc",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "La Rioja",
+    "tipo_general_pct": 4,
+    "excepciones": null,
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Madrid",
+    "tipo_general_pct": 4,
+    "excepciones": null,
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Melilla",
+    "tipo_general_pct": 4,
+    "excepciones": "Bonificación del 50% a residentes",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Murcia",
+    "tipo_general_pct": 4,
+    "excepciones": "Más de 12 años: 0/30/50/75 € según cilindrada",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "Navarra",
+    "tipo_general_pct": 4,
+    "excepciones": "Exentos más de 10 años y base inferior a 40.000 €, según Gestioon; Tasómetro indica 4% para todos",
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   },
+   {
+    "territorio": "País Vasco",
+    "tipo_general_pct": 4,
+    "excepciones": null,
+    "fuente_contraste": "https://tasometro.com/itp/",
+    "fuente": "https://gestioon.com/tramites-vehiculos/como-calcular-itp-vehiculo/",
+    "fuente_nombre": "Gestioon (contrastado con Tasómetro)",
+    "fecha_fuente": "2026-12-12",
+    "confianza": "media"
+   }
+  ],
+  "itp_base": "Mayor entre el precio pagado y el valor de Hacienda (tabla BOE x % por antigüedad). Se paga donde reside el comprador. Si vende una empresa hay IVA y no ITP.",
+  "gestoria_transferencia": {
+   "rango_eur": [
+    100,
+    200
+   ],
+   "desde_online_con_iva": 72.6,
+   "fuente_desde": "https://gestoria247.com/blog/cuanto-cuesta-cambiar-titularidad-coche-2026",
+   "fuente": "https://www.race.es/cuanto-cuesta-cambiar-nombre-coche",
+   "fuente_nombre": "RACE",
+   "fecha_fuente": null,
+   "confianza": "media"
+  },
+  "gestoria_matriculacion": {
+   "rango_eur": [
+    100,
+    300
+   ],
+   "nota": "Dato referido a coche importado; en coche nuevo suele gestionarlo el concesionario",
+   "fuente": "https://www.race.es/cuanto-cuesta-matricular-coche",
+   "fuente_nombre": "RACE",
+   "fecha_fuente": null,
+   "confianza": "media"
+  }
+ },
+ "7_depreciacion": {
+  "tabla_hacienda_2026": {
+   "vigencia": "2026",
+   "turismos": [
+    {
+     "anos": "hasta 1 año",
+     "porcentaje": 100
+    },
+    {
+     "anos": "más de 1 hasta 2",
+     "porcentaje": 84
+    },
+    {
+     "anos": "más de 2 hasta 3",
+     "porcentaje": 67
+    },
+    {
+     "anos": "más de 3 hasta 4",
+     "porcentaje": 56
+    },
+    {
+     "anos": "más de 4 hasta 5",
+     "porcentaje": 47
+    },
+    {
+     "anos": "más de 5 hasta 6",
+     "porcentaje": 39
+    },
+    {
+     "anos": "más de 6 hasta 7",
+     "porcentaje": 34
+    },
+    {
+     "anos": "más de 7 hasta 8",
+     "porcentaje": 28
+    },
+    {
+     "anos": "más de 8 hasta 9",
+     "porcentaje": 24
+    },
+    {
+     "anos": "más de 9 hasta 10",
+     "porcentaje": 19
+    },
+    {
+     "anos": "más de 10 hasta 11",
+     "porcentaje": 17
+    },
+    {
+     "anos": "más de 11 hasta 12",
+     "porcentaje": 13
+    },
+    {
+     "anos": "más de 12",
+     "porcentaje": 10
+    }
+   ],
+   "autocaravanas_campers": [
+    {
+     "anos": "hasta 1 año",
+     "porcentaje": 100
+    },
+    {
+     "anos": "más de 1 hasta 2",
+     "porcentaje": 87
+    },
+    {
+     "anos": "más de 2 hasta 3",
+     "porcentaje": 77
+    },
+    {
+     "anos": "más de 3 hasta 4",
+     "porcentaje": 71
+    },
+    {
+     "anos": "más de 4 hasta 5",
+     "porcentaje": 65
+    },
+    {
+     "anos": "más de 5 hasta 6",
+     "porcentaje": 59
+    },
+    {
+     "anos": "más de 6 hasta 7",
+     "porcentaje": 53
+    },
+    {
+     "anos": "más de 7 hasta 8",
+     "porcentaje": 48
+    },
+    {
+     "anos": "más de 8 hasta 9",
+     "porcentaje": 43
+    },
+    {
+     "anos": "más de 9 hasta 10",
+     "porcentaje": 38
+    },
+    {
+     "anos": "más de 10 hasta 11",
+     "porcentaje": 33
+    },
+    {
+     "anos": "más de 11 hasta 12",
+     "porcentaje": 29
+    },
+    {
+     "anos": "más de 12 hasta 13",
+     "porcentaje": 25
+    },
+    {
+     "anos": "más de 13 hasta 14",
+     "porcentaje": 22
+    },
+    {
+     "anos": "más de 14 hasta 15",
+     "porcentaje": 19
+    },
+    {
+     "anos": "más de 15 hasta 16",
+     "porcentaje": 16
+    },
+    {
+     "anos": "más de 16 hasta 17",
+     "porcentaje": 14
+    },
+    {
+     "anos": "más de 17 hasta 18",
+     "porcentaje": 12
+    },
+    {
+     "anos": "más de 18",
+     "porcentaje": 10
+    }
+   ],
+   "nota": "Valor fiscal, no de mercado. La orden prevé además una reducción al 70% del resultado para coches que hayan sido más de seis meses taxi, autoescuela o alquiler sin conductor.",
+   "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26357",
+   "fuente_nombre": "BOE, Orden HAC/1501/2025, anexo IV",
+   "fecha_fuente": "2025-12-23",
+   "confianza": "alta"
+  },
+  "tabla_hacienda_2027": {
+   "valor": null,
+   "fuente": null,
+   "fuente_nombre": null,
+   "fecha_fuente": null,
+   "confianza": null,
+   "nota": "No aparece en los sumarios del BOE del 14 al 26 de diciembre de 2026 (buscados por título)"
+  },
+  "valor_residual_3_anos": {
+   "conserva_pct": {
+    "hibrido_no_enchufable": 68,
+    "gasolina": 60.2,
+    "hibrido_enchufable": 59.4,
+    "diesel": 58.3,
+    "electrico": 48
+   },
+   "nota": "Datos de cierre de 2025. Gasolina a unos 60.000 km y diésel a unos 90.000 km (hibridosyelectricos.com, 2026-03-25)",
+   "fuente": "https://www.infobae.com/tecno/2026/02/26/por-que-los-hibridos-no-enchufables-son-ahora-tendencia-de-segunda-mano/",
+   "fuente_nombre": "Infobae, índice Ganvam-DAT",
+   "fecha_fuente": "2026-02-26",
+   "confianza": "media"
+  },
+  "valor_residual_3_anos_anterior": {
+   "conserva_pct": {
+    "hibrido_no_enchufable": 70.8,
+    "gasolina": 67,
+    "diesel": 65,
+    "hibrido_enchufable": 61,
+    "electrico": 50
+   },
+   "fuente": "https://noticias.coches.com/informes/hibridos-menos-se-deprecian-y-electricos-mas/548544",
+   "fuente_nombre": "coches.com, Ganvam",
+   "fecha_fuente": "2025-05-13",
+   "confianza": "media"
+  },
+  "depreciacion_anual_media": {
+   "valor_pct": 9.28,
+   "eur_ano": 2737,
+   "nota": "Usa datos de CarEdge (EE. UU.) ponderados por marcas en España",
+   "fuente": "https://www.carwow.es/editorial/contenido-carwow/estudios-mercado-investigacion-coches/coste-coche-parado-espana-depreciacion",
+   "fuente_nombre": "Carwow",
+   "fecha_fuente": "2026-04-13",
+   "confianza": "baja"
+  },
+  "curva_anual_por_motorizacion": null
+ },
+ "8_garaje_y_gasto_total": {
+  "garaje_alquiler_medio_mes": {
+   "espana": 74.95,
+   "ccaa": {
+    "Baleares": 101.4,
+    "Cantabria": 92.18,
+    "País Vasco": 88.0,
+    "Madrid": 80.66,
+    "Cataluña": 80.66,
+    "Castilla y León": 60.5,
+    "Extremadura": 60.09,
+    "Navarra": 59.17,
+    "Castilla-La Mancha": 59.09
+   },
+   "periodo": "2025",
+   "fuente": "https://theobjective.com/economia/2026-02-23/precio-medio-garajes-alquiler-fotocasa/",
+   "fuente_nombre": "The Objective, Índice Fotocasa",
+   "fecha_fuente": "2026-02-23",
+   "confianza": "media"
+  },
+  "garaje_andalucia_mes": {
+   "andalucia": 73.17,
+   "ciudades": {
+    "Málaga": 83.44,
+    "Marbella": 102,
+    "Sevilla": 79,
+    "Granada": 75,
+    "Huelva": 75,
+    "Almería": 75,
+    "Córdoba": 74
+   },
+   "fuente": "https://www.elespanol.com/malaga/economia/20260224/malaga-alquiler-plazas-garaje-caro-toda-andalucia-euros-mes/1003744142320_0.html",
+   "fuente_nombre": "El Español, Fotocasa",
+   "fecha_fuente": "2026-02-24",
+   "confianza": "media"
+  },
+  "garaje_madrid_barcelona_mes": {
+   "ciudades": {
+    "Barcelona": 106,
+    "Madrid": 89
+   },
+   "nota": "Dato antiguo (2023); no se encontró media de ciudad de 2026",
+   "fuente": "https://www.cronista.com/espana/economia-finanzas/invertir-en-garajes-cuanto-aumento-la-rentabilidad-de-los-estacionamientos-en-las-principales-ciudades",
+   "fuente_nombre": "El Cronista, pisos.com",
+   "fecha_fuente": "2023-03-20",
+   "confianza": "baja"
+  },
+  "estudios_gasto_total_anual": [
+   {
+    "rango_eur": [
+     2000,
+     3500
+    ],
+    "incluye": "combustión, 15.000 km, sin financiación ni depreciación",
+    "fuente": "https://www.race.es/cuanto-cuesta-mantener-coche",
+    "fuente_nombre": "RACE",
+    "fecha_fuente": "2026-05-12",
+    "confianza": "media"
+   },
+   {
+    "total": 4079.17,
+    "desglose": {
+     "depreciación": 2737,
+     "mantenimiento": 667,
+     "seguro": 500,
+     "IVTM": 125.99,
+     "ITV": 48.59
+    },
+    "incluye": "coche parado: sin combustible",
+    "fuente": "https://www.carwow.es/editorial/contenido-carwow/estudios-mercado-investigacion-coches/coste-coche-parado-espana-depreciacion",
+    "fuente_nombre": "Carwow",
+    "fecha_fuente": "2026-04-13",
+    "confianza": "baja"
+   },
+   {
+    "total": 3850.75,
+    "desglose": {
+     "financiación": 1962.58,
+     "combustible gasolina": 1145.03,
+     "combustible diésel": 1068.15,
+     "seguro": 478.12,
+     "neumáticos": 200,
+     "IVTM": 57.87,
+     "ITV": 19.03
+    },
+    "incluye": "con financiación, sin depreciación",
+    "fuente": "https://noticias.coches.com/noticias-motor/gastos-coche-ano/542890",
+    "fuente_nombre": "Roams, vía coches.com",
+    "fecha_fuente": "2025-02-19",
+    "confianza": "media"
+   },
+   {
+    "minimo_mes": 200,
+    "fuente": "https://www.motor16.com/las-ultimas-noticias/coste-mantener-coche-200-euros-mes/",
+    "fuente_nombre": "Amovens, vía Motor16",
+    "fecha_fuente": "2026-08-05",
+    "confianza": "baja"
+   },
+   {
+    "total_11_anos": {
+     "eléctrico": 56000,
+     "gasolina": 65000
+    },
+    "km_ano": 14500,
+    "eur_km_calculado_medio": {
+     "eléctrico": 0.35,
+     "gasolina": 0.41
+    },
+    "incluye": "coste total con compra",
+    "fuente": "https://www.motor16.com/las-ultimas-noticias/ahorro-coche-electrico-ocu-tco-flota",
+    "fuente_nombre": "OCU, vía Motor16",
+    "fecha_fuente": "2026-11-13",
+    "confianza": "media"
+   }
+  ]
+ },
+ "9_zbe_etiquetas_v16": {
+  "etiquetas_dgt": {
+   "cero": "BEV, REEV, PHEV con 40 km o más de autonomía, pila de combustible",
+   "eco": "PHEV con menos de 40 km, HEV, GNC, GNL, GLP (cumpliendo criterios de C)",
+   "c": "Gasolina desde enero de 2006, diésel desde septiembre de 2015",
+   "b": "Gasolina desde enero de 2001, diésel desde 2006",
+   "sin_etiqueta": "El resto",
+   "precio_distintivo": 5,
+   "fuente": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
+   "fuente_nombre": "DGT",
+   "fecha_fuente": "consultado 2026-12-26",
+   "confianza": "alta"
+  },
+  "multa_zbe": {
+   "valor": 200,
+   "pronto_pago": 100,
+   "fuente": "https://www.democrata.es/actualidad/coches-sin-etiqueta-podran-circular-por-madrid-en-2027-cuales-tendran-prohibido-acceso/amp/",
+   "fuente_nombre": "Demócrata",
+   "fecha_fuente": "2026-12-08",
+   "confianza": "alta"
+  },
+  "madrid": {
+   "sin_etiqueta_no_domiciliado": "Turismos: prohibido circular en toda la ZBE (todo el municipio)",
+   "sin_etiqueta_domiciliado": "Permitido si está de alta en el IVTM de Madrid desde el 1-1-2022 sin interrupción, mientras se cumplan los límites de NO2; no en episodios de contaminación. Si se incumple, la prohibición llega seis meses después de publicarse el acuerdo.",
+   "especial_proteccion": "Distrito Centro y Plaza Elíptica mantienen restricciones propias",
+   "cambio_1_enero_2027": "Ninguno encontrado",
+   "fuente": "https://www.democrata.es/actualidad/coches-sin-etiqueta-podran-circular-por-madrid-en-2027-cuales-tendran-prohibido-acceso/amp/",
+   "fuente_nombre": "Demócrata, sobre la Ordenanza de Movilidad Sostenible modificada en marzo de 2026",
+   "fecha_fuente": "2026-12-08",
+   "confianza": "media"
+  },
+  "madrid_etiqueta_b": {
+   "estado": "Circula sin restricción general en 2026; en Distrito Centro solo en supuestos concretos (aparcamiento, residente, autorización)",
+   "fuente": "https://www.eldiario.es/motor/etiqueta-b-entra-nueva-fase-cambia-2026-ley-movilidad-zbe-madrid-barcelona_1_12946843.html",
+   "fuente_nombre": "elDiario.es",
+   "fecha_fuente": null,
+   "confianza": "media"
+  },
+  "barcelona_sin_etiqueta": {
+   "estado": "Prohibición permanente desde 2020 en la ZBE Rondas para turismos sin distintivo",
+   "horario": "Laborables de 7:00 a 20:00",
+   "fuente": "https://www.zbe.barcelona/es/zones-baixes-emissions/la-zbe.html",
+   "fuente_nombre": "AMB",
+   "fecha_fuente": "consultado 2026-12-26",
+   "confianza": "alta"
+  },
+  "barcelona_etiqueta_b": {
+   "estado_2026_2027": "Restringida solo en episodios de alta contaminación desde el 1-1-2026",
+   "estado_2028": "Prohibición permanente desde el 1-1-2028",
+   "nota": "RACE añade restricción a diésel Euro 4 fuera de episodios; otras fuentes no lo recogen. La ZBE estuvo suspendida casi dos meses a inicios de 2026 y se reactivó (https://beteve.cat/zbe-barcelona/).",
+   "fuente": "https://www.race.es/etiqueta-b-barcelona",
+   "fuente_nombre": "RACE",
+   "fecha_fuente": "2026-02",
+   "confianza": "media"
+  },
+  "otras_ciudades_2027": {
+   "cambios": {
+    "Palma": "Etiqueta B fuera desde el 1-1-2027",
+    "La Línea": "Etiqueta B fuera desde el 1-1-2027",
+    "Vigo": "Sanciones desde el 10-9-2027 a vehículos sin etiqueta",
+    "Logroño": "ZBE en el segundo semestre de 2027, con avisos seis meses",
+    "Málaga": "Multas paradas desde octubre de 2026 por sentencia"
+   },
+   "fuente": "https://www.thelocal.es/20261214/zbe-the-changes-to-low-emission-zones-in-spain-in-2027",
+   "fuente_nombre": "The Local Spain",
+   "fecha_fuente": "2026-12-14",
+   "confianza": "media"
+  },
+  "v16": {
+   "obligatoria_desde": "2026-01-01",
+   "multa_no_llevarla": 80,
+   "conectividad_incluida_anos": 12,
+   "motos": "No obligatoria",
+   "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/251125-obligacion-baliza-v16-carretera.aspx",
+   "fuente_nombre": "La Moncloa / Ministerio del Interior",
+   "fecha_fuente": "2025-11-25",
+   "confianza": "alta"
+  },
+  "v16_precio": {
+   "pvp_ejemplo": 54.95,
+   "precio_con_cupon": 34.95,
+   "rango_medio_mercado": null,
+   "nota": "Precio de un modelo ofertado por OCU, no media de mercado",
+   "fuente": "https://www.ocu.org/coches/coches/noticias/baliza-v16",
+   "fuente_nombre": "OCU",
+   "fecha_fuente": "2026",
+   "confianza": "media"
+  }
+ },
+ "dudas": [
+  "Orden de Hacienda 2027: no localizada en el BOE hasta el 26-12-2026. La de 2025 salió el 23 de diciembre; revisar en los próximos días.",
+  "IVTM: importes y bonificaciones proceden de Guía Fiscal, no de cada ordenanza. Los cuatro importes que da AEA (Madrid, Barcelona, San Sebastián, Tenerife) coinciden. AEA habla de 8 y de 7 capitales en el máximo legal dentro del mismo informe.",
+  "IVTM 2027: el recibo se devenga el 1 de enero y las ordenanzas de 2027 no se han revisado.",
+  "ITV: la tabla de Motorpasión (sin IVA) parece usar tarifas de 2025 en varias comunidades: con IVA queda en torno a un 3% por debajo de FACUA 2026. Usar FACUA. Los precios de eléctricos salen de Motorpasión y son poco fiables (Euskadi: 37,64 sin IVA frente a 53,08 con IVA en la resolución de 2026).",
+  "Rebaja de carburantes en diciembre: Forbes y el calendario inicial hablan de 6 céntimos, pero el BOE (RDL 49/2026) dice que en diciembre el gasóleo tenía 20. Prevalece el BOE.",
+  "PVPC: diciembre de 2026 es excepcionalmente caro. Para la calculadora conviene usar la media anual o dejar el precio editable.",
+  "Consumo de híbridos no enchufables: sin media oficial. Los 7,89 l/100 km de gasolina incluyen esos híbridos.",
+  "Consumo de eléctricos: 21 kWh/100 km (media de modelos de 2023) frente a 18 (supuesto de OCU).",
+  "Tasas DGT: tomadas de RACE y coincidentes en otras webs; no se abrió el catálogo oficial. Importes de 2027 sin confirmar.",
+  "ITP: fuentes secundarias. Dudosos Cantabria (cuota fija o mínimo), Baleares y Navarra (exención). Verificar en cada agencia autonómica.",
+  "Impuesto de matriculación: faltan País Vasco y Navarra, y el tramo 160-199 g/km por comunidad.",
+  "Garajes: Fotocasa da la misma cifra a Madrid y Cataluña (80,66 €), posible errata. Los datos de ciudad de Madrid y Barcelona son de 2023.",
+  "Neumáticos: el estudio de 470 € no muestra fecha y puede estar desfasado.",
+  "Depreciación año a año por motorización: no encontrada; solo valor a tres años.",
+  "V16: algunas webs citan multas de 200 €; Moncloa y OCU indican 80 €. No hay precio medio de mercado.",
+  "Algunas páginas se leyeron con una herramienta que resume; las cifras de BOE, FACUA, Comisión Europea, REE y Guía Fiscal se extrajeron directamente del documento."
+ ]
+}

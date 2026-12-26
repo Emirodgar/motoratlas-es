@@ -1,6 +1,6 @@
 # MotorAtlas: contenido completo
 
-> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. Idioma: español.
+> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: selector de motor y de eléctricos, ayudas, gastos y seguros. Idioma: español.
 
 Este archivo reúne el texto de las páginas en un solo documento. El índice con una línea por página está en https://motoratlas.es/llms.txt. Cada apartado indica la URL de la página original.
 
@@ -1301,7 +1301,7 @@ La satisfacción general de los clientes de Porsche es una de las más altas de 
 URL: https://motoratlas.es/porsche/seguro-porsche-espana
 Publicado: 2026-09-12
 
-El seguro es uno de los gastos de propiedad que menos se tiene en cuenta antes de comprar un Porsche, y sin embargo puede suponer una de las partidas más altas del [coste real de mantener el coche](https://motoratlas.es/porsche/coste-real) año a año. Esta guía repasa qué factores mueven el precio de la prima, qué rango de coste es realista según el modelo, y cómo reducirlo sin renunciar a la cobertura que un coche de este valor necesita.
+El seguro es uno de los gastos de propiedad que menos se tiene en cuenta antes de comprar un Porsche, y sin embargo puede suponer una de las partidas más altas del [coste real de mantener el coche](https://motoratlas.es/porsche/coste-real) año a año. Esta guía repasa qué factores mueven el precio de la prima, qué rango de coste es realista según el modelo, y cómo reducirlo sin renunciar a la cobertura que un coche de este valor necesita. Para ver cómo ha cambiado el precio en general, consulta la [evolución del seguro de coche en España](https://motoratlas.es/seguros-coche).
 
 ##### ¿Qué factores determinan el precio del seguro de un Porsche?
 

@@ -7,10 +7,10 @@
 web
 
 ## Users
-Comprador en decisión en España: alguien que va a comprar un coche de una marca exclusiva, nuevo o de segunda mano, y compara modelos, generaciones, precios, fiabilidad, coste real y concesionarios antes de firmar.
+Comprador en decisión en España: alguien que va a comprar un coche de una marca exclusiva, nuevo o de segunda mano, y compara modelos, generaciones, precios, fiabilidad, coste real y concesionarios antes de firmar. Desde diciembre de 2026, también cualquier comprador de coche en España que aún decide motor, presupuesto, ayudas o seguro.
 
 ## Product Purpose
-MotorAtlas es una guía independiente en español para comprar y mantener coches de marcas con modelos exclusivos. Hoy cubre solo Porsche (motoratlas.es/porsche/). Tiene éxito si el lector toma una decisión de compra mejor informada: qué modelo y generación, a qué precio y dónde.
+MotorAtlas es una guía independiente en español para comprar y mantener coches de marcas con modelos exclusivos. Como marca, hoy cubre solo Porsche (motoratlas.es/porsche/). En la raíz hay además herramientas generalistas de captación, válidas para cualquier coche. Tiene éxito si el lector toma una decisión de compra mejor informada: qué modelo y generación, a qué precio y dónde.
 
 ## Positioning
 Independiente, no oficial y sin patrocinio de marcas. Cada precio, fallo y coste se apoya en datos con fuente (anuncios reales, foros de propietarios, webs oficiales), no en opinión de revista.
@@ -23,6 +23,7 @@ Independiente, no oficial y sin patrocinio de marcas. Cada precio, fallo y coste
 ## Capabilities and Constraints
 - Porsche: fichas de 6 modelos, comparativas, 22 concesionarios oficiales, precios, fallos, coste real, segunda mano, tendencias semanales, blog, comparador y asistente.
 - Criterio de nuevas marcas: solo las que tienen modelos exclusivos. Qué marcas entran está sin decidir; no nombrar marcas futuras.
+- Herramientas generales: /que-coche-me-compro, /que-coche-electrico-comprar, /ayudas-coche, /gastos-coche y /seguros-coche. Se generan con scripts/genera_guias.py desde datos/guias/*.json; los .html no se editan a mano. Nombran marcas de todo tipo, pero no abren sección propia de ninguna.
 - Idioma: español (España).
 
 ## Brand Commitments

@@ -16,7 +16,7 @@ permalink: porsche/seguro-porsche-espana
 
 # Seguro de un Porsche en España: cuánto cuesta y cómo abaratarlo
 
-El seguro es uno de los gastos de propiedad que menos se tiene en cuenta antes de comprar un Porsche, y sin embargo puede suponer una de las partidas más altas del [coste real de mantener el coche](/porsche/coste-real) año a año. Esta guía repasa qué factores mueven el precio de la prima, qué rango de coste es realista según el modelo, y cómo reducirlo sin renunciar a la cobertura que un coche de este valor necesita.
+El seguro es uno de los gastos de propiedad que menos se tiene en cuenta antes de comprar un Porsche, y sin embargo puede suponer una de las partidas más altas del [coste real de mantener el coche](/porsche/coste-real) año a año. Esta guía repasa qué factores mueven el precio de la prima, qué rango de coste es realista según el modelo, y cómo reducirlo sin renunciar a la cobertura que un coche de este valor necesita. Para ver cómo ha cambiado el precio en general, consulta la [evolución del seguro de coche en España](/seguros-coche).
 
 ## ¿Qué factores determinan el precio del seguro de un Porsche?
 
