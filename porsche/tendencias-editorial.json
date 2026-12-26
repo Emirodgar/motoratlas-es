@@ -1,5 +1,99 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:14532575033600612882",
+    "url": "https://www.auto-motor-und-sport.de/test/manuell-gegen-pdk-bmw-m4-vs-porsche-911-carrera-s-im-vergleich/",
+    "source": "auto-motor-und-sport.de",
+    "published": "2026-12-26T15:56:56Z",
+    "headline": "Porsche 911 Carrera S PDK frente al BMW M4 manual en circuito",
+    "excerpt": "Una comparativa directa en el trazado de Hockenheim evalúa el rendimiento del Carrera S con transmisión PDK frente al BMW M4 manual, examinando frenada, neumáticos y puesta a punto.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Aporta datos técnicos esenciales para compradores que dudan entre la precisión de la transmisión PDK de Porsche y alternativas deportivas de otros fabricantes.",
+    "links": [
+      "comparativas",
+      "sm_911"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1597025413915353208",
+    "url": "https://www.youtube.com/watch?v=c_ZalWWPnx4",
+    "source": "YouTube",
+    "published": "2026-12-26T15:05:04Z",
+    "headline": "La cuarta generación del Porsche Cayenne confirma su salto 100% eléctrico",
+    "excerpt": "Porsche avanza en el desarrollo del Cayenne eléctrico con versiones de alta potencia diseñadas para trasladar el dinamismo de la marca al segmento de los SUV de baterías.",
+    "category": "Lanzamientos",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Quienes evalúen la compra de un Cayenne deben considerar la llegada de la nueva plataforma eléctrica o apostar por las variantes de combustión e híbridas en el mercado.",
+    "links": [
+      "sm_cayenne",
+      "comparador"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13543703692712743639",
+    "url": "https://carup.se/wheeler-dealers-porsche-fynd-med-fatalt-fel/",
+    "source": "carup.se",
+    "published": "2026-12-26T14:49:27Z",
+    "headline": "El peligro de adquirir un Porsche 911 997 a precio de saldo",
+    "excerpt": "Comprar unidades del 911 Carrera generación 997 por importes sospechosamente bajos puede derivar en problemas mecánicos graves cuyos costes de reparación superan con creces el ahorro.",
+    "category": "Guías",
+    "models": [
+      "911"
+    ],
+    "impact": "Subraya la importancia crítica de encargar una revisión precompra profesional antes de cerrar la adquisición de un 997 de ocasión para evitar facturas de taller imprevistas.",
+    "links": [
+      "sm_911",
+      "inspeccion",
+      "fallos"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8482750636217659271",
+    "url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
+    "source": "Car and Driver",
+    "published": "2026-12-26T13:34:49Z",
+    "headline": "El reto de trasladar las sensaciones del 718 a la propulsión eléctrica",
+    "excerpt": "Tras la experiencia adquirida con el Taycan, el desarrollo de la próxima generación a batería del 718 se centra en replicar la agilidad y el tacto deportivo característicos del modelo.",
+    "category": "Análisis",
+    "models": [
+      "718",
+      "taycan"
+    ],
+    "impact": "La inminente electrificación de la gama 718 continúa acelerando la demanda y el valor de cotización de las unidades de gasolina en el mercado de ocasión.",
+    "links": [
+      "sm_boxster",
+      "sm_cayman",
+      "precios_ocasion"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13934329467793357621",
+    "url": "https://iol.co.za/business/economy/2026-12-26-porsche-plots-major-rethink-as-chinese-rivals-bite-but-the-911-will-stay-pure/",
+    "source": "IOL",
+    "published": "2026-12-26T12:09:27Z",
+    "headline": "Porsche reorienta su estrategia: menos unidades y precios más elevados",
+    "excerpt": "La compañía planea reducir el volumen de producción y elevar sus tarifas con el objetivo de defender su rentabilidad frente a los fabricantes chinos, preservando la pureza del 911.",
+    "category": "Análisis",
+    "models": [
+      "911",
+      "marca"
+    ],
+    "impact": "Anticipa un encarecimiento en las nuevas matriculaciones y refuerza el valor residual del 911 y otros modelos clave en el mercado de segunda mano.",
+    "links": [
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W52"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:9680718294603738681",
     "url": "https://www.autohled.cz/fr/a/porsche/macan/macan-4s-9069500",
     "source": "Autohled.cz",
