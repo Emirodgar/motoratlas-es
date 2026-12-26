@@ -263,7 +263,7 @@
   ]
  },
  "3_deduccion_irpf_estatal": {
-  "estado": "Vigente para compras hasta el 31-12-2026. No se ha localizado prórroga para 2027.",
+  "estado": "Coches matriculados antes del 31-12-2026 o con el 25% pagado en 2026. Sin prórroga a 26-12-2026.",
   "datos": [
    {
     "dato": "15% por la compra de un vehículo eléctrico o enchufable nuevo.",
@@ -284,6 +284,13 @@
     "fuente": "https://sede.agenciatributaria.gob.es/Sede/eu_es/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-adquisicion-vehiculos-electricos-puntos-recarga/cuadro-resumen-deducciones-adquisicion-vehiculos-recarga.html",
     "fuente_nombre": "Agencia Tributaria: cuadro resumen, Manual Renta 2025",
     "fecha_fuente": "2026-03-17",
+    "confianza": "alta"
+   },
+   {
+    "dato": "Texto vigente: 15%, base máxima 20.000 € (coche) y 4.000 € (recarga), hasta el 31-12-2026; con el 25% a cuenta, dos periodos impositivos más para completar la compra.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+    "fuente_nombre": "BOE: Ley 35/2006, disposición adicional 58.ª",
+    "fecha_fuente": "2026-11-25",
     "confianza": "alta"
    },
    {
@@ -387,13 +394,27 @@
    },
    {
     "comunidad": "Asturias",
-    "estado": "abierta desde el 30-9-2026; cierre sin confirmar",
+    "estado": "cerrada: solicitudes del 30-9 al 30-11-2026",
     "datos": [
      {
       "dato": "Plan Renove de hasta 2.400 €; 1 M€; turismos hasta 20.000 € sin impuestos y 120 g de CO2; furgonetas hasta 25.000 € y 159 g; exige achatarrar (turismo de más de 10 años o comercial de más de 7) y excluye etiqueta CERO.",
       "fuente": "https://www.motor16.com/las-ultimas-noticias/plan-renove-asturias-2400-euros/",
       "fuente_nombre": "motor16.com",
       "fecha_fuente": "2026 (otoño; fecha exacta no anotada)",
+      "confianza": "media"
+     },
+     {
+      "dato": "Solicitudes del 30-9-2026 al 30-11-2026; compras subvencionables hasta el 31-12-2026. 1 M€ por orden de presentación.",
+      "fuente": "https://www.somoselectricos.com/hibridos-enchufables/asturias-ofrece-2400-euros-cambiar-coche-requisitos-como-pedir-ayuda/20261002173529063850.html",
+      "fuente_nombre": "somoselectricos.com",
+      "fecha_fuente": "2026-10-02",
+      "confianza": "media"
+     },
+     {
+      "dato": "Plazo de dos meses desde el 30-9-2026.",
+      "fuente": "https://www.faconauto.com/notas-de-prensa/asturias-plan-renovacion-parque-ayudas/",
+      "fuente_nombre": "Faconauto",
+      "fecha_fuente": "2026-09-30",
       "confianza": "media"
      }
     ]
@@ -615,8 +636,15 @@
    },
    {
     "comunidad": "Navarra",
-    "estado": "2026 cerrada; 2027 autorizada, bases pendientes de publicar",
+    "estado": "2026 cerrada; 2027 presentada el 1-12-2026, sin publicación en el BON localizada",
     "datos": [
+     {
+      "dato": "Tximista Auto 2027: hasta 5.000 € por turismo eléctrico puro ensamblado en la UE y hasta 2.500 € si es de fuera; 7 M€ para vehículos; retroactiva desde el 1-11-2026; solicitudes desde su publicación en el BON hasta el 31-10-2027.",
+      "fuente": "https://www.navarra.es/es/-/nota-prensa/industria-presenta-la-nueva-convocatoria-de-ayudas-a-la-movilidad-electrica-plan-tximista-auto-2027",
+      "fuente_nombre": "Gobierno de Navarra: presentación Tximista Auto 2027",
+      "fecha_fuente": "2026-12-01",
+      "confianza": "alta"
+     },
      {
       "dato": "Tximista Auto 2026: 5.000 € por turismo eléctrico hecho en la UE y 2.500 € si es de fuera; furgonetas, 5.500 y 3.000 €; precio máximo 45.000 € sin IVA; solo eléctricos puros.",
       "fuente": "https://www.hibridosyelectricos.com/coches/una-comunidad-autonoma-espanola-ofrece-hasta-5000-euro-por-comprar-un-coche-electrico-y-promete-pagar-en-apenas-35-dias_90989_102.html",
@@ -1078,9 +1106,9 @@
   "Auto+: el Ministerio publica importes solicitados, no concedidos. Con 427,91 M€ pedidos sobre 350, parte de la lista de espera podría cobrar si hay desistimientos, pero no hay dato oficial de cuánto.",
   "Auto+: la prensa sitúa el agotamiento de particulares el 18-11-2026; km77 lo sitúa el 20-11.",
   "Auto+ 2027: los 400 M€ retroactivos son una propuesta del secretario de Estado de Industria, hecha antes de las elecciones del 29-11-2026. Sin aprobar.",
-  "Deducción IRPF: no se ha localizado prórroga para 2027. Los importes máximos (20.000 y 4.000 €) proceden del Manual de Renta 2025; no se ha abierto una página de la AEAT que los repita para 2026.",
+  "Deducción IRPF: sin prórroga para 2027 en la ley consolidada (25-11-2026), los RDL 42 a 49/2026 ni los sumarios del BOE hasta el 26-12-2026. El tope de precio procede del Manual de Renta 2025.",
   "Tributación: el manual de la AEAT cita MOVES III 2025, no Auto+. La imputación al año de cobro sale de RACE, no de una fuente oficial.",
-  "Asturias: fecha de cierre y crédito disponible del Plan Renove sin confirmar en BOPA. Tampoco consta que su deducción del 15% siga en 2026.",
+  "Asturias: el cierre del 30-11-2026 sale de prensa y Faconauto; no se ha comprobado en el BOPA si hubo ampliación. Tampoco consta que su deducción del 15% siga en 2026.",
   "Madrid: la ficha oficial conserva en un apartado el plazo antiguo (31-12-2026) junto al nuevo (31-12-2028), y no indica cuánto crédito queda.",
   "Ayuntamiento de Madrid: existe una línea municipal 2026 (Cambia 360) para renovar vehículo y punto de recarga; las páginas no se pudieron abrir. Un resultado de búsqueda indica que el plazo de recarga acabó el 20-5-2026.",
   "Navarra 2027: las bases no constan publicadas en el BON. Hay cifras distintas según la fuente: 11 M€ plurianuales en la nota oficial; 7 + 3 M€ en prensa.",
