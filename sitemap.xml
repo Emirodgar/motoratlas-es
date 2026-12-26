@@ -11,6 +11,38 @@
     <priority>1.0</priority>
   </url>
 
+  <!-- Herramientas generales -->
+  <url>
+    <loc>https://motoratlas.es/que-coche-me-compro</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://motoratlas.es/que-coche-electrico-comprar</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://motoratlas.es/ayudas-coche</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://motoratlas.es/gastos-coche</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://motoratlas.es/seguros-coche</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Modelos -->
   <url>
     <loc>https://motoratlas.es/porsche/modelos</loc>
@@ -129,6 +161,12 @@
   </url>
   <url>
     <loc>https://motoratlas.es/porsche/coste-real</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://motoratlas.es/porsche/modificaciones</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

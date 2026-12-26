@@ -45,6 +45,17 @@ a.lamina-name:hover { color: var(--ink); background-size: 100% 1px; }
 .lamina-next .lamina-num { color: #93897A; }
 .lamina-next .lamina-name { font-style: italic; font-weight: 400; font-size: 30px; color: var(--muted); }
 
+/* Herramientas generales */
+.home-guias { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 80px; padding-bottom: 112px; }
+.home-guias h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.015em; font-size: clamp(36px, 4vw, 54px); line-height: 1.04; text-wrap: balance; }
+.home-guias-copy p { margin-top: 20px; max-width: 34em; font-size: 17px; color: var(--muted); }
+.home-guias ul { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.home-guias li { border-bottom: 1px solid var(--line); }
+.home-guias li a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 4px 28px; align-items: baseline; padding: 18px 0; }
+.home-guias b { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.15; }
+.home-guias li span { font-size: 15px; color: var(--muted); }
+.home-guias a:hover b { color: var(--accent); }
+
 /* Precios del mes */
 .home-precios { background: var(--ink); color: var(--bg); }
 .home-precios-grid {
@@ -90,11 +101,14 @@ a.lamina-name:hover { color: var(--ink); background-size: 100% 1px; }
 
 @media (max-width: 1000px) {
     .home-hero, .home-precios-grid { grid-template-columns: 1fr; gap: 56px; }
+    .home-guias { grid-template-columns: 1fr; gap: 36px; }
     .home-metodo dl { grid-template-columns: 1fr; gap: 32px; }
 }
 @media (max-width: 720px) {
     .home-hero { padding-top: 40px; padding-bottom: 72px; }
     .home-lead { font-size: 17px; }
+    .home-guias { padding-bottom: 72px; }
+    .home-guias li a { grid-template-columns: 1fr; }
     .home-precios-grid, .home-metodo { padding-top: 72px; padding-bottom: 72px; }
     .price-ledger table { font-size: 14px; }
     .price-ledger tbody th { font-size: 19px; }

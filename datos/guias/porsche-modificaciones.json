@@ -1,0 +1,2195 @@
+{
+ "meta": {
+  "consultado": "2026-12-26",
+  "manual": "7ª revisión, corrección 2ª (enero 2026)"
+ },
+ "modificaciones": [
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "PCCM (1-DIN) de Porsche Classic",
+   "que_es": "Radio-navegador oficial con pantalla de 3,5\" y Apple CarPlay para clásicos con hueco 1-DIN",
+   "modelos": "911 serie F a 993; 914; 924, 944, 968 y 928",
+   "precios": [
+    {
+     "precio": "1.439,89 €, sin mano de obra",
+     "iva": null,
+     "fuente": "https://newsroom.porsche.com/es_ES/producto/2021/es-porsche-classic-communication-management-multimedia-navegador-infoentretennimiento-clasicos-instalacion-996-20625.html",
+     "fecha": "2021",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller (Porsche: \"sencilla\", menos de 30 minutos para sus técnicos)",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "tiempo de montaje según Porsche; reversibilidad, criterio editorial",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si va en el hueco de origen del salpicadero",
+   "fuentes": [
+    "https://newsroom.porsche.com/es_ES/producto/2021/es-porsche-classic-communication-management-multimedia-navegador-infoentretennimiento-clasicos-instalacion-996-20625.html",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "Precio de 2021: probablemente desactualizado. No admite Android Auto según el texto (solo PCCM Plus)."
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "PCCM Plus (2-DIN) para 996 y 986",
+   "que_es": "Unidad oficial de 7\" con CarPlay y Android Auto que sustituye al PCM",
+   "modelos": "911 (996) y Boxster (986)",
+   "precios": [
+    {
+     "precio": "1.606,51 €, sin mano de obra",
+     "iva": null,
+     "fuente": "https://newsroom.porsche.com/es_ES/producto/2021/es-porsche-classic-communication-management-multimedia-navegador-infoentretennimiento-clasicos-instalacion-996-20625.html",
+     "fecha": "2021",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller (menos de 30 minutos para técnicos de Centro Porsche)",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "tiempo de montaje según Porsche; reversibilidad, criterio editorial",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si va en el hueco de origen del salpicadero",
+   "fuentes": [
+    "https://newsroom.porsche.com/es_ES/producto/2021/es-porsche-classic-communication-management-multimedia-navegador-infoentretennimiento-clasicos-instalacion-996-20625.html",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "PCCM Plus para 997, 987 y Cayenne E1",
+   "que_es": "Igual, con dispositivos específicos por modelo",
+   "modelos": "911 (997) 2005-2008; Boxster/Cayman (987) 2005-2008; Cayenne E1 2003-2008",
+   "precios": [
+    {
+     "precio": "1.635 € precio final en España, tarjeta SD incluida; mapas aparte",
+     "iva": null,
+     "fuente": "https://newsroom.porsche.com/es_ES/producto/2023/es-porsche-classic-communication-management-plus-997-boxster-cayman-cayenne-30864.html",
+     "fecha": "2023-01-19",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller; Porsche recomienda Centro Porsche o Porsche Classic Partner",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si va en el hueco de origen del salpicadero",
+   "fuentes": [
+    "https://newsroom.porsche.com/es_ES/producto/2023/es-porsche-classic-communication-management-plus-997-boxster-cayman-cayenne-30864.html",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "Nuevo PCCM Plus 2026 para modelos 2009-2016",
+   "que_es": "Ampliación de 2026, pantalla táctil de 7\"",
+   "modelos": "911 991.1 y Boxster/Cayman 981 (2012-2016); 911 997.2 y 987.2 (2009-2013)",
+   "precios": [],
+   "dificultad": "taller; Porsche recomienda Centro Porsche",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si va en el hueco de origen del salpicadero",
+   "fuentes": [
+    "https://newsroom.porsche.com/es/2026/vehiculos/pla-porsche-classic-pccm-plus-911-boxster-cayman-43399.html",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "La nota abierta (Newsroom América Latina) no da precio en España. Confirmar disponibilidad y precio en España."
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "Módulo CarPlay/Android Auto conservando el PCM",
+   "que_es": "Interfaz que añade CarPlay a la pantalla original",
+   "modelos": "PCM 3.0 y 3.1 (aprox. 2010-2016 según vendedores). Para PCM 4.0 no se ha verificado precio en España",
+   "precios": [
+    {
+     "precio": "700 € con instalación incluida (PCM 3.1)",
+     "iva": null,
+     "fuente": "https://malagasporttuning.com/tienda/multimedia/interface-carplay-android-auto/porsche-interface-carplay-android-auto/version-pcm3-1-2010-2016/porche-pcm-3-1-carplay-android-auto-video-interface/",
+     "fecha": "2024-08-05",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    },
+    {
+     "precio": "890 € (Porsche)",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    },
+    {
+     "precio": "612,20 € + 145,20 € de instalación opcional (PCM 3.1)",
+     "iva": null,
+     "fuente": "https://tecnocarelectronics.com/interface-carplay-porsche-sistema-pcm-3-1/",
+     "fecha": "2026-12-25",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    },
+    {
+     "precio": "439 € solo producto (PCM 3.0)",
+     "iva": "incluido",
+     "fuente": "https://www.tradetecglobal.com/es/porsche-interface-carplay-android/250307-modulo-carplay-y-android-auto-porsche-pcm-30-inalambrico-tr3911.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "439 € solo producto (PCM 3.1)",
+     "iva": "incluido",
+     "fuente": "https://www.tradetecglobal.com/es/porsche-interface-carplay-android/1920-modulo-carplay-y-android-auto-porsche-pcm-31-inalambrico-tr3148.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "636,44 € solo producto (PCM 3.1)",
+     "iva": "incluido",
+     "fuente": "https://maxisonido.com/tienda/carplay-para-porsche-pcm-3-1/",
+     "fecha": "2026-06-12",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller: Tecnocar indica que hay que abrir físicamente la unidad y disponer de entrada AUX",
+   "reversible": "sí, en principio",
+   "dificultad_y_reversibilidad_origen": "dificultad según Tecnocar; reversibilidad, criterio editorial",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20"
+   ],
+   "exige_homologacion": "No encaja como reforma si no se añaden elementos fuera del hueco original (interpretación)",
+   "fuentes": [
+    "https://tecnocarelectronics.com/interface-carplay-porsche-sistema-pcm-3-1/",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "Pantalla Android / 2-DIN en lugar del PCM",
+   "que_es": "Sustituye la radio completa",
+   "modelos": "996/997/986/987; Cayenne 955/957",
+   "precios": [
+    {
+     "precio": "505,55-590,25 € según versión (911/997/987/Cayman/Boxster 1998-2006)",
+     "iva": "incluido",
+     "fuente": "https://www.audiomotor.es/porsche/671-radio-android-para-porsche-911-997-987-cayman-boxster-1998-2006.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "856,03-933,47 € según versión (997/987, 2005-2008)",
+     "iva": null,
+     "fuente": "https://www.audiomotor.es/porsche/221-984-radio-android-para-porsche-911-porsche-997-cayman-987-2005-2006-2007-2008-boxster-987-2005-2012.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "799 € instalada, Alpine iLX-705D en Cayenne (+250 € si lleva Bose amplificado)",
+     "iva": null,
+     "fuente": "https://madridaudio.com/producto/pantalla-con-carplay-o-android-auto-para-porsche-cayenne-con-instalacion-premium-incluida/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "390 € en oferta (antes 580 €), solo producto, Cayenne 955/957",
+     "iva": null,
+     "fuente": "https://www.maspantalla.com/producto/radio-carplay-porsche-cayenne-955-957/",
+     "fecha": "2026-06-10",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "casa con experiencia o taller; ojo con Bose y fibra óptica",
+   "reversible": "sí, guardando la radio original",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20"
+   ],
+   "exige_homologacion": "No es reforma en el hueco de origen; sí lo es una pantalla añadida en otro punto del salpicadero",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+    "https://www.audiomotor.es/porsche/671-radio-android-para-porsche-911-997-987-cayman-boxster-1998-2006.html"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "1. Pantalla",
+   "nombre": "Cuadro digital, pantalla de copiloto y pantallas integradas",
+   "que_es": "Sustitución de instrumentación y pantallas por unidades no originales",
+   "modelos": "Cayenne 2010-2017 y 2017 en adelante; Macan 95B; Panamera 970/971; Taycan",
+   "precios": [
+    {
+     "precio": "Cuadro digital 1.990 €; pantallas 1.390-2.290 €; CarPlay a pantalla completa desde 790 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "parcial",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.20"
+   ],
+   "exige_homologacion": "Dudoso para el cuadro de instrumentos: consultar a servicio técnico o ITV",
+   "fuentes": [
+    "https://eperformance.es/catalogo/",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "2. Vinilo y PPF",
+   "nombre": "Vinilo integral (cambio de color)",
+   "que_es": "Lámina de color sobre la pintura",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "desde 1.690 € (turismo, tarifa general)",
+     "iva": null,
+     "fuente": "https://wrappingmania.es/",
+     "fecha": "2026-12-23",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "desde 2.399 € + IVA; con interiores de puerta desde 2.799 € + IVA",
+     "iva": "no incluido",
+     "fuente": "https://detailpark.com/vinilado-de-coches/",
+     "fecha": "2026-12-22",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "1.200-2.000 € + IVA",
+     "iva": "no incluido",
+     "fuente": "https://vinilcenter.es/vinilo-coche-murcia/",
+     "fecha": "2026-10-27",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "desde 3.490 €; SUV grande +1.000 €",
+     "iva": "incluido",
+     "fuente": "https://eperformance.es/vinilado/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí (Detail Park lo anuncia como 100 % reversible)",
+   "dificultad_y_reversibilidad_origen": "reversibilidad según Detail Park; dificultad, criterio editorial",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "NO es reforma: el Manual dice que la variación de color no tiene esa consideración",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "Tarifas generales, no específicas de Porsche."
+  },
+  {
+   "categoria": "2. Vinilo y PPF",
+   "nombre": "PPF (film transparente)",
+   "que_es": "Lámina de protección contra gravilla y arañazos",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "frontal + taloneras desde 1.200 €; coche completo desde 3.000 €",
+     "iva": null,
+     "fuente": "https://iconcustomcenter.com/ppf/",
+     "fecha": "2026-10-18",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "desde 2.690 €",
+     "iva": null,
+     "fuente": "https://wrappingmania.es/",
+     "fecha": "2026-12-23",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "desde 1.950 € (cobertura no especificada en el listado)",
+     "iva": null,
+     "fuente": "https://eperformance.es/cuadro-de-instrumentos-digital-porsche-macan/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No figura en el Manual como reforma (interpretación)",
+   "fuentes": [
+    "https://iconcustomcenter.com/ppf/",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "2. Vinilo y PPF",
+   "nombre": "Franjas laterales y pegatinas",
+   "que_es": "Bandas tipo \"Carrera\" y decoraciones",
+   "modelos": "911 sobre todo",
+   "precios": [
+    {
+     "precio": "75 € el juego de bandas para 911",
+     "iva": "incluido",
+     "fuente": "https://www.estudisierra.es/es/porsche/52-bandas-laterales-porsche.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "29,90 € kit de bandas 210x9 cm",
+     "iva": "incluido",
+     "fuente": "https://www.modifycar.es/vinilos/50314-bandas-210x9-cm-para-porsche.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "franjas o detalles colocados desde 60 €",
+     "iva": null,
+     "fuente": "https://vinilcenter.es/vinilo-coche-murcia/",
+     "fecha": "2026-10-27",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "casa",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No es reforma (variación de color / adhesivo)",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "2. Vinilo y PPF",
+   "nombre": "Cromados oscurecidos",
+   "que_es": "Molduras en negro con vinilo o pintura",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "detalles en negro desde 60 €",
+     "iva": null,
+     "fuente": "https://vinilcenter.es/",
+     "fecha": "2026-11-19",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "casa o taller",
+   "reversible": "sí con vinilo; no con pintura",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No es reforma como cambio de color. No cubrir luces ni matrícula",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+    "https://vinilcenter.es/"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "2. Vinilo y PPF",
+   "nombre": "Láminas solares en lunas",
+   "que_es": "Oscurecimiento de lunas",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "desde 85 €",
+     "iva": null,
+     "fuente": "https://wrappingmania.es/",
+     "fecha": "2026-12-23",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "lámina Xpel XR Plus desde 185 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/cuadro-de-instrumentos-digital-porsche-macan/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "Prohibidas en parabrisas y ventanillas delanteras, salvo filtros UV para personas con lupus; detrás, lámina homologada con certificado",
+   "fuentes": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2012-3813",
+    "https://www.motor.es/noticias/lunas-tintadas-itv-202073966.html"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "3. Llantas y neumáticos",
+   "nombre": "Llantas de otra medida o ET",
+   "que_es": "Cambio de llanta",
+   "modelos": "todos; anclaje 5x130 en Fuchs clásicas",
+   "precios": [
+    {
+     "precio": "Fuchs 7x16 para 911 hasta 1989: 537,47 € ficha base; varía por acabado",
+     "iva": "no incluido",
+     "fuente": "https://cmstores.com/llanta-fuchs-7x16-porsche-911-1989-9146-944-1986-turbo-1989-924-turbocarrera-gt-varios-colores/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "baja"
+    },
+    {
+     "precio": "réplicas estilo Fuchs 15\": 285-445 € por unidad",
+     "iva": "no incluido (deducido de la ficha)",
+     "fuente": "https://www.mundollantas.es/component/virtuemart/manufacturer/fuchs.html?Itemid=648",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller de neumáticos",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "4.4",
+    "4.5"
+   ],
+   "exige_homologacion": "Sí (4.4) si varía el ancho de vía; proyecto solo si excede 60 mm en turismos",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "3. Llantas y neumáticos",
+   "nombre": "Reparar, pintar o diamantar llantas",
+   "que_es": "Restauración del acabado",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "diamantado 120-180 €; pintura 120-190 €; soldadura/enderezado 120-200 €, por llanta",
+     "iva": null,
+     "fuente": "https://www.reparacionllantasmataro.eu/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "reparación desde 90 €, pintura desde 110 €, diamantado desde 125 €, por llanta",
+     "iva": "no incluido",
+     "fuente": "https://thewheellab.es/reparacion-llantas-valencia/",
+     "fecha": "2026-10-24",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "pintado 60-90 €; diamantado 80-120 €, por llanta",
+     "iva": null,
+     "fuente": "https://www.reparacionllantasbarcelona.es/",
+     "fecha": "2026-11-16",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "no",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No es reforma (no cambia dimensiones; interpretación)",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "3. Llantas y neumáticos",
+   "nombre": "Neumáticos N (N0, N1...)",
+   "que_es": "Neumáticos con marca de aprobación de Porsche",
+   "modelos": "todos",
+   "precios": [],
+   "dificultad": "taller de neumáticos",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": "No son obligatorios, pero el fabricante los aconseja encarecidamente, según NeumaticosLider",
+    "fuente": "https://www.neumaticoslider.es/consejos-neumaticos/neumatico-homologado-porsche",
+    "confianza": "media",
+    "nota": "La página oficial de Porsche España no se pudo abrir (403)."
+   },
+   "codigos_reforma": [
+    "4.5"
+   ],
+   "exige_homologacion": "Solo si no son equivalentes. La marca N no es requisito del Manual",
+   "fuentes": [
+    "https://www.neumaticoslider.es/consejos-neumaticos/neumatico-homologado-porsche",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "3. Llantas y neumáticos",
+   "nombre": "Separadores de rueda",
+   "que_es": "Ensanchan la vía sin cambiar llanta",
+   "modelos": "911 (997, 992), Cayenne y otros",
+   "precios": [
+    {
+     "precio": "124,03 € el par, Eibach 7 mm para 992/Cayenne, con certificado TÜV",
+     "iva": "incluido",
+     "fuente": "https://www.tunershop.es/separadores-eibach-pro-spacer-7mm-s90-2-07-004-para-porsche-911-992-911-cabriolet-992-911-targa-992.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "154,88 € en oferta, Eibach 23 mm para 997",
+     "iva": "incluido",
+     "fuente": "https://www.muelleseibach.es/es/separadores-eibach-prospacers/6663-kit-separadores-porsche-911-997-23mm-6663.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "casa con experiencia o taller (hace falta certificado de taller para legalizar)",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "4.4"
+   ],
+   "exige_homologacion": "Sí. Informe de conformidad y certificado de taller; proyecto solo si excede 60 mm",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "3. Llantas y neumáticos",
+   "nombre": "Pinzas de freno pintadas",
+   "que_es": "Pintura de alta temperatura",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "120-300 € el juego; hasta 390 € con logotipo",
+     "iva": "incluido",
+     "fuente": "https://www.detailingmadrid.es/precio-pintar-pinzas-de-freno-coche/",
+     "fecha": "2026",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "150-300 € el juego",
+     "iva": null,
+     "fuente": "https://www.detailing-barcelona.com/precio-pintar-pinzas-de-freno-coche/",
+     "fecha": "2026",
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "590 € (compatible con Porsche)",
+     "iva": null,
+     "fuente": "https://eperformance.es/pintado-de-pinzas-de-freno/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "no",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No aparece como reforma; el CR 7.1 es para cambios en el sistema de frenado (interpretación)",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Escape deportivo",
+   "que_es": "Silencioso o línea completa",
+   "modelos": "911 991/992 en los precios",
+   "precios": [
+    {
+     "precio": "Akrapovič Slip-On 991.2 Carrera (ECE): 6.155,27 €",
+     "iva": "incluido",
+     "fuente": "https://www.bbsport.com/akrapovic-exhaust/escape-slip-on-line-de-titanio-akrapovic-porsche-911-carrera-cabriolet-targa-s-4-4s-gts-9912-2016-2019",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "el mismo, 5.847,51 €",
+     "iva": "incluido",
+     "fuente": "https://dslcautomotive.com/store/escapes/escape-akrapovic-porsche-911-carrera-cabriolet-targa-s-4-4s-gts-991-2/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "Akrapovič Slip-On Race 992 Turbo SIN homologación ECE: desde 5.199 €",
+     "iva": "incluido",
+     "fuente": "https://gtrautoparts.com/producto/escape-slip-on-race-line-akrapovic-de-titanio-para-porsche-911-turbo-turbo-s-992/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "Akrapovič 992 SIN ECE: 5.799 €",
+     "iva": "incluido",
+     "fuente": "https://jbcustoms.es/sistema-de-escape-akrapovic-porsche-911-coupe-992-2019-2024",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí, guardando el original",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "2.6",
+    "2.9"
+   ],
+   "exige_homologacion": "No es reforma un silencioso de recambio homologado (Dir. 96/20/CE en el Manual). Si cambia disposición o volumen, CR 2.6; si sube la potencia, también 2.9",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Muelles de rebaje",
+   "que_es": "Muelles más cortos y firmes",
+   "modelos": "911 997 y 991",
+   "precios": [
+    {
+     "precio": "Eibach Pro-Kit 991: 376,94 €",
+     "iva": "incluido",
+     "fuente": "https://www.tunershop.es/eibach-pro-kit-muelles-20-25-15-20mm-e10-72-012-01-22-para-porsche-911-991-911-cabriolet-991.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "Eibach Pro-Kit 997: 334,42 €",
+     "iva": "incluido",
+     "fuente": "https://www.tunershop.es/eibach-pro-kit-muelles-30-30mm-e10-72-007-01-22-para-porsche-911-997-911-cabriolet-997.html",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "5.1"
+   ],
+   "exige_homologacion": "Sí: proyecto, certificación final de obra, informe de conformidad y certificado de taller",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Suspensión roscada (coilovers)",
+   "que_es": "KW V3, V3 Clubsport, DDC para PASM",
+   "modelos": "911 996, 997, 991",
+   "precios": [
+    {
+     "precio": "KW V3 991: 3.325,08 €",
+     "iva": "incluido",
+     "fuente": "https://www.bbsport.com/kw-suspension/suspension-roscada-kw-v3-porsche-911-991-2011-2019",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "KW V3 Clubsport 996: 4.687,54 €",
+     "iva": "incluido",
+     "fuente": "https://www.bbsport.com/kw-suspension/suspension-roscada-kw-v3-clubsport-porsche-911-996-1998-2005",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "5.1"
+   ],
+   "exige_homologacion": "Sí: proyecto completo. El TÜV del fabricante ayuda, pero no sustituye el trámite español (interpretación)",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+    "https://icctuning.com/kw-ddc-plug-and-play-porsche-911-997/"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Frenos mejorados",
+   "que_es": "Discos, pinzas o conversión entre cerámica y acero",
+   "modelos": "911, Cayman GT4 y otros",
+   "precios": [
+    {
+     "precio": "PCCB como opción de fábrica del 992 Carrera S: 10.195 € (referencia, no retrofit)",
+     "iva": null,
+     "fuente": "https://noticias.coches.com/noticias-motor/porsche-no-todo-ventajas-en-frenos-carboceramicos/333482",
+     "fecha": "2019-03-26",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "7.1"
+   ],
+   "exige_homologacion": "Sí si cambian las características del sistema: proyecto completo; con ESC de serie, solo si se puede reprogramar. El recambio equivalente no lo es (interpretación)",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "Sin precio de kit de frenos en España."
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Reprogramación de centralita",
+   "que_es": "Cambio de software que aumenta la potencia",
+   "modelos": "turbo sobre todo",
+   "precios": [
+    {
+     "precio": "Stage 1 desde 250 € (genérico)",
+     "iva": null,
+     "fuente": "https://www.stage1.es/",
+     "fecha": "2026-12-04",
+     "consultado": "2026-12-26",
+     "confianza": "baja"
+    },
+    {
+     "precio": "Stage 1: 200-400 € (genérico)",
+     "iva": null,
+     "fuente": "https://www.pcmmotortech.es/blog/cuanto-cuesta-reprogramar-centralita/",
+     "fecha": "2026-08-24",
+     "consultado": "2026-12-26",
+     "confianza": "baja"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí, si se guarda el software original",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "2.9"
+   ],
+   "exige_homologacion": "Sí si puede variar la potencia máxima: informe de conformidad y certificado de taller",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "Precios de coches generalistas; no hay precio Porsche comprobado."
+  },
+  {
+   "categoria": "4. Mecánica",
+   "nombre": "Kit Manthey",
+   "que_es": "Aerodinámica y suspensión del preparador vinculado a Porsche",
+   "modelos": "911 GT3 (992.1, 992.2, 991.2), GT3 RS (992.1, 991.2), GT2 RS (991.2), 718 GT4 y GT4 RS, Cayman GT4 (981), Taycan Turbo GT",
+   "precios": [
+    {
+     "precio": "911 GT3 RS (992): desde 76.911 €, sin impuestos ni instalación",
+     "iva": "no incluido",
+     "fuente": "https://www.diariomotor.com/noticia/porsche-911-gt3-rs-manthey-racing/",
+     "fecha": "2024-11-22",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    },
+    {
+     "precio": "911 GT3 (992.2): desde 41.911 €, más IVA e instalación",
+     "iva": "no incluido",
+     "fuente": "https://automovilismocanario.com/2025/11/27/el-porsche-911-gt3-aumenta-sus-prestaciones-con-el-nuevo-kit-manthey/",
+     "fecha": "2025-11-27",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    }
+   ],
+   "dificultad": "Centro Porsche",
+   "reversible": "en gran parte",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": "Se mantiene la garantía de fábrica del 911 GT3",
+    "fuente": "https://automovilismocanario.com/2025/11/27/el-porsche-911-gt3-aumenta-sus-prestaciones-con-el-nuevo-kit-manthey/",
+    "confianza": "media",
+    "nota": "Fuente de prensa"
+   },
+   "codigos_reforma": [
+    "5.1",
+    "8.52",
+    "4.4"
+   ],
+   "exige_homologacion": "Trámite en España no confirmado; por contenido encajaría en 5.1 y 8.52. Preguntar al Centro Porsche",
+   "fuentes": [
+    "https://www.manthey-racing.com/models",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "5. Exterior",
+   "nombre": "Alerón, ducktail, splitter o kit de carrocería",
+   "que_es": "Piezas aerodinámicas o estéticas",
+   "modelos": "911 997/991; Macan 95B y Panamera 970 (conversiones)",
+   "precios": [
+    {
+     "precio": "extensión de alerón 997.2: 165 €",
+     "iva": null,
+     "fuente": "https://importtuner.es/producto/porsche-911-carrera-997-2-extension-aleron/",
+     "fecha": "2024-12-31",
+     "consultado": "2026-12-26",
+     "confianza": "media"
+    },
+    {
+     "precio": "extensión de alerón Maxton 997.2: 144 €",
+     "iva": null,
+     "fuente": "https://www.maxtuningshop.com/porsche/extension-aleron-porsche-911-carrera-carrera-gts-997-facelift/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "ducktail Moshammer 991.1: 1.079,93 €, sin pintar, con TÜV §19.3",
+     "iva": "incluido (21 %)",
+     "fuente": "https://moshammer.com/product/991-1-ducktail-evo",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "conversión exterior Macan 95B desde 11.990 €; Panamera 970 estilo 971 desde 18.990 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller de chapa",
+   "reversible": "parcial",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.52",
+    "8.51"
+   ],
+   "exige_homologacion": "Sí: alerones, paragolpes y pasos de rueda ensanchados, con proyecto. No lo son las molduras no metálicas pegadas",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "5. Exterior",
+   "nombre": "Faros LED/PDLS en lugar de halógeno o xenón",
+   "que_es": "Sustitución del faro completo y codificación",
+   "modelos": "997, 991 y otros",
+   "precios": [],
+   "dificultad": "taller especialista",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "9.2"
+   ],
+   "exige_homologacion": "Sí si se cambia el tipo de dispositivo: informe de conformidad y certificado de taller. No si es recambio",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": "Sin empresa española ni precio comprobados para faros PDLS."
+  },
+  {
+   "categoria": "5. Exterior",
+   "nombre": "Lámparas LED en faro halógeno",
+   "que_es": "Cambio de bombilla",
+   "modelos": "faros homologados para incandescencia",
+   "precios": [],
+   "dificultad": "casa",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "9.2 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si la lámpara LED está homologada (R37) o tiene homologación nacional de un país del EEE más certificado",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "5. Exterior",
+   "nombre": "Pilotos traseros LED",
+   "que_es": "Sustitución de grupos ópticos",
+   "modelos": "997 y otros",
+   "precios": [],
+   "dificultad": "casa o taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "9.2 (excluido)"
+   ],
+   "exige_homologacion": "No es reforma si son LED homologados, sustituyen a los de incandescencia y van en el emplazamiento original",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "5. Exterior",
+   "nombre": "Porsche Tequipment, Performance Parts y Exclusive Manufaktur",
+   "que_es": "Accesorios oficiales para coches nuevos y usados (más de 500 en Tequipment); Sonderwunsch permite conversiones tras la entrega",
+   "modelos": "gama actual y clásicos",
+   "precios": [],
+   "dificultad": "Centro Porsche o fábrica",
+   "reversible": "según pieza",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "Depende de la pieza: ser original no exime si encaja en un código (interpretación)",
+   "fuentes": [
+    "https://porscheeveryday.es/noticias/especialistas-en-personalizacion",
+    "https://porscheeveryday.es/blog/sonderwunsch-i-personalizacion-de-lujo",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Tapizado de volante",
+   "que_es": "Piel, napa o Alcantara sobre el volante original",
+   "modelos": "911 clásico a 992, Boxster, Cayman, Cayenne, Macan, Panamera",
+   "precios": [
+    {
+     "precio": "369 € en Alcantara y piel (antes 390,50 €)",
+     "iva": "incluido",
+     "fuente": "https://ortecon.com/producto/tapizado-volante-porsche-911-991-boxster-cayman-718-cayenne-macan-panamera-911-981-alcantara-y-piel-by-ortecon/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    },
+    {
+     "precio": "214-269,50 € según material y modelo",
+     "iva": "incluido",
+     "fuente": "https://ortecon.com/categoria-producto/disenos-por-marcas/porsche/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller (se puede enviar el volante desmontado)",
+   "reversible": "no",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No es sustitución de volante (interpretación)",
+   "fuentes": [
+    "https://ortecon.com/producto/tapizado-volante-porsche-911-991-boxster-cayman-718-cayenne-macan-panamera-911-981-alcantara-y-piel-by-ortecon/",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Volante distinto",
+   "que_es": "Volante de carbono, achatado o clásico",
+   "modelos": "todos",
+   "precios": [
+    {
+     "precio": "volante Porsche personalizado desde 1.490 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "6.3"
+   ],
+   "exige_homologacion": "Con airbag no se puede montar uno sin airbag. Sin airbag de origen, no es reforma si el diámetro no varía más del 10 %",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Asientos: retapizado o sustitución",
+   "que_es": "Cuero, tartán, baquets",
+   "modelos": "todos",
+   "precios": [],
+   "dificultad": "taller",
+   "reversible": "retapizado no; sustitución sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.10"
+   ],
+   "exige_homologacion": "Sustituir o modificar el asiento: CR 8.10. El retapizado no se cita; atención al airbag lateral",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": "Sin tarifa verificada de tapizado completo de un Porsche."
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Iluminación ambiental",
+   "que_es": "Instalación posterior de luz interior",
+   "modelos": "Panamera 970",
+   "precios": [
+    {
+     "precio": "1.390 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No tipificada expresamente en lo consultado",
+   "fuentes": [
+    "https://eperformance.es/catalogo/"
+   ],
+   "confianza": "baja",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Sport Chrono y codificaciones",
+   "que_es": "Equipamiento posterior y activación por diagnosis",
+   "modelos": "Panamera 970 en el precio; otros a consultar",
+   "precios": [
+    {
+     "precio": "Sport Chrono Panamera 970: 990 €",
+     "iva": null,
+     "fuente": "https://eperformance.es/catalogo/",
+     "fecha": null,
+     "consultado": "2026-12-26",
+     "confianza": "alta"
+    }
+   ],
+   "dificultad": "taller con diagnosis",
+   "reversible": "sí, normalmente",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "2.9 si cambia la potencia"
+   ],
+   "exige_homologacion": "No, salvo que altere potencia, alumbrado u otros sistemas tipificados (interpretación)",
+   "fuentes": [
+    "https://eperformance.es/catalogo/",
+    "https://www.tallerbarcelona.com/marcas/porsche/",
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "media",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Audio",
+   "que_es": "Altavoces, DSP y amplificador",
+   "modelos": "todos",
+   "precios": [],
+   "dificultad": "taller de car audio",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "8.22"
+   ],
+   "exige_homologacion": "No la radio. Sí los equipos de maletero que superen la altura de los respaldos traseros",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+    "https://sounddepot.net/"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "6. Interior",
+   "nombre": "Molduras de carbono",
+   "que_es": "Sustitución o recubrimiento de inserciones",
+   "modelos": "todos",
+   "precios": [],
+   "dificultad": "casa o taller",
+   "reversible": "sí",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "No tipificada expresamente en lo consultado; no tapar zonas de airbag",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf"
+   ],
+   "confianza": "baja",
+   "notas": "Sin precio ni empresa verificados."
+  },
+  {
+   "categoria": "7. Clásicos",
+   "nombre": "Restauración y preservación",
+   "que_es": "Devolver o mantener el coche en especificación de origen",
+   "modelos": "356 a 993 y transaxle, según taller",
+   "precios": [],
+   "dificultad": "especialista",
+   "reversible": "no",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [],
+   "exige_homologacion": "Restituir a versión original es la única reforma admitida tras clasificarlo como histórico (salvo sidecar en motos)",
+   "fuentes": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2024-18614",
+    "https://typ901.net/"
+   ],
+   "confianza": "alta",
+   "notas": null
+  },
+  {
+   "categoria": "7. Clásicos",
+   "nombre": "Restomod y backdating",
+   "que_es": "Estética de una época con mecánica más moderna",
+   "modelos": "911 refrigerados por aire, p. ej. 964",
+   "precios": [],
+   "dificultad": "especialista",
+   "reversible": "no, en la práctica",
+   "dificultad_y_reversibilidad_origen": "criterio editorial del investigador, sin fuente",
+   "garantia": {
+    "efecto": null,
+    "fuente": null,
+    "confianza": "baja",
+    "nota": "No se ha podido abrir el texto oficial español de garantía / Porsche Approved (porsche.com devuelve 403)."
+   },
+   "codigos_reforma": [
+    "según trabajo: 2.x, 5.1, 7.1, 8.52"
+   ],
+   "exige_homologacion": "Sí, por cada código afectado. Puede impedir la clasificación como histórico",
+   "fuentes": [
+    "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2024-18614",
+    "https://www.valentinmotors.es/restauraciones"
+   ],
+   "confianza": "alta",
+   "notas": "Sin precio español verificado."
+  }
+ ],
+ "homologacion": [
+  {
+   "tema": "Norma y manual vigentes",
+   "respuesta": "RD 866/2010 y Manual de Reformas, 7ª revisión, corrección 2ª, aprobada por Resolución de 27 de enero de 2026 y en vigor al día siguiente de publicarse en el BOE (5 de febrero).",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://boe.es/boe/dias/2026/02/05/pdfs/BOE-A-2026-2709.pdf",
+   "pagina_pdf": null,
+   "fecha": "2026-02-05",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Qué es una reforma",
+   "respuesta": "Modificación posterior a la matriculación que cambia características del vehículo o puede alterar los requisitos reglamentarios, incluida cualquier que modifique datos de la tarjeta ITV.",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154",
+   "pagina_pdf": null,
+   "fecha": "2010-07-14",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Trámite y plazo",
+   "respuesta": "Tras la reforma hay que presentar el vehículo a inspección en un máximo de 15 días con la documentación del Manual. Si es favorable, se diligencia la tarjeta ITV o se expide otra.",
+   "codigo_reforma": null,
+   "documentacion": "Según código",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154",
+   "pagina_pdf": null,
+   "fecha": "2010-07-14",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Cambio de color o vinilo",
+   "respuesta": "La variación de color no es reforma. En turismos (M1), si la ITV la detecta en la inspección periódica, la anota en la tarjeta cuando el color ya constaba en ella.",
+   "codigo_reforma": null,
+   "documentacion": "Ninguna previa",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": 4,
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": "El Manual no menciona el vinilo: se aplica por ser variación de color."
+  },
+  {
+   "tema": "Cambio de color y DGT",
+   "respuesta": "RACE recomienda actualizar el dato en el Registro de Vehículos tras anotarlo en la ITV si el color figura en la ficha, y avisar al seguro. Tasa citada: 8,67 €.",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://www.race.es/cambio-de-color-coche",
+   "pagina_pdf": null,
+   "fecha": "2026-10-20",
+   "confianza": "media",
+   "nota": "No se pudo abrir la sede de la DGT (sin conexión): no se confirma que comunicarlo sea obligatorio."
+  },
+  {
+   "tema": "Llantas y separadores que cambian el ancho de vía",
+   "respuesta": "Son reforma. Proyecto técnico solo si se exceden 60 mm en turismos (150 mm en todoterreno). Volver a la vía original desde menos de 60 mm se anota por diligencia.",
+   "codigo_reforma": "4.4",
+   "documentacion": "Informe de conformidad + certificado de taller; con proyecto y certificación si excede 60 mm",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "87-89",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": "HomologarFácil afirma que siempre hace falta proyecto; el Manual dice lo contrario."
+  },
+  {
+   "tema": "Neumáticos",
+   "respuesta": "Equivalentes (no reforma): índice de carga y código de velocidad iguales o superiores, diámetro exterior con tolerancia del 3 % y llanta adecuada. Los no equivalentes incluidos en la homologación de tipo solo requieren diligencia.",
+   "codigo_reforma": "4.5",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "90-92",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Suspensión y muelles",
+   "respuesta": "Son reforma. No lo son las barras de unión entre torretas.",
+   "codigo_reforma": "5.1",
+   "documentacion": "Proyecto técnico + certificación final de obra + informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "93-95",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Escape",
+   "respuesta": "No es reforma cambiar silenciosos por otros que cumplan la Directiva 96/20/CE ni catalizadores conformes a la 98/77/CE. Tampoco los embellecedores que no afecten al silencioso trasero.",
+   "codigo_reforma": "2.6",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "38-39",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Reprogramación",
+   "respuesta": "Es reforma si puede variar la potencia máxima. Si cambia la velocidad máxima, hay que adecuar el código de velocidad de los neumáticos.",
+   "codigo_reforma": "2.9",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "45-46",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Frenos",
+   "respuesta": "Modificar las características del sistema es reforma. Con ESC de serie, solo si es posible reprogramarlo adecuadamente.",
+   "codigo_reforma": "7.1",
+   "documentacion": "Proyecto técnico + certificación final de obra + informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "108-109",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Alerones, paragolpes, pasos de rueda y taloneras",
+   "respuesta": "Son reforma. No lo son molduras no metálicas pegadas, embellecedores de escape o de espejos, ni cámaras y sensores de aparcamiento. Las taloneras de hasta el 3 % de la masa van sin proyecto.",
+   "codigo_reforma": "8.52",
+   "documentacion": "Proyecto técnico + certificación final de obra + informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "161-165",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Faros y pilotos",
+   "respuesta": "No es reforma: recambios; lámparas LED homologadas en faro de incandescencia; pilotos laterales y traseros LED homologados en su sitio original. El resto de sustituciones, sí.",
+   "codigo_reforma": "9.2",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "187-189",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Pantalla y radio",
+   "respuesta": "No es reforma la radio ni el navegador o multimedia en el hueco de origen del salpicadero. Una pantalla añadida en otro punto del salpicadero sí.",
+   "codigo_reforma": "8.20",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "133-135",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Volante",
+   "respuesta": "No se puede cambiar uno con airbag por otro sin él. Sin airbag de origen, no es reforma si el diámetro varía hasta un 10 %.",
+   "codigo_reforma": "6.3",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "101-102",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Asientos",
+   "respuesta": "Sustituir o modificar asientos es reforma. Retirar airbags laterales solo se permite si eran opcionales.",
+   "codigo_reforma": "8.10",
+   "documentacion": "Informe de conformidad + certificado de taller",
+   "fuente": "https://industria.gob.es/Calidad-Industrial/vehiculos/Documents/Manual%20de%20Reformas%20de%20Veh%C3%ADculos%20Revisi%C3%B3n%207.2.pdf",
+   "pagina_pdf": "126-128",
+   "fecha": "enero 2026",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Láminas en lunas",
+   "respuesta": "No se permite ninguna lámina ni filtro en parabrisas ni ventanillas laterales delanteras, salvo filtros UV para personas con lupus en las condiciones de la orden.",
+   "codigo_reforma": null,
+   "documentacion": "Certificado de la lámina",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-3813",
+   "pagina_pdf": null,
+   "fecha": "2012-03-17",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Láminas en ITV",
+   "respuesta": "Con lámina homologada no hace falta inspección extraordinaria; conviene llevar el certificado del fabricante cumplimentado por el taller. Exige dos retrovisores exteriores.",
+   "codigo_reforma": null,
+   "documentacion": "Certificado de homologación de la lámina",
+   "fuente": "https://www.motor.es/noticias/lunas-tintadas-itv-202073966.html",
+   "pagina_pdf": null,
+   "fecha": "2020-12-24",
+   "confianza": "media",
+   "nota": null
+  },
+  {
+   "tema": "Vehículos históricos",
+   "respuesta": "No se admiten reformas que comprometan la originalidad o alteren sustancialmente la estética. Se admiten las previas habituales en el periodo de producción y hasta 15 años después. Una vez clasificado, solo restituir a una versión original.",
+   "codigo_reforma": null,
+   "documentacion": "Anexos I, III o IV según el caso",
+   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-18614",
+   "pagina_pdf": null,
+   "fecha": "2024-09-18",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "tema": "Coste de tramitación: Escape",
+   "respuesta": "desde 120 €; suspensión roscada desde 150 €; llantas y neumáticos desde 100 €; luces desde 100 €. Tasas de ITV aparte (40-60 €)",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://homologatotal.es/precios-de-homologacion-de-vehiculos/",
+   "pagina_pdf": null,
+   "fecha": "2026-06-15",
+   "confianza": "media",
+   "nota": "Tarifa comercial, no oficial."
+  },
+  {
+   "tema": "Coste de tramitación: Varias",
+   "respuesta": "escape, llantas o faros desde 189 €; suspensión desde 199 €; alerón o paragolpes desde 219 €",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://gomisingenieria.es/precios/",
+   "pagina_pdf": null,
+   "fecha": null,
+   "confianza": "media",
+   "nota": "Tarifa comercial, no oficial."
+  },
+  {
+   "tema": "Coste de tramitación: Varias",
+   "respuesta": "suspensión 150 €; llantas, neumáticos y separadores 150 €; alerón 150 €. Tasa de ITV aparte",
+   "codigo_reforma": null,
+   "documentacion": null,
+   "fuente": "https://www.ingenaga.com/homologar-coche/",
+   "pagina_pdf": null,
+   "fecha": "2026-12-20",
+   "confianza": "media",
+   "nota": "Tarifa comercial, no oficial."
+  }
+ ],
+ "empresas": [
+  {
+   "nombre": "Valentín Motors",
+   "ciudad": "Barcelona y Leganés (Madrid)",
+   "web": "https://www.valentinmotors.es/",
+   "especialidad": "Taller, restauración, backdating, restomod, tapicería y personalización",
+   "evidencia_porsche": "Declara trabajar solo con Porsche desde 1979",
+   "fuente": "https://www.valentinmotors.es/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Grupo Motorsport (Galileo Motorsport)",
+   "ciudad": "Madrid y Alcobendas",
+   "web": "https://galileo-motorsport.com/",
+   "especialidad": "Mantenimiento, diagnosis y reparación",
+   "evidencia_porsche": "Página propia de taller Porsche independiente; cita equipos PIWIS",
+   "fuente": "https://galileo-motorsport.com/taller-de-porsche-independientes-talleres-de-porsche/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Taller Barcelona",
+   "ciudad": "Sant Joan Despí (Barcelona)",
+   "web": "https://www.tallerbarcelona.com/",
+   "especialidad": "Mecánica, reprogramación de ECU y codificaciones",
+   "evidencia_porsche": "Página específica de Porsche",
+   "fuente": "https://www.tallerbarcelona.com/marcas/porsche/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Typ901",
+   "ciudad": "Sant Andreu de la Barca (Barcelona)",
+   "web": "https://typ901.net/",
+   "especialidad": "Restauración: carrocería, motores, interiores y llantas Fuchs",
+   "evidencia_porsche": "Se dedica a Porsche clásicos",
+   "fuente": "https://typ901.net/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Sauri Classics",
+   "ciudad": "Vitoria-Gasteiz",
+   "web": "https://sauriclassics.com/es",
+   "especialidad": "Restauración, restomod y mantenimiento",
+   "evidencia_porsche": "Página \"Especialistas en Porsche\"",
+   "fuente": "https://sauriclassics.com/es/especialistas/porsche",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Centro Porsche Barcelona",
+   "ciudad": "Barcelona",
+   "web": null,
+   "especialidad": "Red oficial; Porsche Classic Partner",
+   "evidencia_porsche": "Primer Classic Partner de España; en la lista de centros de Manthey",
+   "fuente": "https://porscheeveryday.es/noticias/inaugurado-el-primer-porsche-classic-partner-de-espana",
+   "web_activa": null,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Certificación de 2016; vigencia no confirmada."
+  },
+  {
+   "nombre": "Centro Porsche Madrid Norte",
+   "ciudad": "Madrid",
+   "web": null,
+   "especialidad": "Red oficial; Porsche Classic Partner; montó un PCCM Plus según Porsche",
+   "evidencia_porsche": "Certificado Classic Partner; en la lista de Manthey",
+   "fuente": "https://porscheeveryday.es/noticias/centro-porsche-madrid-norte-certificado-como-classic-partner",
+   "web_activa": null,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Certificación de 2018; vigencia no confirmada."
+  },
+  {
+   "nombre": "Centro Porsche Marbella",
+   "ciudad": "Marbella (Málaga)",
+   "web": null,
+   "especialidad": "Red oficial; kits Manthey",
+   "evidencia_porsche": "En la lista de centros de Manthey",
+   "fuente": "https://www.manthey-racing.com/kit-911-gt3-9922",
+   "web_activa": null,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "nombre": "PPF Madrid",
+   "ciudad": "Zona de Madrid",
+   "web": "https://www.ppfmadrid.es/",
+   "especialidad": "PPF (Xpel, Premium Shield)",
+   "evidencia_porsche": "Proyectos publicados: 992 Carrera, GT4 RS y 911 Carrera",
+   "fuente": "https://www.ppfmadrid.es/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "La Vera Garage",
+   "ciudad": "Fuenlabrada (Madrid)",
+   "web": "https://laveragarage.com/",
+   "especialidad": "Vinilo, PPF y detailing",
+   "evidencia_porsche": "Proyecto publicado: 911 Carrera en negro mate",
+   "fuente": "https://laveragarage.com/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "WrappingMania",
+   "ciudad": "Getafe y San Martín de la Vega (Madrid), Barcelona y Valencia",
+   "web": "https://wrappingmania.es/",
+   "especialidad": "Vinilo integral, PPF y tintado",
+   "evidencia_porsche": "Trabajos publicados: Taycan y Cayenne",
+   "fuente": "https://www.wrappingmadrid.es/galeria-de-trabajos/cambio-de-color-porsche-taycan",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Vinilcenter",
+   "ciudad": "Cabezo de Torres (Murcia)",
+   "web": "https://vinilcenter.es/",
+   "especialidad": "Vinilo y PPF",
+   "evidencia_porsche": "Proyecto publicado: Porsche 911 \"Cars\"",
+   "fuente": "https://vinilcenter.es/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Detail Park",
+   "ciudad": "Alicante",
+   "web": "https://detailpark.com/",
+   "especialidad": "Vinilo, PPF, llantas y detailing",
+   "evidencia_porsche": "Proyecto publicado: Taycan en negro satinado",
+   "fuente": "https://detailpark.com/vinilado-de-coches/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "ePerformance",
+   "ciudad": "Fuenlabrada (Madrid)",
+   "web": "https://eperformance.es/",
+   "especialidad": "Pantallas, CarPlay, cuadros digitales, iluminación, volantes, vinilo y PPF",
+   "evidencia_porsche": "Catálogo con decenas de productos para Cayenne, Macan, Panamera, Taycan y 718",
+   "fuente": "https://eperformance.es/catalogo/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Ortecon",
+   "ciudad": "Cervelló (Barcelona)",
+   "web": "https://ortecon.com/",
+   "especialidad": "Tapizado de volantes e interiores",
+   "evidencia_porsche": "Categoría propia de volantes Porsche",
+   "fuente": "https://ortecon.com/categoria-producto/disenos-por-marcas/porsche/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Tapizados EMG",
+   "ciudad": "Asturias (CP 33199)",
+   "web": "https://www.tapizadosemg.com/",
+   "especialidad": "Tapizado de asientos",
+   "evidencia_porsche": "Página sobre asientos del 911 Carrera S",
+   "fuente": "https://www.tapizadosemg.com/fotos/img/5962708",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Su portada se centra en asientos de moto."
+  },
+  {
+   "nombre": "Sound Depot",
+   "ciudad": "Beniparrell (Valencia)",
+   "web": "https://sounddepot.net/",
+   "especialidad": "Car audio y calibración DSP",
+   "evidencia_porsche": "Cita Porsche entre sus coches habituales y soluciones por marca",
+   "fuente": "https://sounddepot.net/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Tecnocar Electronics",
+   "ciudad": "Xàtiva (Valencia)",
+   "web": "https://tecnocarelectronics.com/",
+   "especialidad": "CarPlay, cuadros digitales y electrónica",
+   "evidencia_porsche": "Interfaz PCM 3.1 con instalación en taller",
+   "fuente": "https://tecnocarelectronics.com/interface-carplay-porsche-sistema-pcm-3-1/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Málaga Sport Tuning",
+   "ciudad": "Málaga",
+   "web": "https://malagasporttuning.com/",
+   "especialidad": "Multimedia, tintado y car wrapping",
+   "evidencia_porsche": "CarPlay PCM 3.1 con instalación incluida",
+   "fuente": "https://malagasporttuning.com/tienda/multimedia/interface-carplay-android-auto/porsche-interface-carplay-android-auto/version-pcm3-1-2010-2016/porche-pcm-3-1-carplay-android-auto-video-interface/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Maxisonido Autohifi",
+   "ciudad": "Córdoba",
+   "web": "https://maxisonido.com/",
+   "especialidad": "Multimedia y car audio",
+   "evidencia_porsche": "Interfaz CarPlay para PCM 3.1",
+   "fuente": "https://maxisonido.com/tienda/carplay-para-porsche-pcm-3-1/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": "No se confirmó montaje propio."
+  },
+  {
+   "nombre": "Madrid Audio",
+   "ciudad": "Las Rozas (Madrid)",
+   "web": "https://madridaudio.com/",
+   "especialidad": "Pantallas y car audio",
+   "evidencia_porsche": "Pantalla Alpine instalada en Cayenne",
+   "fuente": "https://madridaudio.com/producto/pantalla-con-carplay-o-android-auto-para-porsche-cayenne-con-instalacion-premium-incluida/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "AudioMotor",
+   "ciudad": "Barcelona",
+   "web": "https://www.audiomotor.es/",
+   "especialidad": "Pantallas Android con montaje en taller",
+   "evidencia_porsche": "Pantallas para 911, 997, 987 y Cayenne",
+   "fuente": "https://www.audiomotor.es/porsche/671-radio-android-para-porsche-911-997-987-cayman-boxster-1998-2006.html",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Tradetec",
+   "ciudad": "Vigo",
+   "web": "https://www.tradetecglobal.com/es/",
+   "especialidad": "Módulos CarPlay y pantallas; anuncia servicio de montaje",
+   "evidencia_porsche": "Módulos PCM 3.0 y 3.1",
+   "fuente": "https://www.tradetecglobal.com/es/porsche-interface-carplay-android/250307-modulo-carplay-y-android-auto-porsche-pcm-30-inalambrico-tr3911.html",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "ICC Tuning",
+   "ciudad": "Paterna (Valencia)",
+   "web": "https://icctuning.com/",
+   "especialidad": "Se declara distribuidor e importador oficial de KW, ST y BBS",
+   "evidencia_porsche": "Artículo sobre KW DDC para 997",
+   "fuente": "https://icctuning.com/kw-ddc-plug-and-play-porsche-911-997/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "BBSport",
+   "ciudad": "Montmeló (Barcelona)",
+   "web": "https://www.bbsport.com/",
+   "especialidad": "Suspensiones y escapes",
+   "evidencia_porsche": "KW V3 para 991 y Akrapovič para 991.2",
+   "fuente": "https://www.bbsport.com/kw-suspension/suspension-roscada-kw-v3-porsche-911-991-2011-2019",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "DSLC Automotive",
+   "ciudad": "Blanes (Girona)",
+   "web": "https://dslcautomotive.com/",
+   "especialidad": "Escapes y suspensión con montaje en taller",
+   "evidencia_porsche": "Akrapovič para 991.2 con montaje opcional",
+   "fuente": "https://dslcautomotive.com/store/escapes/escape-akrapovic-porsche-911-carrera-cabriolet-targa-s-4-4s-gts-991-2/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "allDesign",
+   "ciudad": null,
+   "web": "https://alldesign.es/",
+   "especialidad": "Se declara importador oficial de TechArt para Porsche en España y Portugal",
+   "evidencia_porsche": "Catálogo TechArt para 991 Turbo",
+   "fuente": "https://alldesign.es/categoria-producto/exterior/techart/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Prensa antigua citaba a MT-Performance como importador."
+  },
+  {
+   "nombre": "JBCustoms",
+   "ciudad": "Marbella (Málaga) y Pedreguer (Alicante)",
+   "web": "https://jbcustoms.es/",
+   "especialidad": "Componentes y personalización de gama alta",
+   "evidencia_porsche": "Akrapovič para 992",
+   "fuente": "https://jbcustoms.es/sistema-de-escape-akrapovic-porsche-911-coupe-992-2019-2024",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "nombre": "Vagspeed Motorsport",
+   "ciudad": "Cobeña (Madrid)",
+   "web": "https://vagspeedmotorsport.com/",
+   "especialidad": "Reprogramación y piezas",
+   "evidencia_porsche": "Página de reprogramación del 911 Turbo 2021-2025",
+   "fuente": "https://vagspeedmotorsport.com/product-vehicle/porsche-911-2021-2025-turbo-%C2%B7-3-7l-%C2%B7-6-cilindros/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "media",
+   "nota": null
+  },
+  {
+   "nombre": "CM Stores",
+   "ciudad": "Burriana (Castellón)",
+   "web": "https://cmstores.com/",
+   "especialidad": "Recambio de clásicos y premium",
+   "evidencia_porsche": "Llanta Fuchs para 911, 924 y 944",
+   "fuente": "https://cmstores.com/llanta-fuchs-7x16-porsche-911-1989-9146-944-1986-turbo-1989-924-turbocarrera-gt-varios-colores/",
+   "web_activa": true,
+   "comprobado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  }
+ ],
+ "marcas": [
+  {
+   "marca": "Manthey",
+   "pais": null,
+   "web": "https://www.manthey-racing.com/",
+   "web_abierta": true,
+   "productos": "Kits para GT3, GT3 RS, GT2 RS, GT4, GT4 RS y Taycan Turbo GT",
+   "distribucion_espana": "Lista Centro Porsche Madrid Norte, Marbella y Barcelona",
+   "fuente": "https://www.manthey-racing.com/kit-911-gt3-9922",
+   "consultado": "2026-12-26",
+   "confianza": "alta",
+   "nota": "Un resultado de búsqueda de Porsche Ibérica, no abierto (403), solo citaba instalación en Madrid Norte y Marbella."
+  },
+  {
+   "marca": "TechArt",
+   "pais": null,
+   "web": "https://www.techart.de/",
+   "web_abierta": true,
+   "productos": "Aerodinámica e individualización de Porsche",
+   "distribucion_espana": "allDesign se declara importador oficial",
+   "fuente": "https://alldesign.es/categoria-producto/exterior/techart/",
+   "consultado": "2026-12-26",
+   "confianza": "media",
+   "nota": "No confirmado por TechArt."
+  },
+  {
+   "marca": "KW",
+   "pais": null,
+   "web": "https://www.kwsuspensions.com/",
+   "web_abierta": true,
+   "productos": "Suspensiones roscadas y DDC",
+   "distribucion_espana": "ICC Tuning; también en BBSport",
+   "fuente": "https://icctuning.com/kw-suspensions-30-aniversario-distribuidor-oficial/",
+   "consultado": "2026-12-26",
+   "confianza": "alta",
+   "nota": null
+  },
+  {
+   "marca": "BBS",
+   "pais": null,
+   "web": "https://www.bbs.com/",
+   "web_abierta": true,
+   "productos": "Llantas",
+   "distribucion_espana": "ICC Tuning",
+   "fuente": "https://icctuning.com/kw-suspensions-30-aniversario-distribuidor-oficial/",
+   "consultado": "2026-12-26",
+   "confianza": "alta",
+   "nota": "Sin precio verificado para Porsche."
+  },
+  {
+   "marca": "Akrapovič",
+   "pais": null,
+   "web": "https://www.akrapovic.com/",
+   "web_abierta": true,
+   "productos": "Escapes",
+   "distribucion_espana": "Venta en BBSport, DSLC, GTR AutoParts, JBCustoms y allDesign",
+   "fuente": "https://dslcautomotive.com/store/escapes/escape-akrapovic-porsche-911-carrera-cabriolet-targa-s-4-4s-gts-991-2/",
+   "consultado": "2026-12-26",
+   "confianza": "alta",
+   "nota": "Condición de distribuidor oficial no confirmada."
+  },
+  {
+   "marca": "Bilstein",
+   "pais": null,
+   "web": "https://bilstein.com/",
+   "web_abierta": true,
+   "productos": "Amortiguadores y kits B12",
+   "distribucion_espana": "Venta en BBSport",
+   "fuente": "https://www.bbsport.com/bilstein-b12-sportkit/kit-suspension-bilstein-b12-pro-kit-porsche-911-991-carrera-4-4s-con-pasm-2012-2019",
+   "consultado": "2026-12-26",
+   "confianza": "media",
+   "nota": null
+  },
+  {
+   "marca": "Eibach",
+   "pais": null,
+   "web": "https://www.eibach.com/",
+   "web_abierta": true,
+   "productos": "Muelles y separadores",
+   "distribucion_espana": "muelleseibach.es y Tunershop",
+   "fuente": "https://www.muelleseibach.es/es/separadores-eibach-prospacers/6663-kit-separadores-porsche-911-997-23mm-6663.html",
+   "consultado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Tunershop opera como GmbH."
+  },
+  {
+   "marca": "Fuchs",
+   "pais": null,
+   "web": "https://www.fuchsfelge.com/",
+   "web_abierta": false,
+   "productos": "Llantas forjadas clásicas",
+   "distribucion_espana": "CM Stores vende llanta anunciada como Fuchs",
+   "fuente": "https://cmstores.com/llanta-fuchs-7x16-porsche-911-1989-9146-944-1986-turbo-1989-924-turbocarrera-gt-varios-colores/",
+   "consultado": "2026-12-26",
+   "confianza": "baja",
+   "nota": "Web del fabricante no respondió. MundoLlantas vende \"Fuchs style\", que son réplicas."
+  },
+  {
+   "marca": "OZ Racing",
+   "pais": null,
+   "web": "https://www.ozracing.com/es/",
+   "web_abierta": true,
+   "productos": "Llantas",
+   "distribucion_espana": null,
+   "fuente": "https://www.ozracing.com/es/",
+   "consultado": "2026-12-26",
+   "confianza": "media",
+   "nota": "Sin distribuidor español verificado."
+  },
+  {
+   "marca": "Moshammer",
+   "pais": null,
+   "web": "https://moshammer.com/",
+   "web_abierta": true,
+   "productos": "Alerones y carrocería para Porsche",
+   "distribucion_espana": "Venta directa online con IVA del 21 %",
+   "fuente": "https://moshammer.com/product/991-1-ducktail-evo",
+   "consultado": "2026-12-26",
+   "confianza": "media",
+   "nota": null
+  }
+ ],
+ "valor_reventa": [
+  {
+   "afirmacion": "El historial, la conservación de las especificaciones originales y la documentación contribuyen a preservar el valor de un Porsche.",
+   "fuente": "https://porscheeveryday.es/blog/garantia-porsche-approved-lujo-y-placer-de-conduccion-ilimitados",
+   "fecha": "2026-06-25",
+   "confianza": "media",
+   "nota": "Fuente de la marca, con interés comercial."
+  },
+  {
+   "afirmacion": "En coleccionismo, un coche original conservado suele valer más que uno sobre-restaurado.",
+   "fuente": "https://iconcar.com/es/blog/restore-or-preserve-classic-cars",
+   "fecha": "2026-09-02",
+   "confianza": "media",
+   "nota": "Ejemplos de Ferrari y Mercedes; no cuantifica el efecto en Porsche."
+  }
+ ],
+ "dudas": [
+  "Garantía: no se pudo abrir el texto oficial español de garantía ni de Porsche Approved. No afirmar que una modificación la anula o la respeta, salvo el caso Manthey citado por prensa.",
+  "km77 atribuye al Manual una frase sobre vinilo y homologación que no aparece en la versión 7.2 (el texto no contiene la palabra \"vinilo\"). No reutilizar esa cita.",
+  "RACE y Vinilcenter hablan de anotar el color en la ITV; el Manual lo limita a la inspección periódica y solo si el color ya constaba. La sede de la DGT no respondió: falta confirmar si hay obligación ante Tráfico.",
+  "Separadores: HomologarFácil dice que siempre llevan proyecto; el Manual, solo por encima de 60 mm en turismos.",
+  "Precios de PCCM y PCCM Plus de 2021 y 2023; falta tarifa actual y el precio del PCCM Plus 2026.",
+  "Precios de Tecnocar: 612,20 € se deduce de la ficha, que muestra varios importes juntos.",
+  "Fuchs en CM Stores: la ficha muestra 537,47 € y otros importes por acabado (239,95-435,50 €) sin aclarar cómo se combinan.",
+  "Sin precio ni empresa española verificados: faros PDLS, molduras de carbono, tapizado completo, kits de freno, restomod, activación de CarPlay en PCM 4.0 y llantas BBS/OZ.",
+  "Mr12Volt, Continental y Pioneer no se investigaron a fondo; Alpine solo aparece en Madrid Audio.",
+  "LYNX Bespoke Cars (Madrid, restomod de 911) aparece en topcarnews.net el 23-12-2026, pero la dirección web probada (lynxbespokecars.com) no respondió. Excluida de empresas.",
+  "Restaurar Coche y Reparación de Llantas Barcelona excluidas de empresas: comparten zona y, en el segundo caso, dirección con Taller Barcelona; podrían ser del mismo grupo.",
+  "Icon Custom, Vinyl Art Wraps y Real Wrap 4 Life están activas, pero no se encontró evidencia de trabajos en Porsche. Excluidas de empresas.",
+  "La evidencia procede de las webs de las propias empresas; no se ha contactado con ninguna ni verificado calidad, licencias o certificaciones.",
+  "Dificultad y reversibilidad son criterio editorial salvo donde se indica otra cosa.",
+  "Las notas \"(interpretación)\" no están escritas así en la norma: conviene revisión por un ingeniero de homologaciones antes de publicar."
+ ]
+}

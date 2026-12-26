@@ -16,7 +16,9 @@ import re
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 SITE = 'https://motoratlas.es'
 DESC = ('Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, '
-        'precios de segunda mano, concesionarios oficiales y comparativas. Idioma: español.')
+        'precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: '
+        'selector de motor y de eléctricos, ayudas, gastos y seguros. Idioma: español.')
+GUIAS = ['que-coche-me-compro', 'que-coche-electrico-comprar', 'ayudas-coche', 'gastos-coche', 'seguros-coche', 'porsche/modificaciones']
 
 
 def front(path):
@@ -51,13 +53,26 @@ def models():
     return rows
 
 
+def guias():
+    """Título y descripción de las páginas de scripts/genera_guias.py."""
+    rows = []
+    for r in GUIAS:
+        s = open(os.path.join(ROOT, *r.split('/')) + '.html', encoding='utf-8').read()
+        t = re.search(r'<title>(.*?) \| MotorAtlas</title>', s).group(1)
+        d = re.search(r'<meta name="description" content="(.*?)">', s).group(1)
+        rows.append({'title': html.unescape(t), 'desc': html.unescape(d), 'url': f'{SITE}/{r}'})
+    return rows
+
+
 def dealers():
     return len(glob.glob(os.path.join(ROOT, 'porsche', 'concesionarios', '*.html')))
 
 
 def llms():
     ps, ms = posts(), models()
-    out = ['# MotorAtlas', '', '> ' + DESC, '', '## Modelos Porsche']
+    out = ['# MotorAtlas', '', '> ' + DESC, '', '## Herramientas para comprar coche']
+    out += [f"- [{g['title']}]({g['url']}): {g['desc']}" for g in guias()]
+    out += ['', '## Modelos Porsche']
     out += [f"- [{m['title']}]({m['url']}): {m['desc']}" for m in ms]
     out += ['', '## Guías y artículos']
     out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in ps]

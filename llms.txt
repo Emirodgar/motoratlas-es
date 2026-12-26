@@ -1,6 +1,14 @@
 # MotorAtlas
 
-> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. Idioma: español.
+> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: selector de motor y de eléctricos, ayudas, gastos y seguros. Idioma: español.
+
+## Herramientas para comprar coche
+- [¿Qué coche me compro? Gasolina, híbrido o eléctrico](https://motoratlas.es/que-coche-me-compro): Dinos cuántos kilómetros haces, si puedes enchufar y tu presupuesto: comparamos gasolina, diésel, híbrido, enchufable y eléctrico con costes reales en España.
+- [¿Qué coche eléctrico comprar en España? Selector y precios](https://motoratlas.es/que-coche-electrico-comprar): Selector de coches eléctricos en España: filtra 78 modelos por presupuesto, tipo, autonomía por autovía y maletero. Con precios, WLTP y tiempo de carga.
+- [Ayudas para comprar coche: Auto+, IRPF y comunidades](https://motoratlas.es/ayudas-coche): Qué ayudas para comprar coche siguen abiertas: estado del Plan Auto+, deducción del 15 % en el IRPF, planes por comunidad e impuesto de circulación. Con calculadora.
+- [Cuánto cuesta mantener un coche en España: calculadora](https://motoratlas.es/gastos-coche): Calcula lo que cuesta tu coche al año: combustible, seguro, impuesto de circulación, ITV, taller y pérdida de valor. Con tarifas por ciudad y comunidad.
+- [Precio del seguro de coche: evolución y compañías](https://motoratlas.es/seguros-coche): El seguro de coche ha subido un 33 % desde mayo de 2023. Evolución desde 2002, precio por compañía y calculadora para saber si tu recibo ha subido de más.
+- [Modificar un Porsche: pantalla, vinilo, llantas y talleres](https://motoratlas.es/porsche/modificaciones): Qué puedes cambiar en un Porsche por tu cuenta: CarPlay, vinilo, llantas, escape o interior. Precio orientativo, empresas en España y qué hay que homologar en la ITV.
 
 ## Modelos Porsche
 - [Porsche 718 (Boxster / Cayman)](https://motoratlas.es/porsche/modelos/718): Ficha técnica del Porsche 718 Boxster y Cayman centrada en fiabilidad, coste de mantenimiento y precio de lanzamiento y reventa de cada generación, del 986 al 718 actual.
