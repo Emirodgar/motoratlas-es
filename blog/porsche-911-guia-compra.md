@@ -24,7 +24,7 @@ Si quieres el contexto completo —quién fundó Porsche, de dónde viene su nom
 
 ## Fiabilidad por generación: qué comprar y qué vigilar
 
-Las más fiables según nuestro índice son la 992, la 997.2 y la 993, seguidas de la 991.1. Las otras refrigeradas por aire, la G-Model y la 964, retienen muy bien su valor pero puntúan más bajo, por los tensores de la distribución y las fugas de aceite. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
+Las más fiables según nuestro índice son la 992, la 997.2 y la 993, seguidas de la 991.1. Las otras refrigeradas por aire, la G-Model y la 964, puntúan más bajo, por los tensores de la distribución y las fugas de aceite. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
 
 | Generación | Índice de fiabilidad | Fallo más común | Criticidad |
 | :-- | :-- | :-- | :-- |
@@ -44,17 +44,17 @@ Dos generaciones merecen mención aparte. La **996** (1998-2004) es la del temid
 
 El 911 Carrera (992) actual tiene un coste real de propiedad estimado de unos **74.500 € a 5 años**, sumando depreciación, mantenimiento, seguro y combustible. El mantenimiento programado por sí solo ronda los **4.500 € a 5 años**. El 911 GT3, en cambio, escapa a esta lógica: gracias a su fuerte apreciación en el mercado de coleccionista, su coste real de propiedad puede quedarse en unos 27.000 € pese a tener el mantenimiento más caro de la gama. Puedes calcular el desglose completo, con cualquier otro modelo de comparación, en la [calculadora de coste real de propiedad](/porsche/coste-real).
 
-## Valor de mercado: qué generación se revaloriza y cuál sigue cayendo
+## Valor de mercado: cuánto se pide por cada generación
 
-El comportamiento del 911 en el mercado de segunda mano es de los más peculiares del sector del automóvil: mientras la mayoría de coches solo pierden valor, varias generaciones del 911 llevan años subiendo de precio.
+Estas son las medianas de los anuncios en España de diciembre de 2026. Mezclan todas las versiones de cada generación y son precios pedidos, no de venta.
 
-- **G-Model y 993** (refrigeradas por aire): apreciación constante y fuerte. Nuestra ficha sitúa un 993 en buen estado en torno a los 120.000 €, muy por encima de su precio de lanzamiento; en los anuncios de octubre de 2026 solo hay 4 ejemplares, de 30.000 a 115.000 €, así que los precios varían mucho según estado y originalidad.
-- **996**: tocó fondo hace años y ahora empieza a apreciarse, aunque sigue siendo la puerta de entrada más barata a un 911 (mediana de unos 45.000 € en los anuncios de octubre de 2026, con ejemplares desde unos 28.000 €).
-- **997.2**: muy estable, retiene su valor excepcionalmente bien gracias a su fiabilidad.
-- **991.1**: depreciación suave.
+- **G-Model y 993** (refrigeradas por aire): 96.000 € en el G-Model, casi cuatro veces su precio de lanzamiento. Del 993 solo hay 3 anuncios, muy pocos para dar una mediana fiable.
+- **996**: 48.450 €, la puerta de entrada más barata a un 911.
+- **997.1 y 997.2**: 67.945 € y 92.500 €. El 997.2 se paga más y es bastante más fiable.
+- **991.1 y 991.2**: 93.750 € y 119.180 €.
 - **992**: en un Carrera calculamos unos 45.000 € de depreciación en 5 años. La mediana de los anuncios es mucho más alta (199.900 € en diciembre de 2026) porque mezcla todas las versiones, del Carrera al GT3 RS.
 
-El desglose completo, con la evolución de precio año a año de cada generación, está en la [calculadora de precio de segunda mano y depreciación](/porsche/precio-segunda-mano); los precios reales de los anuncios por generación, del G al 992, están en nuestros [datos de precio del 911 de segunda mano](/porsche/911-segunda-mano). Si lo que buscas es el precio de un 911 nuevo, la [evolución de precios de lanzamiento](/porsche/precios) tiene el histórico completo: el 911 Carrera actual (992.2) parte de unos 148.500 €.
+El rango de cada generación y su evolución mensual están en los [precios de segunda mano](/porsche/precio-segunda-mano); los anuncios por kilometraje, del G al 992, están en nuestros [datos de precio del 911 de segunda mano](/porsche/911-segunda-mano). Si lo que buscas es el precio de un 911 nuevo, la [evolución de precios de lanzamiento](/porsche/precios) tiene el histórico completo: el 911 Carrera actual (992.2) parte de unos 148.500 €.
 
 ## Manual, PDK y la rareza que más renta
 
@@ -75,7 +75,7 @@ Si quieres comparar prestaciones y personalidad de conducción entre variantes c
 
 - **Menos de 40.000 €**: un 996 con el IMS ya sustituido y buen historial (más de un tercio de los 996 anunciados están en este rango); los G-Model y 964 se anuncian por encima de los 50.000 €.
 - **40.000-80.000 €**: la zona del 997.1 (con boroscopio ya hecho) o un 997.2 ya en la parte alta, la generación más fiable de precio accesible.
-- **80.000-120.000 €**: 991.1 o 991.2 bien equipados, con depreciación ya muy suave.
+- **80.000-120.000 €**: 991.1 o 991.2.
 - **Más de 120.000 €**: 992 actual, nuevo o de las primeras unidades de segunda mano.
 
 Si no tienes claro por dónde empezar, el [asistente "¿Qué Porsche es para mí?"](/porsche/asistente) cruza tu presupuesto, uso y preferencias para proponerte los modelos que mejor encajan.

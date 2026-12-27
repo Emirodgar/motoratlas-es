@@ -72,7 +72,7 @@ El precio depende sobre todo de si buscas un Macan **nuevo eléctrico** o uno **
 
 - **Nuevo (eléctrico)**: entre unos 82.000 € y 117.000 € de tarifa, antes de opciones. Nuestra referencia del [PVP actualizado](/porsche/precios) del Macan eléctrico es de 85.300 €.
 - **Evolución del precio de lanzamiento**: 63.100 € (base, 2016), 66.500 € (restyling, 2019), 79.600 € (Macan T, 2022) y 85.300 € (eléctrico, 2024).
-- **Segunda mano**: el Macan de primera generación ronda los 32.000 € (2014-2018), unos 42.000 € (restyling 2019-2021) y unos 68.000 € (Macan T, 2022-2024). Consulta la [evolución de precios y depreciación](/porsche/precio-segunda-mano) y los [precios reales de anuncios del Macan de segunda mano](/porsche/macan-segunda-mano) por generación y kilometraje.
+- **Segunda mano**: la mediana de los anuncios de diciembre de 2026 es de 34.990 € en la primera generación (2014-2018) y de 53.295 € en el restyling (2019-2023, Macan T incluido). Consulta los [precios de segunda mano de cada Porsche](/porsche/precio-segunda-mano) y los [precios reales de anuncios del Macan de segunda mano](/porsche/macan-segunda-mano) por generación y kilometraje.
 
 Para calcular la cuota mensual, usa la [calculadora de financiación](/porsche/financiacion); para el coste total a cinco años, el [coste real de propiedad](/porsche/coste-real).
 
@@ -264,7 +264,7 @@ Porsche ofrece dos planes de Protección de Servicio Vehicular:
 - **Verificar recalls**: Especialmente caja de transferencia en modelos tempranos
 - **Considerar garantía extendida**: Para protección contra reparaciones costosas
 
-Si buscas uno de segunda mano, lee la [guía del Macan de segunda mano](/porsche/porsche-macan-segunda-mano), compara la [evolución de precios y depreciación del Macan](/porsche/precio-segunda-mano) o utiliza el [comparador de modelos](/porsche/comparador) para verlo junto a otras opciones de la gama.
+Si buscas uno de segunda mano, lee la [guía del Macan de segunda mano](/porsche/porsche-macan-segunda-mano), mira los [precios de segunda mano de cada generación](/porsche/precio-segunda-mano) o utiliza el [comparador de modelos](/porsche/comparador) para verlo junto a otras opciones de la gama.
 
 
 ## Perspectiva futura
@@ -288,7 +288,7 @@ El Porsche Macan sigue siendo una elección sobresaliente para quienes priorizan
 
 ### ¿Cuánto cuesta un Porsche Macan?
 
-El Macan eléctrico nuevo parte de unos 82.000-85.000 € en España y llega a unos 117.000 € en la versión Turbo. De segunda mano, un Macan de combustión cuesta desde unos 32.000 € (2014-2018).
+El Macan eléctrico nuevo parte de unos 82.000-85.000 € en España y llega a unos 117.000 € en la versión Turbo. De segunda mano, la mediana de los anuncios de un Macan de 2014-2018 es de 34.990 € (diciembre de 2026).
 
 ### ¿Qué versiones tiene el Porsche Macan?
 
@@ -311,7 +311,7 @@ Entre 1.200 € y 2.000 € al año en mantenimiento de rutina, según el uso y 
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "¿Cuánto cuesta un Porsche Macan?", "acceptedAnswer": {"@type": "Answer", "text": "El Macan eléctrico nuevo parte de unos 82.000-85.000 € en España y llega a unos 117.000 € en la versión Turbo. De segunda mano, un Macan de combustión cuesta desde unos 32.000 € (2014-2018)."}},
+    {"@type": "Question", "name": "¿Cuánto cuesta un Porsche Macan?", "acceptedAnswer": {"@type": "Answer", "text": "El Macan eléctrico nuevo parte de unos 82.000-85.000 € en España y llega a unos 117.000 € en la versión Turbo. De segunda mano, la mediana de los anuncios de un Macan de 2014-2018 es de 34.990 € (diciembre de 2026)."}},
     {"@type": "Question", "name": "¿Qué versiones tiene el Porsche Macan?", "acceptedAnswer": {"@type": "Answer", "text": "El Macan eléctrico se ofrece en versiones Macan, 4, 4S, GTS y Turbo. El Macan de combustión anterior tuvo las versiones base, T, S y GTS."}},
     {"@type": "Question", "name": "¿Existe el Porsche Macan 5?", "acceptedAnswer": {"@type": "Answer", "text": "No. Porsche no vende un modelo llamado Macan 5. Quien lo busca suele referirse al Macan eléctrico actual o al Macan 4."}},
     {"@type": "Question", "name": "¿Es fiable el Porsche Macan?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en general. J.D. Power 2025 le da 84/100 en calidad y fiabilidad. Los primeros años (2015-2016) dieron más problemas en la caja de transferencia y el sistema de infoentretenimiento."}},
