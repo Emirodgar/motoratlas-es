@@ -1,5 +1,96 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:2456608804226036123",
+    "url": "https://www.waz-online.de/lokales/wolfsburg/audi-und-porsche-2027-diese-neuheiten-bringen-die-vw-toechter-auf-den-markt-LSMJ5U5AN5C7VDPH5JL5YMTRPQ.html",
+    "source": "waz-online.de",
+    "published": "2026-12-27T19:37:24Z",
+    "headline": "Porsche y Audi preparan una ofensiva de novedades para 2027 tras sus recientes dificultades",
+    "excerpt": "Las dos marcas prémium del grupo Volkswagen proyectan nuevos lanzamientos de cara a 2027 con el objetivo de revitalizar su posición en el mercado tras un ejercicio marcado por diversos contratiempos.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Si contemplas comprar nuevo a medio plazo, conviene seguir este calendario de lanzamientos para anticipar renovaciones profundas de gama o descuentos en los modelos salientes.",
+    "links": [
+      "comparador",
+      "opiniones"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17327461912019123297",
+    "url": "https://www.16valvulas.com.ar/porsche-ya-tiene-fecha-para-el-debut-del-nuevo-718-boxster-electrico-sera-el-23-de-febrero/",
+    "source": "16valvulas.com.ar",
+    "published": "2026-12-27T18:03:42Z",
+    "headline": "El nuevo Porsche 718 Boxster eléctrico ya tiene fecha de presentación: debutará el 23 de febrero",
+    "excerpt": "Porsche ultima el relevo generacional de su descapotable con mecánica 100 % eléctrica, cuya puesta de largo oficial está programada para finales del próximo mes de febrero.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "El paso definitivo a la propulsión eléctrica marcará el fin del 718 térmico, un cambio generacional que previsiblemente sostendrá los valores de reventa de las versiones de gasolina usadas.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9563241719470599170",
+    "url": "https://sportscardigest.com/porsche-356-buyers-guide/",
+    "source": "sportscardigest.com",
+    "published": "2026-12-27T17:46:08Z",
+    "headline": "Guía de compra del Porsche 356: cotizaciones, zonas críticas de óxido y cómo detectar réplicas",
+    "excerpt": "Un análisis detallado repasa las claves de cotización del 356 en variantes Coupé, Cabriolet y Speedster, señalando los puntos más vulnerables a la corrosión y las pautas para distinguir unidades originales de réplicas.",
+    "category": "Guías",
+    "models": [
+      "marca"
+    ],
+    "impact": "En modelos clásicos con fuerte dispersión de precios, revisar a fondo la estructura y verificar minuciosamente la autenticidad del chasis evita desembolsos desorbitados en reconstrucciones o falsificaciones.",
+    "links": [
+      "inspeccion",
+      "precios_ocasion"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17757149737457041530",
+    "url": "https://www.motorbiscuit.com/a-lithuanian-importer-is-selling-a-u-s-porsche-cayenne-for-17200-before-taxes/",
+    "source": "motorbiscuit.com",
+    "published": "2026-12-27T15:39:41Z",
+    "headline": "Cayenne de ocasión importados de EE. UU. a precio de saldo: las alertas en el mercado secundario",
+    "excerpt": "Comerciantes en Europa del Este ofrecen unidades del Porsche Cayenne procedentes de Estados Unidos por debajo de los 18.000 dólares, cifras anormalmente reducidas frente a la media del mercado.",
+    "category": "Análisis",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Unidades importadas a precios tan bajos suelen esconder antecedentes de siniestros o títulos de desguace en subastas estadounidenses, por lo que auditar el historial y peritar la carrocería resulta imprescindible.",
+    "links": [
+      "importacion",
+      "inspeccion",
+      "sm_cayenne"
+    ],
+    "week": "2026-W52"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6637557991622791711",
+    "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit/",
+    "source": "CarScoops",
+    "published": "2026-12-27T15:11:52Z",
+    "headline": "Un kit de conversión transforma el 911 GT3 Cup de carreras en un vehículo legal para circular por carretera",
+    "excerpt": "El paquete desarrollado por Prospeed introduce alrededor de 75 modificaciones, entre ellas amortiguadores Multimatic y matrícula, permitiendo homologar y utilizar ejemplares de copa retirados fuera de circuito.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Supone una alternativa singular para aprovechar chasis de competición retirados, aunque los gastos de mantenimiento y homologación siguen situándose en otra escala frente a un 911 de serie.",
+    "links": [
+      "coste_real",
+      "sm_911"
+    ],
+    "week": "2026-W52"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:14532575033600612882",
     "url": "https://www.auto-motor-und-sport.de/test/manuell-gegen-pdk-bmw-m4-vs-porsche-911-carrera-s-im-vergleich/",
     "source": "auto-motor-und-sport.de",

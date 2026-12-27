@@ -353,29 +353,29 @@
     "updated": "2026-12-18"
   },
   "2026-W52": {
-    "summary": "La estrategia eléctrica de Porsche concreta su calendario y especificaciones clave, marcando el debut del nuevo 718 Boxster eléctrico para febrero de 2027 junto a nuevos datos técnicos del Macan 4S y del futuro Cayenne a batería. Al mismo tiempo, la marca busca preservar el tacto de conducción tradicional mediante el desarrollo del cambio virtual E-Shift para sus modelos enchufables. En el plano económico, la previsión de congelar las tarifas base para 2027 contrasta con la fuerte especulación en el mercado de ocasión, donde modelos como el 911 GT3 RS siguen registrando sobreprecios de más de 140.000 dólares.",
+    "summary": "Porsche ha confirmado que el nuevo 718 Boxster totalmente eléctrico debutará oficialmente el 23 de febrero de 2027, acompañado de una variante GTS y avances técnicos como la simulación de cambios E-Shift, mientras avanza en la electrificación del Cayenne. En el plano comercial, la compañía planea recortar su volumen de fabricación para priorizar rentabilidad y elevar tarifas medias, si bien prevé contener los precios en las versiones de acceso de 2027. Para los compradores en el mercado de ocasión, esta semana destaca la advertencia frente a unidades del 911 (997) y Cayenne ofrecidas a precios inusualmente bajos, en contraste con las abultadas primas que mantiene el 911 GT3 RS en reventa.",
     "highlights": [
       {
         "url": "https://www.speedsportlife.com/2026/12/24/electric-porsche-718-boxster-premiere-date/",
         "shortTitle": "Debut del 718 eléctrico",
-        "note": "La marca desvelará oficialmente el nuevo Boxster totalmente eléctrico el 23 de febrero de 2027."
+        "note": "La marca fija la presentación oficial del nuevo Boxster a batería para el 23 de febrero de 2027."
       },
       {
-        "url": "https://www.kbb.com/car-news/porsche-base-prices-will-stay-flat-on-2027-models/",
-        "shortTitle": "Precios base congelados",
-        "note": "Porsche prevé no aplicar incrementos en las tarifas de entrada de sus versiones base para 2027."
+        "url": "https://iol.co.za/business/economy/2026-12-26-porsche-plots-major-rethink-as-chinese-rivals-bite-but-the-911-will-stay-pure/",
+        "shortTitle": "Menor volumen y tarifas superiores",
+        "note": "Porsche reorganiza su estrategia comercial para blindar márgenes mediante precios más elevados y menor producción."
+      },
+      {
+        "url": "https://carup.se/wheeler-dealers-porsche-fynd-med-fatalt-fel/",
+        "shortTitle": "Riesgos en el 911 997",
+        "note": "Las unidades con importes sospechosamente reducidos en el mercado secundario pueden derivar en averías que superan el ahorro inicial."
       },
       {
         "url": "https://autos.yahoo.com/ownership/articles/2025-porsche-911-gt3-rs-230045530.html",
-        "shortTitle": "Primas del GT3 RS",
-        "note": "El mercado secundario mantiene sobrecostes que superan los 140.000 dólares respecto al precio de tarifa original."
-      },
-      {
-        "url": "https://autos.yahoo.com/ev-and-future-tech/articles/porsches-e-shift-virtual-transmission-070000283.html",
-        "shortTitle": "Cambio virtual E-Shift",
-        "note": "El fabricante desarrolla una tecnología de marchas simuladas para replicar sensaciones mecánicas en sus deportivos eléctricos."
+        "shortTitle": "Sobreprecios en GT3 RS",
+        "note": "El mercado de ocasión continúa exigiendo primas de más de 140.000 dólares sobre la tarifa oficial en unidades seminuevas."
       }
     ],
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   }
 }
