@@ -125,3 +125,51 @@
     .g-tabla.ancha tbody th, .g-tabla.ancha thead th:first-child { position: sticky; left: 0; background: var(--bg); max-width: 150px; }
 }
 @media (prefers-reduced-motion: reduce) { .guia * { transition: none !important; } }
+
+/* Contrato rellenable: formulario, vista previa en papel e impresión */
+.contrato-tool .wrap { grid-template-columns: minmax(300px, 460px) minmax(0, 1fr); }
+.campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.campos legend { font-family: var(--serif); font-size: 26px; font-weight: 400; margin-bottom: 14px; }
+.campos .lab { margin-bottom: 6px; font-size: 14px; }
+.campos .ancho { grid-column: 1 / -1; }
+.contrato-tool .campos input, .contrato-tool select, .contrato-tool textarea { width: 100%; min-height: 46px; padding: 0 12px; border: 1px solid #A89D8B; border-radius: 4px; background: var(--bg); color: var(--ink); font: 16px/1.4 var(--sans); }
+.contrato-tool textarea { padding: 10px 12px; resize: vertical; }
+.contrato-tool textarea::placeholder { color: var(--muted); opacity: 1; }
+.contrato-tool .campos input:focus-visible, .contrato-tool textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contrato-tool .priv { font-size: 15px; }
+.aviso { font-size: 14px; font-weight: 500; }
+.aviso:empty { display: none; }
+.con-lado { position: sticky; top: 24px; }
+.con-bot { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.con-bot button { min-height: 48px; padding: 0 22px; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--bg); font: 500 15px var(--sans); cursor: pointer; }
+.con-bot button.sec { background: transparent; color: var(--ink); }
+.con-bot button:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.con-bot button:focus-visible, .contrato:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.contrato { max-height: calc(100vh - 260px); min-height: 420px; overflow-y: auto; padding: 40px 44px; background: #fff; color: #1a1a1a; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.contrato h3 { margin: 0 0 18px; font-size: 25px; }
+.contrato h4 { margin: 20px 0 6px; font: 600 14px var(--sans); }
+.contrato p + p { margin-top: 10px; }
+.firmas { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 96px; }
+.cierre { margin-top: 10px; break-inside: avoid; }
+.firmas p { margin: 0 !important; padding-top: 8px; border-top: 1px solid #1a1a1a; }
+@media (max-width: 960px) {
+    .contrato-tool .wrap { grid-template-columns: minmax(0, 1fr); }
+    .con-lado { position: static; }
+    .contrato { max-height: none; }
+}
+@media (max-width: 480px) {
+    .contrato { padding: 28px 22px; }
+    .con-bot button { width: 100%; }
+}
+@media print {
+    @page { size: A4; margin: 16mm 20mm; }
+    body:has(.contrato) > :not(main), body:has(.contrato) main > :not(.contrato-tool), .contrato-tool form, .con-lado > :not(.contrato) { display: none !important; }
+    .contrato-tool, .contrato-tool .wrap { display: block; padding: 0; margin: 0; max-width: none; width: auto; background: none; }
+    .con-lado { position: static; }
+    .contrato { max-height: none; min-height: 0; overflow: visible; padding: 0; font-size: 9.5pt; line-height: 1.42; color: #000; }
+    .contrato h3 { font-size: 17pt; margin-bottom: 10px; }
+    .contrato h4 { margin: 12px 0 4px; font-size: 9.5pt; }
+    .contrato p + p { margin-top: 6px; }
+    .firmas { margin-top: 22mm; }
+    .contrato p { orphans: 3; widows: 3; }
+}

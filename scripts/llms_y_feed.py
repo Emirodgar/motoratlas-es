@@ -17,8 +17,8 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 SITE = 'https://motoratlas.es'
 DESC = ('Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, '
         'precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: '
-        'selector de motor y de eléctricos, ayudas, gastos y seguros. Idioma: español.')
-GUIAS = ['que-coche-me-compro', 'que-coche-electrico-comprar', 'ayudas-coche', 'gastos-coche', 'seguros-coche', 'porsche/modificaciones']
+        'selector de motor y de eléctricos, ayudas, gastos, seguros y contrato de compraventa. Idioma: español.')
+GUIAS = ['que-coche-me-compro', 'que-coche-electrico-comprar', 'ayudas-coche', 'gastos-coche', 'seguros-coche', 'contrato-compraventa-coche', 'porsche/modificaciones']
 
 
 def front(path):

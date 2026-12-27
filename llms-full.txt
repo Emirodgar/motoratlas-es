@@ -1,6 +1,6 @@
 # MotorAtlas: contenido completo
 
-> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: selector de motor y de eléctricos, ayudas, gastos y seguros. Idioma: español.
+> Guía independiente en español para comprar y mantener un Porsche en España: modelos, fiabilidad, costes, precios de segunda mano, concesionarios oficiales y comparativas. También herramientas para comprar cualquier coche: selector de motor y de eléctricos, ayudas, gastos, seguros y contrato de compraventa. Idioma: español.
 
 Este archivo reúne el texto de las páginas en un solo documento. El índice con una línea por página está en https://motoratlas.es/llms.txt. Cada apartado indica la URL de la página original.
 
