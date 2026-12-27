@@ -272,7 +272,7 @@ ${impactHtml(it, '            ')}            <a class="read-more-link" href="${e
     <link rel="stylesheet" href="/assets/marco.css?v=1">
     <link rel="stylesheet" href="/assets/portal.css?v=3">
     <style>${WEEK_CSS}    </style>
-    <link rel="stylesheet" href="/assets/porsche.css?v=2">
+    <link rel="stylesheet" href="/assets/porsche.css?v=3">
     <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body class="interior" data-modelo="911">
