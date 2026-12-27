@@ -24,7 +24,7 @@ Si quieres el contexto completo —quién fundó Porsche, de dónde viene su nom
 
 ## Fiabilidad por generación: qué comprar y qué vigilar
 
-Las más fiables según nuestro índice son la 992, la 997.2 y la 993, seguidas de la 991.1. Las otras refrigeradas por aire, la G-Model y la 964, retienen muy bien su valor pero puntúan más bajo, por los tensores de la distribución y las fugas de aceite. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
+Las más fiables según nuestro índice son la 992, la 997.2 y la 993, seguidas de la 991.1. Las otras refrigeradas por aire, la G-Model y la 964, puntúan más bajo, por los tensores de la distribución y las fugas de aceite. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
 
 | Generación | Índice de fiabilidad | Fallo más común | Criticidad |
 | :-- | :-- | :-- | :-- |
