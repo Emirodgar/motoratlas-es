@@ -1,0 +1,182 @@
+{
+ "911 Carrera (992)": {
+  "total": "74.500&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "45.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Energía",
+    "texto": "12.000&nbsp;€",
+    "ancho": 26.7
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "9.000&nbsp;€",
+    "ancho": 20.0
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "4.500&nbsp;€",
+    "ancho": 10.0
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "4.000&nbsp;€",
+    "ancho": 8.9
+   }
+  ]
+ },
+ "718 Cayman S": {
+  "total": "55.900&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "30.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Energía",
+    "texto": "11.000&nbsp;€",
+    "ancho": 36.7
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "7.500&nbsp;€",
+    "ancho": 25.0
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "3.900&nbsp;€",
+    "ancho": 13.0
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "3.500&nbsp;€",
+    "ancho": 11.7
+   }
+  ]
+ },
+ "Taycan 4S": {
+  "total": "69.500&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "50.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "10.000&nbsp;€",
+    "ancho": 20.0
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "4.500&nbsp;€",
+    "ancho": 9.0
+   },
+   {
+    "nombre": "Energía",
+    "texto": "3.500&nbsp;€",
+    "ancho": 7.0
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "1.500&nbsp;€",
+    "ancho": 3.0
+   }
+  ]
+ },
+ "Cayenne E-Hybrid": {
+  "total": "73.700&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "48.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "8.500&nbsp;€",
+    "ancho": 17.7
+   },
+   {
+    "nombre": "Energía",
+    "texto": "8.000&nbsp;€",
+    "ancho": 16.7
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "5.000&nbsp;€",
+    "ancho": 10.4
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "4.200&nbsp;€",
+    "ancho": 8.8
+   }
+  ]
+ },
+ "Macan S": {
+  "total": "62.500&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "35.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Energía",
+    "texto": "13.000&nbsp;€",
+    "ancho": 37.1
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "7.000&nbsp;€",
+    "ancho": 20.0
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "4.000&nbsp;€",
+    "ancho": 11.4
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "3.500&nbsp;€",
+    "ancho": 10.0
+   }
+  ]
+ },
+ "Panamera 4": {
+  "total": "86.300&nbsp;€",
+  "partidas": [
+   {
+    "nombre": "Pérdida de valor",
+    "texto": "55.000&nbsp;€",
+    "ancho": 100.0
+   },
+   {
+    "nombre": "Energía",
+    "texto": "12.500&nbsp;€",
+    "ancho": 22.7
+   },
+   {
+    "nombre": "Seguro",
+    "texto": "9.500&nbsp;€",
+    "ancho": 17.3
+   },
+   {
+    "nombre": "Mantenimiento",
+    "texto": "4.800&nbsp;€",
+    "ancho": 8.7
+   },
+   {
+    "nombre": "Consumibles",
+    "texto": "4.500&nbsp;€",
+    "ancho": 8.2
+   }
+  ]
+ }
+}

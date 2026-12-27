@@ -12,105 +12,9 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css?v=2">
-
-    <style>
-        :root {
-            --porsche-red: #7A5E32; --porsche-gold: #D9C39A; --porsche-black: #000000;
-            --porsche-grey: #464C47; --light-bg: #f6f6f6; --light-card-bg: #ffffff;
-            --light-text: #1a1a1a; --dark-bg: #1d2125; --dark-card-bg: #282c34;
-            --dark-text: #e1e1e1; --hairline: #e5e5e5;
-            --trend-up: #28a745; --trend-down: #dc3545;
-        }
-        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background-color: var(--light-bg); color: var(--light-text); -webkit-font-smoothing: antialiased; }
-        .dashboard-container { padding: 20px; max-width: 900px; margin: auto; }
-
-        @media (max-width: 600px) {
-        }
-
-        .breadcrumb { font-size: 0.9em; margin-bottom: 20px; color: var(--porsche-grey); }
-        .breadcrumb a { color: var(--porsche-grey); text-decoration: none; }
-        .breadcrumb a:hover { color: var(--porsche-red); }
-
-        .card {
-            border-radius: 4px; padding: 25px 30px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-            background-color: var(--light-card-bg); border: 1px solid var(--hairline); margin-bottom: 20px;
-        }
-        .card-title { font-size: 1.3em; font-weight: 600; margin: 0 0 15px 0; }
-        .card-subtitle { font-size: 0.9em; opacity: 0.65; margin: -10px 0 20px 0; }
-
-        /* --- Hero --- */
-        .model-hero { padding: 0; overflow: hidden; }
-        .model-hero-images { display: grid; grid-template-columns: 1fr 1fr; background-color: #eee; }
-        .model-hero-images img { width: 100%; height: 220px; object-fit: contain; display: block; padding: 10px; box-sizing: border-box; }
-        .model-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background-color: #eee; }
-        .model-gallery img { width: 100%; height: 240px; object-fit: cover; display: block; }
-        .model-hero-body { padding: 25px 30px 30px; }
-        .model-hero h1 { margin: 0 0 6px 0; font-size: 2em; color: var(--porsche-red); }
-        .model-tagline { font-size: 1.1em; opacity: 0.8; margin: 0 0 20px 0; }
-        .model-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 20px; }
-        @media (max-width: 600px) { .model-stats { grid-template-columns: 1fr; } .model-hero-images { grid-template-columns: 1fr; } .model-gallery { grid-template-columns: 1fr; } .model-gallery img { height: 220px; } }
-        .stat-box { text-align: center; padding: 14px; border-radius: 8px; background-color: var(--porsche-grey); color: white; }
-        .stat-box .value { font-size: 1.4em; font-weight: 700; }
-        .stat-box .label { font-size: 11px; opacity: 0.85; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
-
-        .model-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-        .model-actions a {
-            text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600; font-size: 14px;
-            border: 1px solid var(--porsche-grey); color: inherit;
-        }
-        .model-actions a.primary { background-color: var(--porsche-red); border-color: var(--porsche-red); color: white; }
-        .model-actions a.primary:hover { background-color: var(--porsche-black); border-color: var(--porsche-black); }
-        .model-actions a:not(.primary):hover { background-color: var(--porsche-grey); color: white; }
-
-        /* --- Comparativas vs. otras marcas --- */
-        .comparisons-list { display: flex; flex-wrap: wrap; gap: 10px; }
-        .comparisons-list a {
-            text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600; font-size: 14px;
-            border: 1px solid var(--porsche-red); color: var(--porsche-red);
-        }
-        .comparisons-list a:hover { background-color: var(--porsche-red); color: white; }
-
-        /* --- Tablas --- */
-        .table-container { overflow-x: auto; }
-        table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
-        th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--hairline); vertical-align: top; }
-        th { font-weight: 600; color: var(--porsche-red); font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.3px; }
-        .reliability-low { color: var(--trend-down); font-weight: 700; }
-        .reliability-medium { color: var(--porsche-gold); font-weight: 700; }
-        .reliability-high { color: var(--trend-up); font-weight: 700; }
-        .price-up { color: var(--trend-up); font-weight: 600; }
-        .price-down { color: var(--trend-down); font-weight: 600; }
-
-        .tco-callout {
-            padding: 18px 20px; border-radius: 8px; border: 1px solid var(--porsche-gold);
-            background-color: rgba(217, 195, 154, 0.1); font-size: 0.98em; line-height: 1.6;
-        }
-        .tco-callout a { color: var(--porsche-red); font-weight: 600; text-decoration: none; }
-        .tco-callout a:hover { text-decoration: underline; }
-
-        .about-content h3 { font-size: 1.1em; margin: 24px 0 8px 0; }
-        .about-content h3:first-child { margin-top: 0; }
-        .about-content p { font-size: 1.02em; line-height: 1.7; margin: 0 0 16px 0; }
-        .about-content p:last-child { margin-bottom: 0; }
-        .about-content a { color: var(--porsche-red); font-weight: 600; text-decoration: none; }
-        .about-content a:hover { text-decoration: underline; }
-
-        .table-note { font-size: 0.82em; opacity: 0.6; margin-top: 12px; margin-bottom: 0; }
-
-        /* --- Actualidad y tendencias --- */
-        .news-item { padding: 14px 0; border-bottom: 1px solid var(--hairline); }
-        .news-item:last-child { border-bottom: none; }
-        .news-item .news-source { font-size: 0.78em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--porsche-gold); margin-bottom: 4px; }
-        .news-item h4 { margin: 0 0 6px 0; font-size: 1.02em; }
-        .news-item p { margin: 0; font-size: 0.92em; opacity: 0.8; line-height: 1.5; }
-        .news-item .news-impact { margin-top: 8px; padding-left: 10px; border-left: 3px solid var(--porsche-red); opacity: 1; font-size: 0.9em; }
-        .news-empty { font-size: 0.95em; opacity: 0.7; margin: 0 0 15px 0; }
-        .news-cta { display: inline-block; margin-top: 15px; color: var(--porsche-red); font-weight: 600; text-decoration: none; font-size: 0.95em; }
-        .news-cta:hover { text-decoration: underline; }
-    </style>
-    <link rel="stylesheet" href="/assets/porsche.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+    <link rel="stylesheet" href="/assets/base.css?v=1">
+    <link rel="stylesheet" href="/assets/ficha.css?v=1">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -149,293 +53,101 @@
     }
     </script>
 </head>
-<body data-news-keywords="{{ page.news_keywords | join: ',' }}" data-news-model="{{ page.news_model }}">
-
-    <header class="wrap site-header">
-        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-        <nav class="main-nav" aria-label="Principal">
-            <a href="/porsche/" aria-current="true">Guía Porsche</a>
-            <a href="/porsche/modelos">Modelos</a>
-            <a href="/porsche/comparativas">Comparativas</a>
-            <a href="/porsche/blog">Blog</a>
-        </nav>
-    </header>
-    <nav class="wrap porsche-sub" aria-label="Guía Porsche">
-        <a class="lbl" href="/porsche/">Guía Porsche</a>
-        <a href="/porsche/#tools">Herramientas</a>
-        <a href="/porsche/modelos">Modelos</a>
-        <a href="/porsche/precios">Precios</a>
-        <a href="/porsche/tendencias">Tendencias</a>
-        <a href="/porsche/analisis">Opiniones</a>
-        <a href="/porsche/concesionarios">Concesionarios</a>
-        <a href="/porsche/blog">Blog</a>
-    </nav>
-
-    <div class="dashboard-container">
-        <div class="breadcrumb">
-            <a href="https://motoratlas.es/porsche/modelos">&larr; Ver todas las fichas de modelo</a>
-        </div>
-
-        <main>
-            <section class="card model-hero">
-                {% if page.gallery_images %}
-                <div class="model-gallery">
-                    {% for img in page.gallery_images %}
-                    <img src="{{ img }}" alt="{{ page.model_name }}" loading="lazy">
-                    {% endfor %}
-                </div>
-                {% elsif page.hero_image_front or page.hero_image_side %}
-                <div class="model-hero-images">
-                    {% if page.hero_image_side %}<img src="{{ page.hero_image_side }}" alt="{{ page.model_name }} - vista lateral">{% endif %}
-                    {% if page.hero_image_front %}<img src="{{ page.hero_image_front }}" alt="{{ page.model_name }} - vista frontal">{% endif %}
-                </div>
-                {% endif %}
-                <div class="model-hero-body">
-                    <h1>{{ page.model_name }}</h1>
-                    {% if page.tagline %}<p class="model-tagline">{{ page.tagline }}</p>{% endif %}
-
-                    <div class="model-stats">
-                        {% if page.reliability_current %}
-                        <div class="stat-box">
-                            <div class="value">{{ page.reliability_current }}/100</div>
-                            <div class="label">Fiabilidad ({{ page.reliability_current_label }})</div>
-                        </div>
-                        {% endif %}
-                        {% if page.maintenance_cost_5y %}
-                        <div class="stat-box">
-                            <div class="value">{{ page.maintenance_cost_5y }} €</div>
-                            <div class="label">Mantenimiento / 5 años</div>
-                        </div>
-                        {% endif %}
-                        {% if page.price_from %}
-                        <div class="stat-box">
-                            <div class="value">{{ page.price_from }} €</div>
-                            <div class="label">Desde ({{ page.price_from_label }})</div>
-                        </div>
-                        {% endif %}
-                    </div>
-
-                    <div class="model-actions">
-                        {% if page.comparador_key %}<a href="/porsche/comparador?m1={{ page.comparador_key }}" class="primary">Comparar este modelo</a>{% endif %}
-                        {% if page.finance_reference_price %}<a href="/porsche/financiacion?precio={{ page.finance_reference_price }}">Simular financiación</a>{% endif %}
-                        {% if page.guia_segunda_mano %}<a href="{{ page.guia_segunda_mano }}">{{ page.guia_segunda_mano_label | default: "Comprar de segunda mano" }}</a>{% endif %}
-                        {% if page.guia_segunda_mano_2 %}<a href="{{ page.guia_segunda_mano_2 }}">{{ page.guia_segunda_mano_2_label | default: "Comprar de segunda mano" }}</a>{% endif %}
-                        <a href="/porsche/analisis">Opiniones de propietarios</a>
-                        <a href="/porsche/checklist-inspecciones-segunda-mano">Checklist de inspección</a>
-                    </div>
-                </div>
-            </section>
-
-            {% if page.comparisons %}
-            <section class="card">
-                <h2 class="card-title">Compara el {{ page.model_name }} con su competencia</h2>
-                <p class="card-subtitle">Precio, potencia, autonomía y fiabilidad frente a sus rivales directos del segmento.</p>
-                <div class="comparisons-list">
-                    {% for c in page.comparisons %}
-                    <a href="{{ c.url }}">{{ page.model_name }} vs {{ c.rival }} &rarr;</a>
-                    {% endfor %}
-                </div>
-            </section>
-            {% endif %}
-
-            <section class="card">
-                <h2 class="card-title">Fiabilidad por generación</h2>
-                <p class="card-subtitle">Índice de fiabilidad, fallo más común y coste de reparación estimado de cada generación.</p>
-                <div class="table-container">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Generación</th>
-                                <th>Fiabilidad</th>
-                                <th>Fallo común</th>
-                                <th>Criticidad</th>
-                                <th>Coste estimado</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {% for gen in page.generations %}
-                            {% if gen.reliability_index %}
-                            {% assign idx = gen.reliability_index %}
-                            {% assign rel_class = 'reliability-high' %}
-                            {% if idx < 60 %}{% assign rel_class = 'reliability-low' %}{% elsif idx < 85 %}{% assign rel_class = 'reliability-medium' %}{% endif %}
-                            <tr>
-                                <td>{{ gen.name }}</td>
-                                <td class="{{ rel_class }}">{{ gen.reliability_index }}/100</td>
-                                <td>{{ gen.common_issue }}</td>
-                                <td>{{ gen.criticality }}</td>
-                                <td>{{ gen.repair_cost }}</td>
-                            </tr>
-                            {% endif %}
-                            {% endfor %}
-                        </tbody>
-                    </table>
-                </div>
-                <p class="table-note">Datos de la <a href="/porsche/fallos" style="color:var(--porsche-red); font-weight:600;">base de fallos completa</a>, con todos los modelos y generaciones.</p>
-            </section>
-
-            <section class="card">
-                <h2 class="card-title">Precio y depreciación por generación</h2>
-                <p class="card-subtitle">Precio de lanzamiento (PVP) y valor de mercado estimado en 2025 de segunda mano.</p>
-                <div class="table-container">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Generación</th>
-                                <th>Precio de lanzamiento</th>
-                                <th>Valor 2025 (segunda mano)</th>
-                                <th>Veredicto</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {% for gen in page.generations %}
-                            {% if gen.launch_price or gen.used_price_2025 %}
-                            <tr>
-                                <td>{{ gen.name }}</td>
-                                <td>{% if gen.launch_price %}{{ gen.launch_price }} €{% else %}—{% endif %}</td>
-                                <td>{% if gen.used_price_2025 %}{{ gen.used_price_2025 }} €{% else %}—{% endif %}</td>
-                                <td>{{ gen.price_verdict }}</td>
-                            </tr>
-                            {% endif %}
-                            {% endfor %}
-                        </tbody>
-                    </table>
-                </div>
-                <p class="table-note">Más detalle en <a href="/porsche/precios" style="color:var(--porsche-red); font-weight:600;">precios de lanzamiento</a> y <a href="/porsche/precio-segunda-mano" style="color:var(--porsche-red); font-weight:600;">precios de segunda mano</a>.{% if page.anuncios_serie %} Mira también la <a href="/porsche/precio-segunda-mano?serie={{ page.anuncios_serie }}#anuncios-section" style="color:var(--porsche-red); font-weight:600;">evolución mensual del precio en anuncios</a>.{% endif %}</p>
-            </section>
-
-            {% if page.tco_example %}
-            <section class="card">
-                <h2 class="card-title">Coste real de propiedad</h2>
-                <p class="tco-callout">{{ page.tco_example }} Calcula el desglose completo (depreciación, mantenimiento, seguro y combustible) en la <a href="/porsche/coste-real">calculadora de coste real de propiedad</a>.</p>
-            </section>
-            {% endif %}
-
-            {% if content and content != "" %}
-            <section class="card">
-                <h2 class="card-title">Sobre el {{ page.model_name }}</h2>
-                <div class="about-content">
-                    {{ content }}
-                </div>
-            </section>
-            {% endif %}
-
-            <section class="card">
-                <h2 class="card-title">Actualidad y tendencias sobre el {{ page.model_name }}</h2>
-                <div id="model-news-list"></div>
-                <a href="/porsche/tendencias" class="news-cta" id="model-news-cta">Ver todas las tendencias →</a>
-            </section>
-        </main>
+<body class="ficha" data-modelo="{{ page.news_model | downcase }}" data-news-keywords="{{ page.news_keywords | join: ',' }}" data-news-model="{{ page.news_model }}">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+{% include cabecera.html %}
+{%- comment -%} Precio de segunda mano más bajo del modelo, entre las generaciones con al menos 10 anuncios {%- endcomment -%}
+{%- assign barata = nil -%}
+{%- for gen in page.generations -%}
+  {%- assign an = site.data.anuncios.series[gen.serie] -%}
+  {%- if an and an.n >= 10 -%}
+    {%- if barata == nil or an.precio < barata.precio -%}{%- assign barata = an -%}{%- assign barata_nombre = gen.short -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign partes = content | split: '<h3>' %}
+<main id="contenido">
+<section class="cabeza">
+  <div class="texto">
+    <a class="volver" href="/porsche/modelos">Todos los modelos</a>
+    {% assign nombre = page.model_name | split: " (" %}<h1>{{ nombre[0] }}{% if nombre[1] %} <small>({{ nombre[1] }}</small>{% endif %}</h1>
+    {% if page.tagline %}<p class="lema">{{ page.tagline }}</p>{% endif %}
+    <div class="acciones">
+      {% if page.guia_segunda_mano %}<a class="fuerte" href="{{ page.guia_segunda_mano }}">{{ page.guia_segunda_mano_label | default: "Comprar de segunda mano" }}</a>{% endif %}
+      {% if page.guia_segunda_mano_2 %}<a class="fuerte" href="{{ page.guia_segunda_mano_2 }}">{{ page.guia_segunda_mano_2_label | default: "Comprar de segunda mano" }}</a>{% endif %}
+      {% if page.comparador_key %}<a href="/porsche/comparador?m1={{ page.comparador_key }}">Comparar</a>{% endif %}
     </div>
+  </div>
+  <div class="foto">
+    {% assign vistas = "Frontal,Perfil,Trasera" | split: "," %}{% assign principal = page.foto_principal | default: 0 %}
+    {% for img in page.gallery_images %}<img{% if forloop.index0 == principal %} class="on"{% endif %} src="{{ img }}" alt="{{ page.model_name }}, vista {{ vistas[forloop.index0] | downcase }}" width="1200" height="670">{% endfor %}
+    <div class="vistas" role="group" aria-label="Vista del coche">{% for img in page.gallery_images %}<button type="button" aria-pressed="{% if forloop.index0 == principal %}true{% else %}false{% endif %}">{{ vistas[forloop.index0] }}</button>{% endfor %}</div>
+  </div>
+  <dl class="datos">
+    {% if page.price_from %}<div><dt>Nuevo, desde ({{ page.price_from_label }})</dt><dd>{% include eur.html n=page.price_from %}</dd></div>{% endif %}
+    {% if barata %}<div><dt>De segunda mano, desde ({{ barata_nombre }})</dt><dd>{{ barata.texto }}</dd></div>{% endif %}
+    {% if page.reliability_current %}<div><dt>Fiabilidad ({{ page.reliability_current_label }})</dt><dd>{{ page.reliability_current }}/100</dd></div>{% endif %}
+    {% if page.maintenance_cost_5y %}<div><dt>Mantenimiento en 5 años</dt><dd>{% include eur.html n=page.maintenance_cost_5y %}</dd></div>{% endif %}
+  </dl>
+</section>
+<nav class="saltos" aria-label="En esta ficha"><div class="wrap"><a href="#generaciones">Generaciones</a>{% if page.tco_example %}<a href="#coste">Coste real</a>{% endif %}{% if page.comparisons %}<a href="#rivales">Rivales</a>{% endif %}<a href="#comprar">Antes de comprar</a><a href="#historia">Historia</a><a href="#noticias">Noticias</a></div></nav>
 
-    <footer class="site-footer">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-            <nav class="footer-links" aria-label="Pie">
-                <a href="/porsche/">Guía Porsche</a>
-                <a href="/porsche/concesionarios">Concesionarios</a>
-                <a href="/porsche/blog">Blog</a>
-                <a href="/feed.xml">RSS</a>
-            </nav>
-        </div>
-        <div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px;color:var(--muted)">
-            <p>&copy; <span id="current-year"></span> motoratlas.es · Guía no oficial creada por y para entusiastas de Porsche. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-            <p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-        </div>
-    </footer>
-    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+<section class="bloque wrap" id="generaciones" aria-labelledby="t1">
+  <div class="titular"><h2 id="t1">Qué {{ page.model_short }} te conviene</h2>{{ partes[1] | split: '</h3>' | last }}</div>
+  {%- comment -%} El gráfico y el detalle los pinta ficha.js con los datos de la tabla {%- endcomment -%}
+  <div class="elige" data-destacada="{{ page.gen_destacada }}" data-eje="{{ page.eje_precio | default: 'Precio de segunda mano' }}" hidden>
+    <div class="mapa"></div>
+    <div class="detalle" aria-live="polite"></div>
+  </div>
+  <table class="tabla"><caption>Todas las generaciones, punto por punto</caption>
+    <thead><tr><th scope="col">Generación</th><th scope="col">Fiabilidad</th><th scope="col">Gravedad</th><th scope="col">Fallo más común</th><th scope="col" class="cifra">Lanzamiento</th><th scope="col" class="cifra">Mediana hoy</th><th scope="col">Valoración</th></tr></thead>
+    <tbody>
+    {% for gen in page.generations %}{% assign an = site.data.anuncios.series[gen.serie] %}{% assign an2 = site.data.anuncios.series[gen.serie_2] %}{% assign op = site.data.opiniones[gen.opiniones] %}
+    <tr data-corto="{{ gen.short }}" data-fiabilidad="{{ gen.reliability_index }}" data-lanzamiento="{{ gen.launch_price }}" data-precio="{{ an.precio }}"{% if op %} data-opinion="{{ op.pct }}&nbsp;% positivas" data-opinion-n="{{ op.usuarios }} usuarios de Reddit, {{ op.nombre }}"{% endif %}>
+      <th scope="row"><span class="g-nombre">{{ gen.name | split: ' (' | first }}</span><small class="g-anos">{{ gen.name | split: '(' | last | remove: ')' | replace: '-', ' a ' | replace: 'Hoy', 'hoy' }}</small></th>
+      <td data-l="Fiabilidad">{% if gen.reliability_index %}<b>{{ gen.reliability_index }}</b>/100{% else %}Sin datos{% endif %}</td>
+      <td data-l="Gravedad" class="grave{% if gen.criticality == 'Crítica' %} g-critica{% endif %}">{{ gen.criticality | default: "Sin datos" }}</td>
+      <td data-l="Fallo más común" class="ancho"><span class="g-fallo">{{ gen.common_issue | default: "Aún sin histórico de fallos" }}</span>{% if gen.repair_cost and gen.repair_cost != "N/A" %}<small class="g-reparacion">Reparación: {{ gen.repair_cost }}</small>{% endif %}</td>
+      <td data-l="Precio de lanzamiento" class="cifra">{% if gen.launch_price %}{% include eur.html n=gen.launch_price %}{% else %}Sin datos{% endif %}</td>
+      <td data-l="Mediana en anuncios" class="cifra">{% if an %}<span class="g-precio"><b>{% if an2 %}Boxster: {% endif %}{{ an.texto }}</b><small>{{ an.n }} anuncios</small>{% if an2 %}<b>Cayman: {{ an2.texto }}</b><small>{{ an2.n }} anuncios</small>{% endif %}{% if gen.serie_nota %}<small class="g-nota">{{ gen.serie_nota }}</small>{% endif %}</span>{% else %}Sin datos{% endif %}</td>
+      <td{% if gen.price_verdict %} data-l="Valoración"{% endif %} class="ancho">{{ gen.price_verdict }}</td>
+    </tr>{% endfor %}
+    </tbody></table>
+  <p class="nota">Precios: mediana de anuncios en España, {{ site.data.anuncios.mes }} ({{ site.data.anuncios.fuente }}). Con menos de 10 anuncios es solo orientativa. Fiabilidad y averías: <a href="/porsche/fallos">base de fallos completa</a>. Consulta también los <a href="/porsche/precios">precios de lanzamiento</a>, los <a href="/porsche/precio-segunda-mano">precios de segunda mano</a>{% if page.anuncios_serie %} y la <a href="/porsche/precio-segunda-mano?serie={{ page.anuncios_serie }}#anuncios-section">evolución mensual</a>{% endif %}.</p>
+</section>
 
-    <script>
-    // Noticias del modelo. Fuente principal: el archivo editorial de /porsche/tendencias
-    // (noticias curadas y etiquetadas por modelo, con su "nuestra lectura"). Si no está
-    // disponible, se recurre a buscar las palabras clave del modelo en la página de tendencias.
-    document.addEventListener('DOMContentLoaded', async () => {
-        const keywords = (document.body.dataset.newsKeywords || '')
-            .split(',')
-            .map(k => k.trim().toLowerCase())
-            .filter(Boolean);
-        const model = (document.body.dataset.newsModel || '').trim();
-        const container = document.getElementById('model-news-list');
-        if (!container) return;
+{% if page.tco_example %}{% assign coste = site.data.costes[page.coste_modelo] %}
+<section class="bloque wrap coste" id="coste" aria-labelledby="t2">
+  <div><h2 id="t2">Lo que cuesta tenerlo cinco años</h2>
+  <p>{{ page.tco_example }}</p>
+  <p><a href="/porsche/coste-real">Calcular el coste con tus datos</a></p></div>
+  {% if coste %}<ul class="partidas" aria-label="Desglose del {{ page.coste_modelo }}">{% for c in coste.partidas %}<li><span>{{ c.nombre }}</span><i style="--w:{{ c.ancho }}%"></i><b>{{ c.texto }}</b></li>{% endfor %}<li class="total"><span>Total en 5 años, {{ page.coste_modelo }}</span><b>{{ coste.total }}</b></li></ul>{% endif %}
+</section>
+{% endif %}
 
-        const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-        const fmtDate = iso => {
-            const d = new Date(iso);
-            return isNaN(d.getTime()) ? '' : d.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
-        };
+<div class="bloque wrap dos">
+  {% if page.comparisons %}<section id="rivales" aria-labelledby="t3"><h2 id="t3">Frente a sus rivales</h2>
+  <ul class="lista">{% for c in page.comparisons %}<li><a href="{{ c.url }}"><b>{{ page.model_short }} o {{ c.rival }}</b>{% include flecha.html %}</a></li>{% endfor %}</ul></section>{% endif %}
+  <section id="comprar" aria-labelledby="t4"><h2 id="t4">Antes de comprar</h2>
+  <ul class="lista">
+    <li><a href="/porsche/checklist-inspecciones-segunda-mano"><b>Checklist de inspección</b>{% include flecha.html %}</a></li>
+    <li><a href="/porsche/analisis"><b>Opiniones de propietarios</b>{% include flecha.html %}</a></li>
+    {% if page.finance_reference_price %}<li><a href="/porsche/financiacion?precio={{ page.finance_reference_price }}"><b>Simular financiación</b>{% include flecha.html %}</a></li>{% endif %}
+  </ul></section>
+</div>
 
-        function showEmpty() {
-            container.innerHTML = '<p class="news-empty">Por ahora no hay noticias específicas sobre este modelo en nuestro radar de tendencias.</p>';
-        }
+<section class="historia" id="historia" aria-labelledby="t5">
+  <div class="cuadro"><img src="{{ page.gallery_images | last }}" alt="{{ page.model_name }}, vista trasera en un estudio oscuro" width="1200" height="670" loading="lazy"></div>
+  <div class="wrap"><h2 id="t5">Historia y futuro del {{ page.model_short }}</h2>
+  <div class="prosa">{{ partes[0] }}{% for parte in partes offset: 2 %}<h3>{{ parte }}{% endfor %}</div></div>
+</section>
 
-        // 1) Archivo editorial etiquetado por modelo
-        if (model) {
-            try {
-                const res = await fetch('/porsche/tendencias-editorial.json');
-                if (!res.ok) throw new Error('HTTP ' + res.status);
-                const items = await res.json();
-                const matches = items
-                    .filter(i => (i.models || []).includes(model))
-                    .sort((a, b) => new Date(b.published) - new Date(a.published))
-                    .slice(0, 3);
-                if (matches.length) {
-                    container.innerHTML = matches.map(i => `
-                        <div class="news-item">
-                            <div class="news-source">${esc(i.source)} · ${esc(fmtDate(i.published))}</div>
-                            <h4><a href="${esc(i.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">${esc(i.headline)}</a></h4>
-                            <p>${esc(i.excerpt)}</p>
-                            ${i.impact ? `<p class="news-impact"><strong>Nuestra lectura:</strong> ${esc(i.impact)}</p>` : ''}
-                        </div>
-                    `).join('');
-                    const cta = document.getElementById('model-news-cta');
-                    if (cta) cta.href = '/porsche/tendencias?modelo=' + encodeURIComponent(model);
-                    return;
-                }
-            } catch (error) {
-                // se intenta el método alternativo
-            }
-        }
-
-        // 2) Alternativa: buscar las palabras clave en las tarjetas de /porsche/tendencias
-        if (keywords.length === 0) {
-            showEmpty();
-            return;
-        }
-
-        try {
-            const response = await fetch('/porsche/tendencias');
-            if (!response.ok) throw new Error('No se pudo cargar tendencias');
-            const html = await response.text();
-            const doc = new DOMParser().parseFromString(html, 'text/html');
-            const cards = Array.from(doc.querySelectorAll('#news-container .news-card'));
-
-            const matches = cards.filter(card => {
-                const text = card.textContent.toLowerCase();
-                return keywords.some(keyword => text.includes(keyword));
-            }).slice(0, 3);
-
-            if (matches.length === 0) {
-                showEmpty();
-                return;
-            }
-
-            container.innerHTML = matches.map(card => {
-                const source = card.querySelector('.source')?.textContent || '';
-                const title = card.querySelector('h3')?.textContent || '';
-                const excerpt = card.querySelector('.excerpt')?.textContent || '';
-                return `
-                    <div class="news-item">
-                        ${source ? `<div class="news-source">${esc(source)}</div>` : ''}
-                        <h4>${esc(title)}</h4>
-                        <p>${esc(excerpt)}</p>
-                    </div>
-                `;
-            }).join('');
-        } catch (error) {
-            showEmpty();
-        }
-    });
-    </script>
-
-    <script src="/assets/viaje.js" defer></script>
+<section class="bloque wrap noticias" id="noticias" aria-labelledby="t6">
+  <div><h2 id="t6">Últimas noticias del {{ page.model_short }}</h2><p class="mas"><a id="ver-noticias" href="/porsche/tendencias">Ver todas las tendencias</a></p></div>
+  <ul id="lista-noticias"><li><p>Cargando noticias…</p></li></ul>
+</section>
+</main>
+{% include pie.html %}
+<script src="/assets/base.js?v=1"></script>
+<script src="/assets/ficha.js?v=1"></script>
 </body>
 </html>
