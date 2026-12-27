@@ -156,6 +156,7 @@ $('f').addEventListener('input',calc);$('f').addEventListener('submit',function(
     cuerpo += seccion('Qué te sube el precio', t_fa + f'<p class="nota">Cada fila compara dentro de un mismo estudio. Un eléctrico a todo riesgo costaba un {ocu["electrico_vs_gasolina_pct"]} % más que un gasolina en 2026 ({fte(ocu["fuente"], "OCU")}).</p>', 'factores')
     cuerpo += seccion('Antes de comprar el coche', '''<div class="g-txt"><ul>
 <li><strong>Pide el seguro antes de firmar.</strong> Con el modelo y la versión basta para tener precio. Pídelo para cada motor que estés dudando: con más potencia, el precio sube.</li>
+<li><strong>Si es de segunda mano, contrátalo antes de recogerlo.</strong> Apunta la hora de entrega en el <a href="/contrato-compraventa-coche">contrato de compraventa</a>: marca desde cuándo respondes tú del coche.</li>
 <li><strong>Ajusta la cobertura al valor del coche.</strong> En un coche nuevo o financiado, todo riesgo con franquicia. Cuando valga menos de lo que pagarías en pocos años de diferencia, terceros ampliado.</li>
 <li><strong>Declara los kilómetros reales.</strong> Pocos kilómetros bajan el precio, pero si mientes la compañía puede reducir la indemnización.</li>
 <li><strong>Súmalo al resto.</strong> El seguro es una parte del gasto: mira el total en la <a href="/gastos-coche">calculadora de gastos</a>.</li></ul></div>''', 'antes-de-comprar')
@@ -164,7 +165,7 @@ $('f').addEventListener('input',calc);$('f').addEventListener('submit',function(
 <li><strong>Dos meses para avisarte.</strong> La compañía debe comunicarte con esa antelación cualquier cambio del contrato.</li>
 <li><strong>Tu historial es tuyo.</strong> Puedes pedir el certificado de siniestros de los últimos cinco años y tienen 15 días hábiles para dártelo ({fte(RC, 'RDL 8/2004, art. 2')}).</li>
 <li><strong>Si no pagas.</strong> La cobertura se suspende un mes después del vencimiento.</li></ul></div>''', 'derechos')
-    cuerpo += faq(pregs) + sigue(['/gastos-coche', '/que-coche-me-compro', '/porsche/coste-real'])
+    cuerpo += faq(pregs) + sigue(['/gastos-coche', '/que-coche-me-compro', '/contrato-compraventa-coche', '/porsche/coste-real'])
     cuerpo += fuentes([('INE, IPC por subclases, tabla 76128', 'https://www.ine.es/jaxiT3/Tabla.htm?t=76128')] + fuentes_de({k: v for k, v in S.items() if k not in ('subidas_y_ratio_combinado', 'derechos_del_asegurado')}) + [('BOE, Ley de Contrato de Seguro', LCS), ('BOE, RDL 8/2004', RC)])
     pagina('/seguros-coche', 'Precio del seguro de coche: evolución y compañías | MotorAtlas',
            f'El seguro de coche ha subido un {num(d23)} % desde mayo de 2023. Evolución desde 2002, precio por compañía y calculadora para saber si tu recibo ha subido de más.',

@@ -179,7 +179,7 @@ f.addEventListener('input',calc); f.addEventListener('submit',function(e){e.prev
 <li><strong>Vives en Navarra.</strong> La convocatoria foral de 2027 admitirá eléctricos comprados desde el 1 de noviembre de 2026. Espera a que salga en el boletín para pedirla.</li>
 <li><strong>Tienes un coche viejo sin etiqueta en Madrid.</strong> El plan autonómico paga 2.000 € si compras un ECO o CERO, hasta 2028.</li>
 <li><strong>Dejas un coche de combustión por un eléctrico usado.</strong> Pide el certificado de ahorro: es de lo poco que admite segunda mano.</li></ul></div>''', 'que-hacer')
-    cuerpo += faq(pregs) + sigue(['/que-coche-electrico-comprar', '/gastos-coche', '/que-coche-me-compro']) + fuentes(fu)
+    cuerpo += faq(pregs) + sigue(['/que-coche-electrico-comprar', '/gastos-coche', '/que-coche-me-compro', '/contrato-compraventa-coche']) + fuentes(fu)
     pagina('/ayudas-coche', 'Ayudas para comprar coche: Auto+, IRPF y comunidades | MotorAtlas',
            'Qué ayudas para comprar coche quedan en 2027: fin de la deducción del 15 % en el IRPF, estado del Plan Auto+, planes por comunidad y descuentos locales. Con calculadora.',
            'Ayudas para comprar coche en España',

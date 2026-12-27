@@ -114,11 +114,11 @@ f.addEventListener('input',calc);f.addEventListener('submit',function(e){e.preve
     cuerpo += seccion('Si compras de segunda mano', '''<div class="g-txt"><ul>
 <li><strong>Pide el informe de la DGT.</strong> Dice si tiene cargas, embargos, cuántos dueños ha tenido y qué kilometraje consta en cada ITV.</li>
 <li><strong>Suma los impuestos.</strong> A un particular le pagas transmisiones, del 3 al 6 % según la comunidad. Tienes la tabla en <a href="/gastos-coche#transferencia">gastos de un coche</a>.</li>
-<li><strong>Con un profesional tienes garantía.</strong> Con un particular, solo puedes reclamar vicios ocultos durante seis meses.</li>
+<li><strong>Con un profesional tienes garantía.</strong> Con un particular, solo puedes reclamar vicios ocultos durante seis meses. Deja por escrito los defectos que conoce el vendedor: tienes un <a href="/contrato-compraventa-coche">contrato de compraventa rellenable</a>.</li>
 <li><strong>En un eléctrico, pide el estado de la batería.</strong> Un certificado de capacidad vale más que el cuentakilómetros.</li></ul></div>''', 'segunda-mano')
     cuerpo += seccion('Cómo lo calculamos', f'''<div class="g-txt"><p>El precio que conserva cada motor a los tres años es del índice Ganvam-DAT. A partir de ahí aplicamos a todos el ritmo de la tabla fiscal de Hacienda, que es una aproximación: no hay datos públicos por motor a más plazo. El consumo es real, no homologado, salvo el del híbrido, que estimamos a partir de seis pruebas. El seguro parte de {M['seguro']} € para todos y suma un 12,7 % en el eléctrico.</p>
 <p>El orden de la lista mezcla coste y encaje. Cada inconveniente claro, como no tener enchufe para un eléctrico, le resta entre una y tres veces el 6 % del coste. Ese peso es criterio nuestro; el precio de cada fila no lleva ese ajuste. Los supuestos están en la <a href="/gastos-coche#metodo">página de gastos</a>.</p></div>''', 'metodo')
-    cuerpo += faq(pregs) + sigue(['/que-coche-electrico-comprar', '/gastos-coche', '/seguros-coche', '/ayudas-coche'])
+    cuerpo += faq(pregs) + sigue(['/que-coche-electrico-comprar', '/gastos-coche', '/seguros-coche', '/ayudas-coche', '/contrato-compraventa-coche'])
     cuerpo += fuentes(fuentes_de({k: G[k] for k in ('3_energia', '4_consumos_reales', '7_depreciacion', '9_zbe_etiquetas_v16')}))
     pagina('/que-coche-me-compro', '¿Qué coche me compro? Gasolina, híbrido o eléctrico | MotorAtlas',
            'Dinos cuántos kilómetros haces, si puedes enchufar y tu presupuesto: comparamos gasolina, diésel, híbrido, enchufable y eléctrico con costes reales en España.',
