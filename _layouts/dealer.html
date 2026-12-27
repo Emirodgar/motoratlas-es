@@ -131,7 +131,7 @@
     }
     </script>
 </head>
-<body class="interior theme-light" data-modelo="911">
+<body class="interior theme-light" data-modelo="911" data-dealer-name="{{ page.dealer_name | escape }}" data-dealer-address="{{ page.address | escape }}">
 
     {% include cabecera.html %}
     {% include subnav.html actual="concesionarios" %}
