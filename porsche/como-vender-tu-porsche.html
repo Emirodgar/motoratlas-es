@@ -100,7 +100,7 @@
             background-color: rgba(244, 197, 12, 0.1);
         }
     </style>
-    <link rel="stylesheet" href="/assets/porsche.css?v=2">
+    <link rel="stylesheet" href="/assets/porsche.css?v=3">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -410,7 +410,7 @@
         { model: '911', generation: '997.2', prices: { 2023: 70000, 2025: 72000 }, verdict: 'Muy estable. Puedes esperar al mejor comprador sin miedo a perder valor.' },
         { model: '911', generation: '991.1', prices: { 2023: 85000, 2025: 82000 }, verdict: 'Depreciación suave. No hay prisa, pero tampoco ventaja clara en esperar mucho más.' },
         { model: '911', generation: '991.2', prices: { 2023: 94000, 2025: 90000 }, verdict: 'Depreciación suave y constante. Buen momento para vender si ya no lo disfrutas.' },
-        { model: '911', generation: '992', prices: { 2023: 112000, 2025: 108000 }, verdict: 'Depreciación muy suave gracias a la demanda sostenida. Sin prisa por vender.' },
+        { model: '911', generation: '992', prices: {}, verdict: 'Compara tu coche con anuncios de su misma versión, año y kilometraje.' },
         { model: 'Cayman/Boxster', generation: '986', prices: { 2023: 12000, 2025: 14000 }, verdict: 'Empezando a apreciarse desde un suelo muy bajo. No hay prisa.' },
         { model: 'Cayman/Boxster', generation: '987.1', prices: { 2023: 21000, 2025: 19000 }, verdict: 'Sigue bajando ligeramente. Si vendes, hazlo con un informe de aceite/boroscopia que despeje dudas sobre bore scoring.' },
         { model: 'Cayman/Boxster', generation: '987.2', prices: { 2023: 45000, 2025: 48000 }, verdict: 'En apreciación por su fiabilidad. Sin prisa por vender.' },
@@ -447,6 +447,14 @@
             const detail = document.getElementById('trend-detail');
 
             box.classList.remove('up', 'stable', 'down');
+            if (!item.prices[2025]) {
+                box.classList.add('stable');
+                title.textContent = 'Sin tendencia fiable';
+                detail.innerHTML = 'Hay demasiada diferencia entre versiones para dar un solo valor. Consulta la <a href="/porsche/precio-segunda-mano#anuncios-section">mediana mensual de los anuncios</a>.';
+                ['line-2023', 'line-2025', 'line-change'].forEach(id => { document.getElementById(id).textContent = 'Sin dato'; });
+                document.getElementById('verdict-note').textContent = item.verdict;
+                return;
+            }
             if (pct >= 2) {
                 box.classList.add('up');
                 title.textContent = 'En apreciación';

@@ -145,7 +145,7 @@ def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/marco.css?v=1">
 <link rel="stylesheet" href="/assets/portal.css?v=3">
-{'<link rel="stylesheet" href="/assets/porsche.css?v=2">' if porsche else ''}
+{'<link rel="stylesheet" href="/assets/porsche.css?v=3">' if porsche else ''}
 <link rel="stylesheet" href="/assets/guia.css?v=3">
 <script type="application/ld+json">
 {ld}

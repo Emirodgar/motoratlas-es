@@ -24,7 +24,7 @@ Si quieres el contexto completo —quién fundó Porsche, de dónde viene su nom
 
 ## Fiabilidad por generación: qué comprar y qué vigilar
 
-Las generaciones refrigeradas por aire (hasta la 993) y las más recientes con motor 9A1 (997.2 en adelante) son, con diferencia, las más fiables y las que mejor retienen su valor. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
+Las más fiables según nuestro índice son la 992, la 997.2 y la 993, seguidas de la 991.1. Las otras refrigeradas por aire, la G-Model y la 964, retienen muy bien su valor pero puntúan más bajo, por los tensores de la distribución y las fugas de aceite. Las generaciones intermedias —996 y 997.1— son las que exigen más cautela en una compra de segunda mano, aunque también ofrecen el precio de entrada más bajo a la gama.
 
 | Generación | Índice de fiabilidad | Fallo más común | Criticidad |
 | :-- | :-- | :-- | :-- |
@@ -34,8 +34,8 @@ Las generaciones refrigeradas por aire (hasta la 993) y las más recientes con m
 | 996 (1998-2004) | 48/100 | Fallo del rodamiento IMS | Crítica |
 | 997.1 (2005-2008) | 55/100 | Rayado de cilindros (bore scoring) | Crítica |
 | 997.2 (2009-2012) | 92/100 | Bomba de alta presión de combustible (DFI) | Alta |
-| 991.1 (2012-2015) | 85/100 | Válvulas de cambio del PDK | Alta |
-| 991.2 (2016-2019) | — | Vigilar el turbo (motores turboalimentados de serie) | — |
+| 991.1 (2012-2015) | 85/100 | Válvulas de cambio del PDK y, en algunos motores, rayado de cilindros | Alta |
+| 991.2 (2016-2019) | — | Fugas de refrigerante en la bomba de agua (sobre todo 2017-2018) | — |
 | 992 (2019-Hoy) | 96/100 | Errores menores de software (PCM) | Baja |
 
 Dos generaciones merecen mención aparte. La **996** (1998-2004) es la del temido rodamiento IMS: un componente que puede fallar de forma catastrófica y cuya sustitución preventiva cuesta bastante menos que un motor nuevo. Si compras una sin factura de ese cambio, da por hecho que tendrás que hacerlo. La **997.1** (2005-2008) hereda un motor propenso al rayado de cilindros (bore scoring): una inspección con boroscopio antes de comprar es prácticamente obligatoria. Consulta la [base de fallos y fiabilidad completa](/porsche/fallos) para el detalle de estas y del resto de generaciones, con coste de reparación estimado de cada una.
@@ -51,7 +51,8 @@ El comportamiento del 911 en el mercado de segunda mano es de los más peculiare
 - **G-Model y 993** (refrigeradas por aire): apreciación constante y fuerte. Nuestra ficha sitúa un 993 en buen estado en torno a los 120.000 €, muy por encima de su precio de lanzamiento; en los anuncios de octubre de 2026 solo hay 4 ejemplares, de 30.000 a 115.000 €, así que los precios varían mucho según estado y originalidad.
 - **996**: tocó fondo hace años y ahora empieza a apreciarse, aunque sigue siendo la puerta de entrada más barata a un 911 (mediana de unos 45.000 € en los anuncios de octubre de 2026, con ejemplares desde unos 28.000 €).
 - **997.2**: muy estable, retiene su valor excepcionalmente bien gracias a su fiabilidad.
-- **991.1 y 992**: depreciación muy suave, casi anecdótica en el caso del 992.1 tras el lanzamiento del 992.2 híbrido, que ha mantenido firme la demanda de la versión de combustión pura entre los puristas.
+- **991.1**: depreciación suave.
+- **992**: en un Carrera calculamos unos 45.000 € de depreciación en 5 años. La mediana de los anuncios es mucho más alta (199.900 € en diciembre de 2026) porque mezcla todas las versiones, del Carrera al GT3 RS.
 
 El desglose completo, con la evolución de precio año a año de cada generación, está en la [calculadora de precio de segunda mano y depreciación](/porsche/precio-segunda-mano); los precios reales de los anuncios por generación, del G al 992, están en nuestros [datos de precio del 911 de segunda mano](/porsche/911-segunda-mano). Si lo que buscas es el precio de un 911 nuevo, la [evolución de precios de lanzamiento](/porsche/precios) tiene el histórico completo: el 911 Carrera actual (992.2) parte de unos 148.500 €.
 
