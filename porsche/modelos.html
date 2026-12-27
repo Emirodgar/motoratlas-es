@@ -11,14 +11,15 @@
 	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/marco.css?v=1">
+    <link rel="stylesheet" href="/assets/portal.css?v=3">
 
     <style>
         :root {
-            --porsche-red: #7A5E32; --porsche-gold: #D9C39A; --porsche-black: #000000;
-            --porsche-grey: #464C47; --light-bg: #f6f6f6; --light-card-bg: #ffffff;
-            --light-text: #1a1a1a; --hairline: #e5e5e5;
+            --porsche-red: #15277f; --porsche-gold: #f4c50c; --porsche-black: #000000;
+            --porsche-grey: #565d66; --light-bg: #ffffff; --light-card-bg: #ffffff;
+            --light-text: #15181c; --hairline: #d9dde1;
         }
         body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background-color: var(--light-bg); color: var(--light-text); -webkit-font-smoothing: antialiased; }
         .dashboard-container { padding: 20px; max-width: 1200px; margin: auto; }
@@ -46,7 +47,7 @@
 
         .models-note { font-size: 0.85em; opacity: 0.6; margin-top: 10px; }
     </style>
-    <link rel="stylesheet" href="/assets/porsche.css">
+    <link rel="stylesheet" href="/assets/porsche.css?v=2">
     <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="MotorAtlas">
@@ -173,38 +174,58 @@
 }
     </script>
 </head>
-<body>
+<body class="interior" data-modelo="911">
 
-    <header class="wrap site-header">
-        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-        <nav class="main-nav" aria-label="Principal">
-            <a href="/porsche/" aria-current="true">Guía Porsche</a>
-            <a href="/porsche/modelos">Modelos</a>
-            <a href="/porsche/comparativas">Comparativas</a>
-            <a href="/porsche/blog">Blog</a>
-        </nav>
-    </header>
-    <nav class="wrap porsche-sub" aria-label="Guía Porsche">
-        <a class="lbl" href="/porsche/">Guía Porsche</a>
-        <a href="/porsche/#tools">Herramientas</a>
-        <a href="/porsche/modelos" aria-current="page">Modelos</a>
-        <a href="/porsche/precios">Precios</a>
-        <a href="/porsche/tendencias">Tendencias</a>
-        <a href="/porsche/analisis">Opiniones</a>
-        <a href="/porsche/concesionarios">Concesionarios</a>
-        <a href="/porsche/blog">Blog</a>
-    </nav>
+    <!-- marco:cabecera -->
+<header class="wrap cab">
+  <a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/que-coche-me-compro">Qué coche comprar</a>
+      <a href="/porsche/precio-segunda-mano">Precios</a>
+    <details name="menu"><summary>Herramientas <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/que-coche-electrico-comprar">¿Qué eléctrico me compro?<span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span></a>
+      <a href="/ayudas-coche">Qué ayudas hay<span>Programas abiertos, deducciones y descuentos de tu ciudad.</span></a>
+      <a href="/gastos-coche">Cuánto cuesta mantenerlo<span>Energía, seguro, impuesto, ITV, taller y pérdida de valor.</span></a>
+      <a href="/seguros-coche">Cuánto ha subido el seguro<span>Precios desde 2002 y si tu recibo ha subido de más.</span></a>
+      <a href="/contrato-compraventa-coche">El contrato de compraventa<span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan.</span></a>
+    </div></details>
+    <details name="menu"><summary>Guía Porsche <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/porsche/">Portada de la guía</a>
+      <a href="/porsche/modelos">Modelos</a>
+      <a href="/porsche/precio-segunda-mano">Precios de segunda mano</a>
+      <a href="/porsche/fallos">Fallos por generación</a>
+      <a href="/porsche/coste-real">Coste real</a>
+      <a href="/porsche/comparativas">Comparativas</a>
+      <a href="/porsche/concesionarios">Concesionarios</a>
+      <a href="/porsche/blog">Blog</a>
+    </div></details>
+  </nav>
+</header>
+<!-- /marco:cabecera -->
+<!-- marco:subnav -->
+<nav class="wrap subnav" aria-label="Guía Porsche">
+  <a href="/porsche/">Guía Porsche</a>
+  <a href="/porsche/#tools">Herramientas</a>
+  <a href="/porsche/modelos" aria-current="page">Modelos</a>
+  <a href="/porsche/precios">Precios</a>
+  <a href="/porsche/tendencias">Tendencias</a>
+  <a href="/porsche/analisis">Opiniones</a>
+  <a href="/porsche/concesionarios">Concesionarios</a>
+  <a href="/porsche/blog">Blog</a>
+</nav>
+<!-- /marco:subnav -->
 
     <div class="dashboard-container">
-        <div class="intro-block">
+        <div class="intro-block banda">
             <h1>Fichas técnicas por modelo</h1>
             <p>Fiabilidad por generación, coste real de propiedad y evolución de precio de cada Porsche, todo en una sola ficha.</p>
         </div>
 
         <main>
             <div class="models-grid">
-                <a href="/porsche/modelos/911" class="model-card">
-                    <img src="/img/modelo/911.jfif" alt="Porsche 911" loading="lazy">
+                <a href="/porsche/modelos/911" class="model-card" data-modelo="911">
+                    <img src="/img/modelo/9112.jfif" alt="Porsche 911" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche 911</h3>
                         <p>De la G-Model a la 992: qué generación es más fiable, cuál conviene evitar y cómo ha evolucionado su precio.</p>
@@ -214,8 +235,8 @@
                         </div>
                     </div>
                 </a>
-                <a href="/porsche/modelos/panamera" class="model-card">
-                    <img src="/img/modelo/panamera.jfif" alt="Porsche Panamera" loading="lazy">
+                <a href="/porsche/modelos/panamera" class="model-card" data-modelo="panamera">
+                    <img src="/img/modelo/panamera2.jfif" alt="Porsche Panamera" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche Panamera</h3>
                         <p>De la 970 a la 972: qué tal fiabilidad, cuánto se deprecia y por qué es la entrada más asequible a la marca.</p>
@@ -225,7 +246,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="/porsche/modelos/cayenne" class="model-card">
+                <a href="/porsche/modelos/cayenne" class="model-card" data-modelo="cayenne">
                     <img src="/img/modelo/cayenne.jfif" alt="Porsche Cayenne" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche Cayenne</h3>
@@ -236,7 +257,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="/porsche/modelos/macan" class="model-card">
+                <a href="/porsche/modelos/macan" class="model-card" data-modelo="macan">
                     <img src="/img/modelo/macan.jfif" alt="Porsche Macan" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche Macan</h3>
@@ -247,7 +268,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="/porsche/modelos/taycan" class="model-card">
+                <a href="/porsche/modelos/taycan" class="model-card" data-modelo="taycan">
                     <img src="/img/modelo/taycan.jfif" alt="Porsche Taycan" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche Taycan</h3>
@@ -258,7 +279,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="/porsche/modelos/718" class="model-card">
+                <a href="/porsche/modelos/718" class="model-card" data-modelo="718">
                     <img src="/img/modelo/718.jfif" alt="Porsche 718 Boxster / Cayman" loading="lazy">
                     <div class="model-card-body">
                         <h3>Porsche 718 (Boxster / Cayman)</h3>
@@ -274,22 +295,29 @@
         </main>
     </div>
 
-    <footer class="site-footer">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-            <nav class="footer-links" aria-label="Pie">
-                <a href="/porsche/">Guía Porsche</a>
-                <a href="/porsche/concesionarios">Concesionarios</a>
-                <a href="/porsche/blog">Blog</a>
-                <a href="/feed.xml">RSS</a>
-            </nav>
-        </div>
-        <div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px;color:var(--muted)">
-            <p>&copy; <span id="current-year"></span> motoratlas.es · Guía no oficial creada por y para entusiastas de Porsche. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-            <p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-        </div>
-    </footer>
-    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+    <!-- marco:pie -->
+<footer class="pie"><div class="wrap">
+  <div><a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a><p>Un proyecto independiente de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p></div>
+  <nav aria-label="Guía Porsche"><h3>Guía Porsche</h3><ul>
+    <li><a href="/porsche/modelos">Modelos</a></li>
+    <li><a href="/porsche/precio-segunda-mano">Precios de segunda mano</a></li>
+    <li><a href="/porsche/fallos">Fallos por generación</a></li>
+    <li><a href="/porsche/coste-real">Coste real</a></li>
+    <li><a href="/porsche/comparativas">Comparativas</a></li>
+    <li><a href="/porsche/concesionarios">Concesionarios</a></li>
+    <li><a href="/porsche/blog">Blog</a></li></ul></nav>
+  <nav aria-label="Para cualquier coche"><h3>Para cualquier coche</h3><ul>
+    <li><a href="/que-coche-me-compro">Qué coche comprar</a></li>
+    <li><a href="/que-coche-electrico-comprar">Eléctricos</a></li>
+    <li><a href="/ayudas-coche">Ayudas</a></li>
+    <li><a href="/gastos-coche">Gastos</a></li>
+    <li><a href="/seguros-coche">Seguros</a></li>
+    <li><a href="/contrato-compraventa-coche">Contrato de compraventa</a></li>
+    <li><a href="/feed.xml">RSS</a></li></ul></nav>
+  <p class="legal">© <span class="anio">2026</span> motoratlas.es. Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
+</div></footer>
+<script src="/assets/base.js" defer></script>
+<!-- /marco:pie -->
 
     <script src="/assets/viaje.js" defer></script>
 </body>

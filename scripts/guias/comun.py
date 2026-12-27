@@ -4,13 +4,12 @@ import json
 import pathlib
 import re
 
+import marco
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATOS = ROOT / 'datos/guias'
 SITE = 'https://motoratlas.es'
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
-NAV = [('/que-coche-me-compro', 'Qué coche comprar'), ('/que-coche-electrico-comprar', 'Eléctricos'),
-       ('/ayudas-coche', 'Ayudas'), ('/gastos-coche', 'Gastos'), ('/seguros-coche', 'Seguros'),
-       ('/porsche/', 'Guía Porsche')]
 SIGUE = {
     '/que-coche-me-compro': ('¿Qué coche me compro?', 'Gasolina, híbrido, enchufable o eléctrico: cuál sale más barato con tus kilómetros.'),
     '/que-coche-electrico-comprar': ('¿Qué coche eléctrico me compro?', 'Filtra por presupuesto, plazas y viajes, con precio en España y autonomía WLTP.'),
@@ -118,20 +117,7 @@ def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None
                       'license': 'https://creativecommons.org/licenses/by/4.0/', 'creator': {'@id': SITE + '/#organization'},
                       'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': SITE + dataset[2]}]})
     ld = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=1).replace('</', '<\\/')
-    if porsche:
-        nav = [('/porsche/', 'Guía Porsche'), ('/porsche/modelos', 'Modelos'), ('/porsche/comparativas', 'Comparativas'), ('/porsche/blog', 'Blog')]
-        actual = '/porsche/'
-        sub = ('<nav class="wrap porsche-sub" aria-label="Guía Porsche"><a class="lbl" href="/porsche/">Guía Porsche</a>'
-               '<a href="/porsche/#tools">Herramientas</a><a href="/porsche/modelos">Modelos</a><a href="/porsche/precios">Precios</a>'
-               '<a href="/porsche/tendencias">Tendencias</a><a href="/porsche/analisis">Opiniones</a>'
-               '<a href="/porsche/concesionarios">Concesionarios</a><a href="/porsche/blog">Blog</a></nav>')
-    else:
-        nav, actual, sub = NAV, ruta, ''
-    navh = ''.join('<a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if u == actual else '', n) for u, n in nav)
-    marca = ('<a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34">'
-             '<span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>')
     crumbs = ''.join(f'<li><a href="{u}">{n}</a></li>' for n, u in migas) + f'<li aria-current="page">{SIGUE[ruta][0]}</li>'
-    pie = ''.join(f'<a href="{u}">{n}</a>' for u, n in NAV)
     doc = f'''<!DOCTYPE html>
 <html lang="es">
 <!-- Generado por scripts/genera_guias.py. No editar a mano. -->
@@ -156,33 +142,28 @@ def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/portal.css?v=2">
-{'<link rel="stylesheet" href="/assets/porsche.css">' if porsche else ''}
-<link rel="stylesheet" href="/assets/guia.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/marco.css?v=1">
+<link rel="stylesheet" href="/assets/portal.css?v=3">
+{'<link rel="stylesheet" href="/assets/porsche.css?v=2">' if porsche else ''}
+<link rel="stylesheet" href="/assets/guia.css?v=3">
 <script type="application/ld+json">
 {ld}
 </script>
 </head>
-<body class="guia">
-<header class="wrap site-header">{marca}<nav class="main-nav" aria-label="Principal">{navh}</nav></header>
-{sub}
+<body class="guia" data-modelo="{marco.modelo(ruta[1:])}">
+{marco.cabecera()}
+{marco.subnav() if porsche else ''}
 <main>
-<section class="wrap g-hero">
+<section class="g-hero"><div class="wrap banda">
 <nav class="crumbs" aria-label="Migas"><ol>{crumbs}</ol></nav>
 <h1>{h1}</h1>
 <p class="resp">{resp}</p>
 <p class="g-fecha">Actualizado el <time datetime="{actualizado}">{fecha(actualizado)}</time> · Por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a> · Sin patrocinio</p>
-</section>
+</div></section>
 {cuerpo}
 </main>
-<footer class="site-footer">
-<div class="wrap">{marca}<nav class="footer-links" aria-label="Pie">{pie}</nav></div>
-<div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px">
-<p>&copy; {actualizado[:4]} motoratlas.es · Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-<p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-</div>
-</footer>
+{marco.pie()}
 {script}
 <script src="/assets/viaje.js" defer></script>
 </body>

@@ -86,6 +86,8 @@ Lamla demostró una **notable capacidad de gestión durante crisis**, navegando 
 
 {% raw %}
 
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
 <canvas id="porscheChart" width="400" height="200"></canvas>
 
 <script>

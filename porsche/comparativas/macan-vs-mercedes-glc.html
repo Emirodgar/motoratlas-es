@@ -8,17 +8,18 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/marco.css?v=1">
+    <link rel="stylesheet" href="/assets/portal.css?v=3">
     <title>Porsche Macan vs Mercedes GLC: ¿Cuál Comprar? | MotorAtlas</title>
     <meta name="description" content="Comparamos el Porsche Macan eléctrico y el Mercedes GLC: precio, motorizaciones, potencia, autonomía, maletero, fiabilidad y coste de mantenimiento. Pros y contras de cada uno para ayudarte a elegir.">
     <link rel="canonical" href="https://motoratlas.es/porsche/comparativas/macan-vs-mercedes-glc">
     <style>
         :root {
-            --porsche-red: #7A5E32; --porsche-gold: #D9C39A; --porsche-black: #000000;
-            --porsche-grey: #464C47; --light-bg: #f6f6f6; --light-card-bg: #ffffff;
-            --light-text: #1a1a1a; --hairline: #e5e5e5;
-            --trend-up: #28a745; --trend-down: #dc3545;
+            --porsche-red: #15277f; --porsche-gold: #f4c50c; --porsche-black: #000000;
+            --porsche-grey: #565d66; --light-bg: #ffffff; --light-card-bg: #ffffff;
+            --light-text: #15181c; --hairline: #d9dde1;
+            --trend-up: #1f7a3d; --trend-down: #b3261e;
             --rival-accent: #1a3c6e;
         }
         body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background-color: var(--light-bg); color: var(--light-text); -webkit-font-smoothing: antialiased; }
@@ -45,7 +46,7 @@
         /* --- Veredicto rápido --- */
         .verdict-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
         .verdict-card { border-radius: 8px; padding: 20px 22px; border: 2px solid; }
-        .verdict-card.macan { border-color: var(--porsche-red); background-color: rgba(122, 94, 50, 0.05); }
+        .verdict-card.macan { border-color: var(--porsche-red); background-color: rgba(21, 39, 127, 0.05); }
         .verdict-card.glc { border-color: var(--rival-accent); background-color: rgba(26, 60, 110, 0.05); }
         .verdict-card h3 { margin: 0 0 12px 0; font-size: 1.05em; }
         .verdict-card.macan h3 { color: var(--porsche-red); }
@@ -91,14 +92,14 @@
 
         .cross-link-box {
             margin-top: 5px; padding: 18px 20px; border-radius: 8px; border: 1px solid var(--porsche-gold);
-            background-color: rgba(217, 195, 154, 0.1); font-size: 0.98em; line-height: 1.6;
+            background-color: rgba(244, 197, 12, 0.1); font-size: 0.98em; line-height: 1.6;
         }
         .cross-link-box a { color: var(--porsche-red); font-weight: 600; text-decoration: none; }
         .cross-link-box a:hover { text-decoration: underline; }
 
         .sources-note { font-size: 0.8em; opacity: 0.55; line-height: 1.6; margin-top: 4px; }
     </style>
-    <link rel="stylesheet" href="/assets/porsche.css">
+    <link rel="stylesheet" href="/assets/porsche.css?v=2">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -214,34 +215,51 @@
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
 </head>
-<body>
+<body class="interior" data-modelo="macan">
 
-    <header class="wrap site-header">
-        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-        <nav class="main-nav" aria-label="Principal">
-            <a href="/porsche/" aria-current="true">Guía Porsche</a>
-            <a href="/porsche/modelos">Modelos</a>
-            <a href="/porsche/comparativas">Comparativas</a>
-            <a href="/porsche/blog">Blog</a>
-        </nav>
-    </header>
-    <nav class="wrap porsche-sub" aria-label="Guía Porsche">
-        <a class="lbl" href="/porsche/">Guía Porsche</a>
-        <a href="/porsche/#tools">Herramientas</a>
-        <a href="/porsche/modelos">Modelos</a>
-        <a href="/porsche/precios">Precios</a>
-        <a href="/porsche/tendencias">Tendencias</a>
-        <a href="/porsche/analisis">Opiniones</a>
-        <a href="/porsche/concesionarios">Concesionarios</a>
-        <a href="/porsche/blog">Blog</a>
-    </nav>
+    <!-- marco:cabecera -->
+<header class="wrap cab">
+  <a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/que-coche-me-compro">Qué coche comprar</a>
+      <a href="/porsche/precio-segunda-mano">Precios</a>
+    <details name="menu"><summary>Herramientas <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/que-coche-electrico-comprar">¿Qué eléctrico me compro?<span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span></a>
+      <a href="/ayudas-coche">Qué ayudas hay<span>Programas abiertos, deducciones y descuentos de tu ciudad.</span></a>
+      <a href="/gastos-coche">Cuánto cuesta mantenerlo<span>Energía, seguro, impuesto, ITV, taller y pérdida de valor.</span></a>
+      <a href="/seguros-coche">Cuánto ha subido el seguro<span>Precios desde 2002 y si tu recibo ha subido de más.</span></a>
+      <a href="/contrato-compraventa-coche">El contrato de compraventa<span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan.</span></a>
+    </div></details>
+    <details name="menu"><summary>Guía Porsche <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/porsche/">Portada de la guía</a>
+      <a href="/porsche/modelos">Modelos</a>
+      <a href="/porsche/precio-segunda-mano">Precios de segunda mano</a>
+      <a href="/porsche/fallos">Fallos por generación</a>
+      <a href="/porsche/coste-real">Coste real</a>
+      <a href="/porsche/comparativas">Comparativas</a>
+      <a href="/porsche/concesionarios">Concesionarios</a>
+      <a href="/porsche/blog">Blog</a>
+    </div></details>
+  </nav>
+</header>
+<!-- /marco:cabecera -->
+<!-- marco:subnav -->
+<nav class="wrap subnav" aria-label="Guía Porsche">
+  <a href="/porsche/">Guía Porsche</a>
+  <a href="/porsche/#tools">Herramientas</a>
+  <a href="/porsche/modelos">Modelos</a>
+  <a href="/porsche/precios">Precios</a>
+  <a href="/porsche/tendencias">Tendencias</a>
+  <a href="/porsche/analisis">Opiniones</a>
+  <a href="/porsche/concesionarios">Concesionarios</a>
+  <a href="/porsche/blog">Blog</a>
+</nav>
+<!-- /marco:subnav -->
 
     <div class="dashboard-container">
-        <div class="breadcrumb">
-            <a href="/porsche/modelos/macan">&larr; Volver a la ficha del Porsche Macan</a>
-        </div>
-
-        <div class="intro-block">
+        <div class="intro-block banda">
+            <p class="vuelta"><a href="/porsche/modelos/macan">&larr; Volver a la ficha del Porsche Macan</a></p>
             <h1>Porsche Macan vs Mercedes GLC: ¿cuál elegir?</h1>
             <p>El Macan, ahora 100% eléctrico, y el GLC compiten en el mismo segmento de SUV premium compacto, pero con estrategias opuestas: el Macan apuesta todo a la electrificación y las prestaciones, mientras el GLC mantiene una de las gamas más completas del mercado, con gasolina, diésel, híbrido enchufable, una variante eléctrica y hasta un AMG de 671 CV. Comparamos precio, potencia, autonomía, espacio, fiabilidad y coste de mantenimiento para ayudarte a decidir.</p>
         </div>
@@ -424,22 +442,29 @@
         </main>
     </div>
 
-    <footer class="site-footer">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-            <nav class="footer-links" aria-label="Pie">
-                <a href="/porsche/">Guía Porsche</a>
-                <a href="/porsche/concesionarios">Concesionarios</a>
-                <a href="/porsche/blog">Blog</a>
-                <a href="/feed.xml">RSS</a>
-            </nav>
-        </div>
-        <div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px;color:var(--muted)">
-            <p>&copy; <span id="current-year"></span> motoratlas.es · Guía no oficial creada por y para entusiastas de Porsche. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-            <p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-        </div>
-    </footer>
-    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+    <!-- marco:pie -->
+<footer class="pie"><div class="wrap">
+  <div><a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a><p>Un proyecto independiente de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p></div>
+  <nav aria-label="Guía Porsche"><h3>Guía Porsche</h3><ul>
+    <li><a href="/porsche/modelos">Modelos</a></li>
+    <li><a href="/porsche/precio-segunda-mano">Precios de segunda mano</a></li>
+    <li><a href="/porsche/fallos">Fallos por generación</a></li>
+    <li><a href="/porsche/coste-real">Coste real</a></li>
+    <li><a href="/porsche/comparativas">Comparativas</a></li>
+    <li><a href="/porsche/concesionarios">Concesionarios</a></li>
+    <li><a href="/porsche/blog">Blog</a></li></ul></nav>
+  <nav aria-label="Para cualquier coche"><h3>Para cualquier coche</h3><ul>
+    <li><a href="/que-coche-me-compro">Qué coche comprar</a></li>
+    <li><a href="/que-coche-electrico-comprar">Eléctricos</a></li>
+    <li><a href="/ayudas-coche">Ayudas</a></li>
+    <li><a href="/gastos-coche">Gastos</a></li>
+    <li><a href="/seguros-coche">Seguros</a></li>
+    <li><a href="/contrato-compraventa-coche">Contrato de compraventa</a></li>
+    <li><a href="/feed.xml">RSS</a></li></ul></nav>
+  <p class="legal">© <span class="anio">2026</span> motoratlas.es. Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
+</div></footer>
+<script src="/assets/base.js" defer></script>
+<!-- /marco:pie -->
 
     <script src="/assets/viaje.js" defer></script>
 </body>

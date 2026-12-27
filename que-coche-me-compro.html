@@ -22,10 +22,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/portal.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/marco.css?v=1">
+<link rel="stylesheet" href="/assets/portal.css?v=3">
 
-<link rel="stylesheet" href="/assets/guia.css?v=2">
+<link rel="stylesheet" href="/assets/guia.css?v=3">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -148,16 +149,42 @@
 }
 </script>
 </head>
-<body class="guia">
-<header class="wrap site-header"><a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a><nav class="main-nav" aria-label="Principal"><a href="/que-coche-me-compro" aria-current="page">Qué coche comprar</a><a href="/que-coche-electrico-comprar">Eléctricos</a><a href="/ayudas-coche">Ayudas</a><a href="/gastos-coche">Gastos</a><a href="/seguros-coche">Seguros</a><a href="/porsche/">Guía Porsche</a></nav></header>
+<body class="guia" data-modelo="718">
+<!-- marco:cabecera -->
+<header class="wrap cab">
+  <a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/que-coche-me-compro">Qué coche comprar</a>
+      <a href="/porsche/precio-segunda-mano">Precios</a>
+    <details name="menu"><summary>Herramientas <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/que-coche-electrico-comprar">¿Qué eléctrico me compro?<span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span></a>
+      <a href="/ayudas-coche">Qué ayudas hay<span>Programas abiertos, deducciones y descuentos de tu ciudad.</span></a>
+      <a href="/gastos-coche">Cuánto cuesta mantenerlo<span>Energía, seguro, impuesto, ITV, taller y pérdida de valor.</span></a>
+      <a href="/seguros-coche">Cuánto ha subido el seguro<span>Precios desde 2002 y si tu recibo ha subido de más.</span></a>
+      <a href="/contrato-compraventa-coche">El contrato de compraventa<span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan.</span></a>
+    </div></details>
+    <details name="menu"><summary>Guía Porsche <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/porsche/">Portada de la guía</a>
+      <a href="/porsche/modelos">Modelos</a>
+      <a href="/porsche/precio-segunda-mano">Precios de segunda mano</a>
+      <a href="/porsche/fallos">Fallos por generación</a>
+      <a href="/porsche/coste-real">Coste real</a>
+      <a href="/porsche/comparativas">Comparativas</a>
+      <a href="/porsche/concesionarios">Concesionarios</a>
+      <a href="/porsche/blog">Blog</a>
+    </div></details>
+  </nav>
+</header>
+<!-- /marco:cabecera -->
 
 <main>
-<section class="wrap g-hero">
+<section class="g-hero"><div class="wrap banda">
 <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li aria-current="page">¿Qué coche me compro?</li></ol></nav>
 <h1>¿Qué coche me compro?</h1>
 <p class="resp">Empieza por el motor, no por la marca. Tus kilómetros, si tienes enchufe y cuántos años lo vas a conservar deciden más que el modelo. Responde a siete preguntas y te decimos qué motor te sale mejor, con cuentas.</p>
 <p class="g-fecha">Actualizado el <time datetime="2026-12-26">26 de diciembre de 2026</time> · Por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a> · Sin patrocinio</p>
-</section>
+</div></section>
 <section class="tool" id="selector" aria-labelledby="t-res"><div class="wrap"><form id="f">
 <div><label class="lab" for="km">Kilómetros al año <output id="o-km"></output></label><input type="range" id="km" min="3000" max="50000" step="1000" value="12000"></div>
 <fieldset><legend>¿Puedes cargar en casa o en el trabajo?</legend><div class="opts"><label><input type="radio" name="c" value="1" checked><span>Sí</span></label><label><input type="radio" name="c" value="0"><span>No</span></label></div></fieldset>
@@ -234,13 +261,29 @@
 </section>
 
 </main>
-<footer class="site-footer">
-<div class="wrap"><a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a><nav class="footer-links" aria-label="Pie"><a href="/que-coche-me-compro">Qué coche comprar</a><a href="/que-coche-electrico-comprar">Eléctricos</a><a href="/ayudas-coche">Ayudas</a><a href="/gastos-coche">Gastos</a><a href="/seguros-coche">Seguros</a><a href="/porsche/">Guía Porsche</a></nav></div>
-<div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px">
-<p>&copy; 2026 motoratlas.es · Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-<p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-</div>
-</footer>
+<!-- marco:pie -->
+<footer class="pie"><div class="wrap">
+  <div><a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a><p>Un proyecto independiente de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p></div>
+  <nav aria-label="Guía Porsche"><h3>Guía Porsche</h3><ul>
+    <li><a href="/porsche/modelos">Modelos</a></li>
+    <li><a href="/porsche/precio-segunda-mano">Precios de segunda mano</a></li>
+    <li><a href="/porsche/fallos">Fallos por generación</a></li>
+    <li><a href="/porsche/coste-real">Coste real</a></li>
+    <li><a href="/porsche/comparativas">Comparativas</a></li>
+    <li><a href="/porsche/concesionarios">Concesionarios</a></li>
+    <li><a href="/porsche/blog">Blog</a></li></ul></nav>
+  <nav aria-label="Para cualquier coche"><h3>Para cualquier coche</h3><ul>
+    <li><a href="/que-coche-me-compro">Qué coche comprar</a></li>
+    <li><a href="/que-coche-electrico-comprar">Eléctricos</a></li>
+    <li><a href="/ayudas-coche">Ayudas</a></li>
+    <li><a href="/gastos-coche">Gastos</a></li>
+    <li><a href="/seguros-coche">Seguros</a></li>
+    <li><a href="/contrato-compraventa-coche">Contrato de compraventa</a></li>
+    <li><a href="/feed.xml">RSS</a></li></ul></nav>
+  <p class="legal">© <span class="anio">2026</span> motoratlas.es. Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
+</div></footer>
+<script src="/assets/base.js" defer></script>
+<!-- /marco:pie -->
 <script src="/assets/guia.js?v=1"></script><script>
 (function(){var M={"gasolina": 1.428, "diesel": 1.606, "casa": 0.17, "publica": 0.48, "consumo": {"gas": 7.89, "die": 6.88, "hev": 5.2, "phev": 5.97, "bev": 21}, "residual": {"gas": 60.2, "die": 58.3, "hev": 68, "phev": 59.4, "bev": 48}, "seguro": 403, "seguro_bev": 1.127, "revision": {"comb": 250, "bev": 140}, "neumatico_km": 0.010831988937543212},N={gas:'Gasolina',die:'Diésel',hev:'Híbrido',phev:'Híbrido enchufable',bev:'Eléctrico'},$=function(i){return document.getElementById(i)},f=$('f');
 // Valor a los n años: dato Ganvam a los tres y, después, el ritmo de la tabla de Hacienda (39 % a los cinco años, 19 % a los nueve...)

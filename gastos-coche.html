@@ -22,10 +22,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/portal.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/marco.css?v=1">
+<link rel="stylesheet" href="/assets/portal.css?v=3">
 
-<link rel="stylesheet" href="/assets/guia.css?v=2">
+<link rel="stylesheet" href="/assets/guia.css?v=3">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -173,16 +174,42 @@
 }
 </script>
 </head>
-<body class="guia">
-<header class="wrap site-header"><a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a><nav class="main-nav" aria-label="Principal"><a href="/que-coche-me-compro">Qué coche comprar</a><a href="/que-coche-electrico-comprar">Eléctricos</a><a href="/ayudas-coche">Ayudas</a><a href="/gastos-coche" aria-current="page">Gastos</a><a href="/seguros-coche">Seguros</a><a href="/porsche/">Guía Porsche</a></nav></header>
+<body class="guia" data-modelo="718">
+<!-- marco:cabecera -->
+<header class="wrap cab">
+  <a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/que-coche-me-compro">Qué coche comprar</a>
+      <a href="/porsche/precio-segunda-mano">Precios</a>
+    <details name="menu"><summary>Herramientas <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/que-coche-electrico-comprar">¿Qué eléctrico me compro?<span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span></a>
+      <a href="/ayudas-coche">Qué ayudas hay<span>Programas abiertos, deducciones y descuentos de tu ciudad.</span></a>
+      <a href="/gastos-coche">Cuánto cuesta mantenerlo<span>Energía, seguro, impuesto, ITV, taller y pérdida de valor.</span></a>
+      <a href="/seguros-coche">Cuánto ha subido el seguro<span>Precios desde 2002 y si tu recibo ha subido de más.</span></a>
+      <a href="/contrato-compraventa-coche">El contrato de compraventa<span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan.</span></a>
+    </div></details>
+    <details name="menu"><summary>Guía Porsche <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="panel">
+      <a href="/porsche/">Portada de la guía</a>
+      <a href="/porsche/modelos">Modelos</a>
+      <a href="/porsche/precio-segunda-mano">Precios de segunda mano</a>
+      <a href="/porsche/fallos">Fallos por generación</a>
+      <a href="/porsche/coste-real">Coste real</a>
+      <a href="/porsche/comparativas">Comparativas</a>
+      <a href="/porsche/concesionarios">Concesionarios</a>
+      <a href="/porsche/blog">Blog</a>
+    </div></details>
+  </nav>
+</header>
+<!-- /marco:cabecera -->
 
 <main>
-<section class="wrap g-hero">
+<section class="g-hero"><div class="wrap banda">
 <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Cuánto cuesta mantener un coche</li></ol></nav>
 <h1>Cuánto cuesta mantener un coche en España</h1>
 <p class="resp">Un gasolina nuevo de 25.000 € que hace 12.000 km al año cuesta unos 5.510&nbsp;€ anuales. Más de la mitad es pérdida de valor; lo que pagas de tu bolsillo ronda los 2.190&nbsp;€. Cambia los datos y mira tu caso.</p>
 <p class="g-fecha">Actualizado el <time datetime="2026-12-26">26 de diciembre de 2026</time> · Por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a> · Sin patrocinio</p>
-</section>
+</div></section>
 <section class="tool" id="calculadora" aria-labelledby="t-calc"><div class="wrap">
 <form id="f">
 <fieldset><legend>Motor</legend><div class="opts">
@@ -386,13 +413,29 @@
 </section>
 
 </main>
-<footer class="site-footer">
-<div class="wrap"><a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a><nav class="footer-links" aria-label="Pie"><a href="/que-coche-me-compro">Qué coche comprar</a><a href="/que-coche-electrico-comprar">Eléctricos</a><a href="/ayudas-coche">Ayudas</a><a href="/gastos-coche">Gastos</a><a href="/seguros-coche">Seguros</a><a href="/porsche/">Guía Porsche</a></nav></div>
-<div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px">
-<p>&copy; 2026 motoratlas.es · Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-<p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-</div>
-</footer>
+<!-- marco:pie -->
+<footer class="pie"><div class="wrap">
+  <div><a class="marca" href="/" aria-label="MotorAtlas, inicio"><img src="/assets/marca.svg" alt="" width="34" height="34">MotorAtlas</a><p>Un proyecto independiente de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p></div>
+  <nav aria-label="Guía Porsche"><h3>Guía Porsche</h3><ul>
+    <li><a href="/porsche/modelos">Modelos</a></li>
+    <li><a href="/porsche/precio-segunda-mano">Precios de segunda mano</a></li>
+    <li><a href="/porsche/fallos">Fallos por generación</a></li>
+    <li><a href="/porsche/coste-real">Coste real</a></li>
+    <li><a href="/porsche/comparativas">Comparativas</a></li>
+    <li><a href="/porsche/concesionarios">Concesionarios</a></li>
+    <li><a href="/porsche/blog">Blog</a></li></ul></nav>
+  <nav aria-label="Para cualquier coche"><h3>Para cualquier coche</h3><ul>
+    <li><a href="/que-coche-me-compro">Qué coche comprar</a></li>
+    <li><a href="/que-coche-electrico-comprar">Eléctricos</a></li>
+    <li><a href="/ayudas-coche">Ayudas</a></li>
+    <li><a href="/gastos-coche">Gastos</a></li>
+    <li><a href="/seguros-coche">Seguros</a></li>
+    <li><a href="/contrato-compraventa-coche">Contrato de compraventa</a></li>
+    <li><a href="/feed.xml">RSS</a></li></ul></nav>
+  <p class="legal">© <span class="anio">2026</span> motoratlas.es. Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
+</div></footer>
+<script src="/assets/base.js" defer></script>
+<!-- /marco:pie -->
 <script src="/assets/guia.js?v=1"></script><script>
 (function(){
 var M={"gasolina": 1.428, "diesel": 1.606, "casa": 0.17, "publica": 0.48, "consumo": {"gas": 7.89, "die": 6.88, "hev": 5.2, "phev": 5.97, "bev": 21}, "residual": {"gas": 60.2, "die": 58.3, "hev": 68, "phev": 59.4, "bev": 48}, "seguro": 403, "seguro_bev": 1.127, "revision": {"comb": 250, "bev": 140}, "neumatico_km": 0.010831988937543212},C={"A Coruña": [19.5, 62.62, 132.19, 179.2, 224.0, 60], "Albacete": [23.98, 64.75, 136.69, 173.84, 217.28, 75], "Alicante": [22.28, 60.47, 128.37, 162.32, 204.75, 75], "Almería": [21.96, 59.3, 125.18, 155.92, 194.88, 75], "Ávila": [20.69, 60.66, 130.93, 171.15, 224.0, 75], "Badajoz": [19.85, 53.61, 113.16, 140.96, 176.18, 75], "Barcelona": [25.24, 68.16, 143.88, 179.22, 224.0, 75], "Burgos": [23.19, 62.62, 132.2, 164.66, 205.8, 75], "Castelló de la Plana": [24.23, 65.43, 138.12, 172.05, 215.04, 75], "Ciudad Real": [25.24, 68.16, 143.88, 179.22, 224.0, 75], "Cuenca": [22.97, 62.03, 130.93, 179.22, 224.0, 50], "Cáceres": [19.0, 54.0, 113.0, 140.0, 224.0, 75], "Cádiz": [24.9, 67.25, 142.0, 177.05, 220.9, 50], "Córdoba": [21.08, 56.91, 125.9, 156.82, 196.0, 75], "Girona": [25.24, 67.24, 142.4, 178.0, 224.0, 50], "Granada": [25.24, 68.16, 143.88, 179.22, 224.0, 75], "Guadalajara": [23.03, 62.22, 131.34, 163.6, 204.48, 75], "Huelva": [25.24, 68.16, 143.88, 179.22, 224.0, 75], "Huesca": [23.6, 63.73, 134.53, 167.57, 209.44, 75], "Jaén": [17.67, 51.12, 114.38, 152.34, 224.0, 75], "Las Palmas de Gran Canaria": [20.95, 56.57, 119.42, 148.75, 185.92, 75], "León": [20.95, 58.5, 128.95, 167.5, 209.4, 50], "Lleida": [25.24, 68.15, 143.88, 179.22, 224.0, 75], "Logroño": [22.81, 61.59, 130.0, 161.93, 202.4, 55], "Lugo": [21.72, 59.32, 123.72, 154.72, 224.0, 75], "Madrid": [20.0, 59.0, 129.0, 179.0, 224.0, 75], "Murcia": [24.71, 68.16, 143.88, 179.22, 224.0, 75], "Málaga": [24.35, 65.8, 138.9, 173.05, 216.25, 75], "Ourense": [21.35, 57.8, 127.35, 174.5, 218.1, 60], "Oviedo": [23.0, 64.0, 141.0, 179.22, 224.0, 50], "Palencia": [18.04, 51.04, 119.72, 172.06, 215.25, 75], "Palma": [23.61, 68.16, 143.88, 179.22, 224.0, 75], "Pamplona / Iruña": [23.57, 66.28, 141.38, 176.8, 176.8, 50], "Pontevedra": [20.29, 55.85, 118.5, 151.25, 190.86, 0], "Salamanca": [25.12, 67.76, 143.88, 179.22, 224.0, 75], "Santa Cruz de Tenerife": [12.62, 34.08, 71.94, 89.61, 112.0, 75], "Santander": [25.16, 67.96, 143.45, 178.68, 223.33, 75], "Segovia": [22.46, 60.66, 128.05, 159.51, 199.36, 75], "Sevilla": [21.45, 61.0, 130.93, 176.53, 220.64, 75], "Soria": [24.03, 64.88, 136.97, 174.48, 218.05, 75], "Tarragona": [25.24, 68.16, 143.88, 179.22, 224.0, 50], "Teruel": [22.33, 60.29, 127.25, 158.49, 198.11, 75], "Toledo": [22.97, 62.03, 130.93, 178.5, 223.1, 75], "Valladolid": [22.72, 61.34, 129.49, 161.3, 201.6, 75], "València": [21.2, 58.87, 128.05, 167.27, 219.01, 75], "Vitoria-Gasteiz": [28.43, 76.17, 169.27, 225.85, 364.92, 90], "Zamora": [12.62, 45.67, 120.86, 150.54, 188.16, 75], "Zaragoza": [20.3, 56.1, 123.6, 161.3, 201.6, 75]},I={"Andalucía (más de 1.600 cc)": [43.52, 48.62], "Andalucía (menos de 1.600 cc)": [33.28, 38.39], "Aragón": [49.56, 60.76], "Asturias": [45.32, 45.32], "Baleares - Mallorca": [21.19, 35.1], "Baleares - Menorca": [35.1, 35.1], "Canarias": [43.52, 53.26], "Cantabria": [55.25, 61.98], "Castilla-La Mancha": [43.46, 56.19], "Castilla y León": [51.18, 60.51], "Cataluña": [40.6, 45.59], "Ceuta": [54.32, 63.66], "Comunidad Valenciana": [41.47, 56.15], "Extremadura (estaciones de la Administración)": [33.43, 33.43], "Extremadura (estaciones privadas)": [46.66, 46.66], "Galicia": [43.76, 52.3], "La Rioja": [41.8, 47.61], "Comunidad de Madrid": [42.01, 51.04], "Melilla": [43.09, 43.09], "Murcia": [42.18, 54.01], "Navarra": [49.52, 54.72], "Euskadi": [59.46, 61.92]},$=function(i){return document.getElementById(i)},f=$('f');

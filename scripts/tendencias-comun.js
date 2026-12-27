@@ -183,8 +183,8 @@ ${impactHtml(item, '                ')}                <div class="meta">
 
 const WEEK_CSS = `
         :root {
-            --porsche-red: #B12B28; --porsche-gold: #E3AB37; --porsche-grey: #464C47;
-            --light-bg: #f6f6f6; --light-card-bg: #ffffff; --light-text: #1a1a1a; --hairline: #e5e5e5;
+            --porsche-red: #15277f; --porsche-gold: #f4c50c; --porsche-grey: #565d66;
+            --light-bg: #ffffff; --light-card-bg: #ffffff; --light-text: #15181c; --hairline: #d9dde1;
         }
         body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: var(--light-bg); color: var(--light-text); -webkit-font-smoothing: antialiased; }
         .container { max-width: 900px; margin: auto; padding: 20px; }
@@ -204,7 +204,7 @@ const WEEK_CSS = `
         .week-item .meta-line { font-size: 12px; font-weight: 600; color: var(--porsche-gold); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
         .week-item h2 { margin: 0 0 8px 0; font-size: 1.2rem; line-height: 1.35; }
         .week-item p.excerpt { margin: 0 0 12px 0; line-height: 1.6; opacity: 0.85; }
-        .impact { border-left: 3px solid var(--porsche-red); background: #faf3f3; padding: 10px 14px; border-radius: 0 6px 6px 0; margin-bottom: 12px; }
+        .impact { border-left: 3px solid var(--porsche-red); background: #eef0f2; padding: 10px 14px; border-radius: 0 6px 6px 0; margin-bottom: 12px; }
         .impact-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--porsche-red); margin-bottom: 4px; }
         .impact p { margin: 0; font-size: 0.93rem; line-height: 1.55; }
         .impact-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
@@ -268,57 +268,30 @@ ${impactHtml(it, '            ')}            <a class="read-more-link" href="${e
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/marco.css?v=1">
+    <link rel="stylesheet" href="/assets/portal.css?v=3">
     <style>${WEEK_CSS}    </style>
-    <link rel="stylesheet" href="/assets/porsche.css">
+    <link rel="stylesheet" href="/assets/porsche.css?v=2">
     <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
-<body>
-    <header class="wrap site-header">
-        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-        <nav class="main-nav" aria-label="Principal">
-            <a href="/porsche/" aria-current="true">Guía Porsche</a>
-            <a href="/porsche/modelos">Modelos</a>
-            <a href="/porsche/comparativas">Comparativas</a>
-            <a href="/porsche/blog">Blog</a>
-        </nav>
-    </header>
-    <nav class="wrap porsche-sub" aria-label="Guía Porsche">
-        <a class="lbl" href="/porsche/">Guía Porsche</a>
-        <a href="/porsche/#tools">Herramientas</a>
-        <a href="/porsche/modelos">Modelos</a>
-        <a href="/porsche/precios">Precios</a>
-        <a href="/porsche/tendencias" aria-current="page">Tendencias</a>
-        <a href="/porsche/analisis">Opiniones</a>
-        <a href="/porsche/concesionarios">Concesionarios</a>
-        <a href="/porsche/blog">Blog</a>
-    </nav>
+<body class="interior" data-modelo="911">
+    {% include cabecera.html %}
+    {% include subnav.html actual="tendencias" %}
     <div class="container">
+        <div class="page-hero banda">
         <a class="page-back" href="/porsche/tendencias">&larr; Volver a tendencias</a>
         <span class="eyebrow">Resumen semanal · semana ${ww} de ${yy}</span>
         <h1>Tendencias Porsche: semana del ${label}</h1>
+        </div>
 ${summary ? `        <div class="week-summary">
             <p>${escapeHtml(summary)}</p>${highlights ? `\n            <ul>\n${highlights}\n            </ul>` : ''}
         </div>` : ''}
 ${itemsHtml}
         <div class="week-nav">${nav}</div>
     </div>
-    <footer class="site-footer">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-            <nav class="footer-links" aria-label="Pie">
-                <a href="/porsche/">Guía Porsche</a>
-                <a href="/porsche/concesionarios">Concesionarios</a>
-                <a href="/porsche/blog">Blog</a>
-                <a href="/feed.xml">RSS</a>
-            </nav>
-        </div>
-        <div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px;color:var(--muted)">
-            <p>&copy; <span id="current-year"></span> motoratlas.es · Guía no oficial creada por y para entusiastas de Porsche. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-        </div>
-    </footer>
-    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+    {% include pie.html %}
+    <script src="/assets/base.js" defer></script>
     <script src="/assets/viaje.js" defer></script>
 </body>
 </html>

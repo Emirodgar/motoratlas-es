@@ -18,6 +18,7 @@ Independiente, no oficial y sin patrocinio de marcas. Cada precio, fallo y coste
 ## Operating Context
 - Sitio estático en GitHub Pages (Jekyll por defecto, sin _config.yml) detrás de Cloudflare.
 - Contenido por marca bajo /<marca>/; la home del portal vive en la raíz.
+- Cabecera, subnavegación y pie viven en _includes/. Las páginas estáticas llevan una copia: tras cambiarlos, ejecutar scripts/marco.py, scripts/genera_guias.py y scripts/genera_home.py.
 - Datos que se actualizan con GitHub Actions y skills: precios de anuncios (mensual), noticias y tendencias (RSS + Gemini), análisis de opiniones de Reddit, valoraciones de concesionarios.
 
 ## Capabilities and Constraints

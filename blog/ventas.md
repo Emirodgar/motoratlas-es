@@ -31,6 +31,8 @@ La trayectoria de crecimiento se puede dividir en cuatro períodos claramente di
 {% raw %}
 
 <!-- Gráfico 1: Evolución Ventas Globales -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
 <div style="width: 100%; height: 400px; margin: 20px 0;">
     <canvas id="ventasGlobalesChart"></canvas>
 </div>
@@ -44,12 +46,12 @@ const ventasGlobalesChart = new Chart(ctx1, {
         datasets: [{
             label: 'Unidades Vendidas',
             data: [76600, 88400, 96794, 98652, 75238, 75238, 81850, 116978, 143096, 162145, 189849, 225121, 237778, 246375, 256255, 280800, 272162, 301915, 309884, 320221, 310718],
-            borderColor: '#D5001C',
-            backgroundColor: 'rgba(213, 0, 28, 0.1)',
+            borderColor: '#15277f',
+            backgroundColor: 'rgba(21, 39, 127, 0.1)',
             borderWidth: 3,
             fill: true,
             tension: 0.4,
-            pointBackgroundColor: '#D5001C',
+            pointBackgroundColor: '#15277f',
             pointBorderColor: '#ffffff',
             pointBorderWidth: 2,
             pointRadius: 4
@@ -150,7 +152,7 @@ La estrategia de electrificación de Porsche muestra resultados contundentes. En
 {% raw %}
 
 <!-- Gráfico 3: Distribución por Tipo de Combustible -->
-<div style="width: 600px; height: 400px; margin: 20px 0;">
+<div style="max-width: 600px; height: 400px; margin: 20px 0;">
     <canvas id="combustibleChart"></canvas>
 </div>
 
@@ -163,8 +165,8 @@ const combustibleChart = new Chart(ctx3, {
         datasets: [{
             data: [226624, 44633, 39461],
             backgroundColor: [
-                '#D5001C',
-                '#FF9800',
+                '#15277f',
+                '#8b929a',
                 '#4CAF50'
             ],
             borderColor: '#ffffff',
@@ -233,7 +235,7 @@ El **[Taycan](/porsche/modelos/taycan)**, flagship eléctrico de Porsche, enfren
 {% raw %}
 
 <!-- Gráfico 2: Ventas por Modelo 2024 -->
-<div style="width: 800px; height: 400px; margin: 20px 0;">
+<div style="max-width: 800px; height: 400px; margin: 20px 0;">
     <canvas id="ventasModeloChart"></canvas>
 </div>
 
@@ -247,20 +249,20 @@ const ventasModeloChart = new Chart(ctx2, {
             label: 'Unidades Vendidas',
             data: [102889, 82795, 50941, 29587, 23670, 20836],
             backgroundColor: [
-                '#D5001C',
-                '#FF6B35',
-                '#F7931E',
-                '#FFD100',
-                '#8BC34A',
-                '#2196F3'
+                '#15277f',
+                '#f4c50c',
+                '#a01420',
+                '#256b2c',
+                '#57544f',
+                '#7f93d9'
             ],
             borderColor: [
-                '#B8001A',
-                '#E55A2B',
-                '#E08419',
-                '#E6BC00',
-                '#7CB342',
-                '#1976D2'
+                '#0f1c5c',
+                '#c9a200',
+                '#7d0f18',
+                '#1b5021',
+                '#43403c',
+                '#5a70bf'
             ],
             borderWidth: 2,
             borderRadius: 8,
@@ -337,7 +339,7 @@ const ventasModeloChart = new Chart(ctx2, {
 {% raw %}
 
 <!-- Gráfico 4: Ventas por País/Región -->
-<div style="width: 800px; height: 500px; margin: 20px 0;">
+<div style="max-width: 800px; height: 500px; margin: 20px 0;">
     <canvas id="paisesChart"></canvas>
 </div>
 
@@ -351,20 +353,20 @@ const paisesChart = new Chart(ctx4, {
             label: 'Unidades Vendidas',
             data: [86541, 76167, 75899, 56887, 55533, 35858],
             backgroundColor: [
-                '#D5001C',
-                '#FF6B35', 
-                '#F7931E',
-                '#FFD100',
-                '#8BC34A',
-                '#2196F3'
+                '#15277f',
+                '#f4c50c', 
+                '#a01420',
+                '#256b2c',
+                '#57544f',
+                '#7f93d9'
             ],
             borderColor: [
-                '#B8001A',
-                '#E55A2B',
-                '#E08419',
-                '#E6BC00',
-                '#7CB342',
-                '#1976D2'
+                '#0f1c5c',
+                '#c9a200',
+                '#7d0f18',
+                '#1b5021',
+                '#43403c',
+                '#5a70bf'
             ],
             borderWidth: 2,
             borderRadius: 8
@@ -495,7 +497,7 @@ Las **proyecciones para 2025 anticipan entre 33-35% de vehículos electrificados
 
 
 <!-- Gráfico 5: Evolución Principales Modelos -->
-<div style="width: 800px; height: 400px; margin: 20px 0;">
+<div style="max-width: 800px; height: 400px; margin: 20px 0;">
     <canvas id="evolucionModelosChart"></canvas>
 </div>
 
@@ -508,10 +510,10 @@ const evolucionModelosChart = new Chart(ctx5, {
         datasets: [{
             label: 'Cayenne',
             data: [92055, 87553, 102889],
-            borderColor: '#D5001C',
-            backgroundColor: 'rgba(213, 0, 28, 0.1)',
+            borderColor: '#15277f',
+            backgroundColor: 'rgba(21, 39, 127, 0.1)',
             borderWidth: 3,
-            pointBackgroundColor: '#D5001C',
+            pointBackgroundColor: '#15277f',
             pointBorderColor: '#ffffff',
             pointBorderWidth: 2,
             pointRadius: 6,
@@ -519,10 +521,10 @@ const evolucionModelosChart = new Chart(ctx5, {
         }, {
             label: 'Macan',
             data: [99944, 87355, 82795],
-            borderColor: '#FF6B35',
+            borderColor: '#f4c50c',
             backgroundColor: 'rgba(255, 107, 53, 0.1)',
             borderWidth: 3,
-            pointBackgroundColor: '#FF6B35',
+            pointBackgroundColor: '#f4c50c',
             pointBorderColor: '#ffffff',
             pointBorderWidth: 2,
             pointRadius: 6,
@@ -530,10 +532,10 @@ const evolucionModelosChart = new Chart(ctx5, {
         }, {
             label: '911',
             data: [35429, 50146, 50941],
-            borderColor: '#F7931E',
+            borderColor: '#a01420',
             backgroundColor: 'rgba(247, 147, 30, 0.1)',
             borderWidth: 3,
-            pointBackgroundColor: '#F7931E',
+            pointBackgroundColor: '#a01420',
             pointBorderColor: '#ffffff',
             pointBorderWidth: 2,
             pointRadius: 6,

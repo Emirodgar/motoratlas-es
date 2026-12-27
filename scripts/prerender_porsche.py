@@ -286,13 +286,13 @@ def process(page, port, edge, profile):
 
 CSS = """    <style>
         .chart-data { margin-top: 12px; font-size: 14px; }
-        .chart-data summary { cursor: pointer; color: var(--muted, #5E574C); }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
         .chart-data-scroll { overflow-x: auto; }
         .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
         .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
-        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(22,20,15,.1); text-align: left; }
-        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
-        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
     </style>
 """
 
