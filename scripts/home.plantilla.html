@@ -22,9 +22,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/portal.css?v=2">
-    <link rel="stylesheet" href="/assets/home.css?v=3">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+    <link rel="stylesheet" href="/assets/marco.css?v=1">
+    <link rel="stylesheet" href="/assets/base.css?v=1">
+    <link rel="stylesheet" href="/assets/home.css?v=4">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,137 +57,71 @@
 }
     </script>
 </head>
-<body class="home">
-    <header class="wrap site-header">
-        <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-        <nav class="main-nav" aria-label="Principal">
-            <a href="/que-coche-me-compro">Qué coche comprar</a>
-            <a href="/que-coche-electrico-comprar">Eléctricos</a>
-            <a href="/ayudas-coche">Ayudas</a>
-            <a href="/gastos-coche">Gastos</a>
-            <a href="/seguros-coche">Seguros</a>
-            <a href="/porsche/">Guía Porsche</a>
-        </nav>
-    </header>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+@@CABECERA@@
+<main id="contenido">
+<section class="portada" data-modelo="@@MODELO@@" aria-labelledby="h1">
+  <div class="busca">
+    <h1 id="h1">Qué coche exclusivo te llevas con tu presupuesto</h1>
+    <p class="entrada">Guía independiente con los precios de @@ANUNCIOS@@ anuncios reales en España, los fallos de cada generación y lo que cuesta mantenerla. Hoy, Porsche.</p>
+    <div class="control">
+      <label for="presu">Tu presupuesto <output id="valor" for="presu">@@PRESU_T@@</output></label>
+      <input id="presu" type="range" min="15000" max="200000" step="1000" value="@@PRESU@@">
+    </div>
+  </div>
+  <figure class="foto">@@FOTOS@@<figcaption id="pie">En la foto, @@PIE@@</figcaption></figure>
+  <div class="resultado">
+    <p class="cuantas" id="cuantas" aria-live="polite">@@CUANTAS@@</p>
+    <ul class="encajan" id="encajan">@@ENCAJAN@@</ul>
+    <p class="vermas"><a href="#precios">Ver todas en la misma escala</a></p>
+  </div>
+</section>
 
-    <main>
-        <section class="wrap home-hero">
-            <div class="home-hero-copy">
-                <h1>Un atlas de coches exclusivos, marca&nbsp;a&nbsp;marca.</h1>
-                <p class="home-lead">Guía independiente para comprar y mantener un coche exclusivo en España. Precios de anuncios reales, fallos por generación, coste de propiedad y concesionarios oficiales, con la fuente de cada dato.</p>
-                <div class="home-actions">
-                    <a class="btn" href="/porsche/">Abrir la guía Porsche</a>
-                    <a class="btn btn-line" href="/porsche/precio-segunda-mano">Precios de segunda mano</a>
-                </div>
-            </div>
-
-            <nav class="atlas-index" aria-labelledby="indice-titulo">
-                <h2 id="indice-titulo" class="atlas-index-title">Índice del atlas</h2>
-                <ol>
-                    <li class="lamina">
-                        <span class="lamina-num" aria-hidden="true">I</span>
-                        <div class="lamina-body">
-                            <a class="lamina-name" href="/porsche/">Porsche</a>
-                            <p class="lamina-models">
-                                <a href="/porsche/modelos/911">911</a>
-                                <a href="/porsche/modelos/718">718</a>
-                                <a href="/porsche/modelos/macan">Macan</a>
-                                <a href="/porsche/modelos/cayenne">Cayenne</a>
-                                <a href="/porsche/modelos/panamera">Panamera</a>
-                                <a href="/porsche/modelos/taycan">Taycan</a>
-                            </p>
-                            <p class="lamina-facts">@@GENS@@ generaciones con precio de mercado · 22 centros oficiales · 15 comparativas</p>
-                        </div>
-                    </li>
-                    <li class="lamina lamina-next">
-                        <span class="lamina-num" aria-hidden="true">II</span>
-                        <div class="lamina-body">
-                            <p class="lamina-name">Siguiente lámina</p>
-                            <p class="lamina-facts">Solo entran marcas con modelos exclusivos, y solo cuando hay datos suficientes para contarlas igual de bien.</p>
-                        </div>
-                    </li>
-                </ol>
-            </nav>
-        </section>
-
-        <section class="wrap home-guias" aria-labelledby="guias-titulo">
-            <div class="home-guias-copy">
-                <h2 id="guias-titulo">Antes de elegir marca, echa cuentas.</h2>
-                <p>Herramientas para cualquier coche en España, con cada dato enlazado a su fuente.</p>
-            </div>
-            <ul>
-                <li><a href="/que-coche-me-compro"><b>¿Qué coche me compro?</b><span>Gasolina, híbrido, enchufable o eléctrico: cuál te sale mejor con tus kilómetros.</span></a></li>
-                <li><a href="/que-coche-electrico-comprar"><b>¿Qué eléctrico me compro?</b><span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span></a></li>
-                <li><a href="/ayudas-coche"><b>Qué ayudas hay</b><span>Qué programas siguen abiertos, deducciones y descuentos de tu ciudad.</span></a></li>
-                <li><a href="/gastos-coche"><b>Cuánto cuesta mantenerlo</b><span>Energía, seguro, impuesto, ITV, taller y pérdida de valor, en tu ciudad.</span></a></li>
-                <li><a href="/seguros-coche"><b>Cuánto ha subido el seguro</b><span>Precios desde 2002, compañía a compañía, y si tu recibo ha subido de más.</span></a></li>
-                <li><a href="/contrato-compraventa-coche"><b>El contrato de compraventa</b><span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan después.</span></a></li>
-            </ul>
-        </section>
-
-        <section class="home-precios" aria-labelledby="precios-titulo">
-            <div class="wrap home-precios-grid">
-                <div class="home-precios-copy">
-                    <h2 id="precios-titulo">Lo que cuesta de verdad, este&nbsp;mes.</h2>
-                    <p>Precio mediano de los anuncios de segunda mano publicados en España, por modelo y generación. Se recoge cada mes: este corte suma @@ANUNCIOS@@ anuncios.</p>
-                    <a class="arrow-link" href="/porsche/precio-segunda-mano">Ver las @@GENS@@ generaciones y su depreciación</a>
-                </div>
-                <div class="price-ledger">
-                    <table>
-                        <caption>Porsche · @@MES@@ <span>Fuente: @@FUENTE@@</span></caption>
-                        <thead>
-                            <tr><th scope="col">Modelo</th><th scope="col" class="num">Mediana</th><th scope="col" class="num n">Anuncios</th><th scope="col" class="num">vs. @@PREV@@</th></tr>
-                        </thead>
-                        <tbody>
+<section class="bloque wrap" id="precios" aria-labelledby="t-precios">
+  <div class="titular"><h2 id="t-precios">Las @@GENS@@ generaciones, en una misma escala</h2>
+  <p>Cada barra reúne la mitad central de los anuncios y la marca negra es la mediana. La línea vertical es tu presupuesto: <b id="valor2">@@PRESU_T@@</b>.</p></div>
+  <div class="filtros" role="group" aria-label="Filtrar por modelo">@@FILTROS@@</div>
+  <table class="precios" data-min="@@MIN@@" data-max="@@MAX@@">
+    <thead><tr><th scope="col">Generación</th><th scope="col" class="rango" aria-label="Rango de precios, en miles de euros"><span class="escala" aria-hidden="true">@@ESCALA@@</span></th><th scope="col">Mediana</th><th scope="col">Anuncios</th><th scope="col">vs. @@PREV@@</th></tr></thead>
+    <tbody>
 @@FILAS@@
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
+</tbody>
+  </table>
+  <p class="nota">Anuncios de segunda mano en España, @@MES@@. Fuente: @@FUENTE@@. Escala logarítmica, en miles de euros. Con menos de 10 anuncios no se compara con el mes anterior.</p>
+</section>
 
-        <section class="wrap home-metodo" aria-labelledby="metodo-titulo">
-            <h2 id="metodo-titulo">Cómo se hace este atlas</h2>
-            <dl>
-                <div>
-                    <dt><a href="/porsche/precio-segunda-mano">Precios de anuncios, no de catálogo</a></dt>
-                    <dd>Cada mes se recogen los anuncios de segunda mano en España y se publica la mediana y el rango intercuartílico de cada generación.</dd>
-                </div>
-                <div>
-                    <dt><a href="/porsche/analisis">Lo que cuentan los propietarios</a></dt>
-                    <dd>Hilos de propietarios analizados modelo a modelo: qué falla, qué cuesta mantener y qué compensa. Con enlace a cada fuente.</dd>
-                </div>
-                <div>
-                    <dt><a href="/porsche/concesionarios">Concesionarios oficiales, con su valoración</a></dt>
-                    <dd>Los 22 centros oficiales Porsche de España con su puntuación en Google y un resumen de lo más valorado y de las quejas más comunes.</dd>
-                </div>
-            </dl>
-            <p class="home-indep">Proyecto independiente: no es una web oficial de ninguna marca y no tiene patrocinio.</p>
-        </section>
-    </main>
+<section class="bloque wrap" aria-labelledby="t-modelos">
+  <div class="titular"><h2 id="t-modelos">Seis modelos, a fondo</h2><p>Generaciones, versiones, fallos conocidos y qué revisar antes de comprar. El precio es la mediana de la generación más asequible con al menos 10 anuncios.</p></div>
+  <ul class="modelos">
+@@MODELOS@@
+</ul>
+</section>
 
-    <footer class="site-footer">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="MotorAtlas, inicio"><img class="brand-mark" src="/assets/marca.svg" alt="" width="34" height="34"><span class="brand-motor">Motor</span><span class="brand-atlas">atlas</span></a>
-            <nav class="footer-links" aria-label="Pie">
-                <a href="/porsche/">Guía Porsche</a>
-                <a href="/que-coche-me-compro">Qué coche comprar</a>
-                <a href="/que-coche-electrico-comprar">Eléctricos</a>
-                <a href="/ayudas-coche">Ayudas</a>
-                <a href="/gastos-coche">Gastos</a>
-                <a href="/seguros-coche">Seguros</a>
-                <a href="/contrato-compraventa-coche">Contrato de compraventa</a>
-                <a href="/porsche/concesionarios">Concesionarios</a>
-                <a href="/porsche/blog">Blog</a>
-                <a href="/feed.xml">RSS</a>
-            </nav>
-        </div>
-        <div class="wrap" style="padding-top:0;padding-bottom:32px;font-size:13px;color:var(--muted)">
-            <p>&copy; <span id="current-year">2026</span> motoratlas.es · Guía no oficial. Todos los nombres de productos, logotipos y marcas son propiedad de sus respectivos dueños.</p>
-            <p class="footer-author">MotorAtlas es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
-        </div>
-    </footer>
-    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
-    <script src="/assets/viaje.js" defer></script>
+<section class="herr" aria-labelledby="t-herr">
+  <div class="herr-1"><h2 id="t-herr">¿Aún no sabes qué coche quieres?</h2>
+  <p>Gasolina, híbrido, enchufable o eléctrico: descubre cuál te sale mejor con tus kilómetros. Vale para cualquier marca.</p>
+  <a class="boton" href="/que-coche-me-compro">Encontrar mi coche</a></div>
+  <ul>
+<li><a href="/que-coche-electrico-comprar"><b>¿Qué eléctrico me compro?</b><span>78 modelos a la venta en España, filtrados por presupuesto, viajes y espacio.</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+<li><a href="/ayudas-coche"><b>Qué ayudas hay</b><span>Programas abiertos, deducciones y descuentos de tu ciudad.</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+<li><a href="/gastos-coche"><b>Cuánto cuesta mantenerlo</b><span>Energía, seguro, impuesto, ITV, taller y pérdida de valor.</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+<li><a href="/seguros-coche"><b>Cuánto ha subido el seguro</b><span>Precios desde 2002 y si tu recibo ha subido de más.</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+<li><a href="/contrato-compraventa-coche"><b>El contrato de compraventa</b><span>Entre particulares: rellénalo, imprímelo y mira qué trámites quedan después.</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+</ul>
+</section>
+
+<section class="bloque wrap metodo" aria-labelledby="t-metodo">
+  <div><h2 id="t-metodo">De dónde salen los datos</h2><p class="indep">Proyecto independiente: no es una web oficial de ninguna marca y no tiene patrocinio.</p></div>
+  <dl>
+    <div><dt><a href="/porsche/precio-segunda-mano">Precios de anuncios</a></dt><dd>Cada mes se recogen los anuncios de segunda mano en España y se publica la mediana y el rango de cada generación.</dd></div>
+    <div><dt><a href="/porsche/analisis">Opiniones de propietarios</a></dt><dd>Hilos de propietarios analizados modelo a modelo: qué falla, qué cuesta mantener y qué compensa. Con enlace a cada fuente.</dd></div>
+    <div><dt><a href="/porsche/concesionarios">Valoración de los concesionarios</a></dt><dd>Los 22 centros oficiales Porsche de España, con su puntuación en Google, lo más valorado y las quejas más comunes.</dd></div>
+  </dl>
+</section>
+</main>
+@@PIE_PAGINA@@
+<script src="/assets/base.js?v=1"></script>
+<script src="/assets/home.js?v=1"></script>
 </body>
 </html>

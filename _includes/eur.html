@@ -1,0 +1,3 @@
+{%- comment -%} Precio con punto de millares. Parámetro: n (entero) {%- endcomment -%}
+{%- assign eur_m = include.n | divided_by: 1000 -%}
+{%- if eur_m > 0 -%}{%- assign eur_r = include.n | modulo: 1000 | prepend: "000" | slice: -3, 3 -%}{{ eur_m }}.{{ eur_r }}{%- else -%}{{ include.n }}{%- endif -%}&nbsp;€

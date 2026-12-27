@@ -1,0 +1,102 @@
+{
+ "718-982": {
+  "pct": 95,
+  "usuarios": 71,
+  "nombre": "718 Cayman / Boxster (982)"
+ },
+ "cayenne-po536": {
+  "pct": 82,
+  "usuarios": 175,
+  "nombre": "Cayenne (PO536 / E3, 2018-hoy)"
+ },
+ "cayenne-92a": {
+  "pct": 93,
+  "usuarios": 92,
+  "nombre": "Cayenne (958, 2010-2017)"
+ },
+ "cayman-986": {
+  "pct": 93,
+  "usuarios": 80,
+  "nombre": "Boxster (986)"
+ },
+ "911-991": {
+  "pct": 88,
+  "usuarios": 120,
+  "nombre": "911 (991, 2012-2019)"
+ },
+ "911-992": {
+  "pct": 78,
+  "usuarios": 176,
+  "nombre": "911 (992, 2019-hoy)"
+ },
+ "cayman-981": {
+  "pct": 98,
+  "usuarios": 50,
+  "nombre": "Cayman / Boxster (981)"
+ },
+ "cayman-987": {
+  "pct": 94,
+  "usuarios": 49,
+  "nombre": "Cayman / Boxster (987)"
+ },
+ "911-996": {
+  "pct": 93,
+  "usuarios": 61,
+  "nombre": "911 (996, 1998-2004)"
+ },
+ "panamera-971": {
+  "pct": 87,
+  "usuarios": 66,
+  "nombre": "Panamera (971, 2016-2023)"
+ },
+ "911-997": {
+  "pct": 89,
+  "usuarios": 73,
+  "nombre": "911 (997, 2004-2012)"
+ },
+ "911-gt": {
+  "pct": 86,
+  "usuarios": 54,
+  "nombre": "911 GT3 / GT3 RS / GT2 RS"
+ },
+ "911-air": {
+  "pct": 99,
+  "usuarios": 33,
+  "nombre": "911 refrigerado por aire (964/993)"
+ },
+ "taycan": {
+  "pct": 63,
+  "usuarios": 268,
+  "nombre": "Taycan"
+ },
+ "panamera-970": {
+  "pct": 81,
+  "usuarios": 61,
+  "nombre": "Panamera (970, 2009-2016)"
+ },
+ "panamera-972": {
+  "pct": 91,
+  "usuarios": 35,
+  "nombre": "Panamera (972, 2024-hoy)"
+ },
+ "macan-ice": {
+  "pct": 62,
+  "usuarios": 106,
+  "nombre": "Macan (gasolina, 95B)"
+ },
+ "cayenne-9pa": {
+  "pct": 74,
+  "usuarios": 48,
+  "nombre": "Cayenne (955/957, 2002-2010)"
+ },
+ "cayenne-ev": {
+  "pct": 100,
+  "usuarios": 6,
+  "nombre": "Cayenne Electric (2026-hoy)"
+ },
+ "macan-ev": {
+  "pct": 58,
+  "usuarios": 52,
+  "nombre": "Macan Electric"
+ }
+}

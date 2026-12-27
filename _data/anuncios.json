@@ -1,0 +1,146 @@
+{
+ "mes": "diciembre de 2026",
+ "fuente": "AutoScout24.es",
+ "series": {
+  "911-g": {
+   "precio": 96000,
+   "texto": "96.000&nbsp;€",
+   "n": 23
+  },
+  "911-964": {
+   "precio": 154900,
+   "texto": "154.900&nbsp;€",
+   "n": 8
+  },
+  "993": {
+   "precio": 99000,
+   "texto": "99.000&nbsp;€",
+   "n": 3
+  },
+  "911-996": {
+   "precio": 48450,
+   "texto": "48.450&nbsp;€",
+   "n": 38
+  },
+  "911-997-1": {
+   "precio": 67945,
+   "texto": "67.945&nbsp;€",
+   "n": 24
+  },
+  "911-997-2": {
+   "precio": 92500,
+   "texto": "92.500&nbsp;€",
+   "n": 11
+  },
+  "911-991": {
+   "precio": 93750,
+   "texto": "93.750&nbsp;€",
+   "n": 10
+  },
+  "911-991-2": {
+   "precio": 119180,
+   "texto": "119.180&nbsp;€",
+   "n": 22
+  },
+  "911-992": {
+   "precio": 199900,
+   "texto": "199.900&nbsp;€",
+   "n": 59
+  },
+  "boxster-986": {
+   "precio": 17000,
+   "texto": "17.000&nbsp;€",
+   "n": 21
+  },
+  "cayman-987-1": {
+   "precio": 29700,
+   "texto": "29.700&nbsp;€",
+   "n": 6
+  },
+  "cayman-987-2": {
+   "precio": 37000,
+   "texto": "37.000&nbsp;€",
+   "n": 5
+  },
+  "cayman-981": {
+   "precio": 60400,
+   "texto": "60.400&nbsp;€",
+   "n": 13
+  },
+  "cayman-718": {
+   "precio": 103023,
+   "texto": "103.023&nbsp;€",
+   "n": 32
+  },
+  "cayenne-955": {
+   "precio": 15000,
+   "texto": "15.000&nbsp;€",
+   "n": 69
+  },
+  "cayenne-958": {
+   "precio": 30000,
+   "texto": "30.000&nbsp;€",
+   "n": 146
+  },
+  "macan-95b": {
+   "precio": 34990,
+   "texto": "34.990&nbsp;€",
+   "n": 184
+  },
+  "macan-restyling": {
+   "precio": 53295,
+   "texto": "53.295&nbsp;€",
+   "n": 214
+  },
+  "panamera-970": {
+   "precio": 32945,
+   "texto": "32.945&nbsp;€",
+   "n": 80
+  },
+  "panamera-971": {
+   "precio": 67400,
+   "texto": "67.400&nbsp;€",
+   "n": 159
+  },
+  "taycan-j1": {
+   "precio": 73800,
+   "texto": "73.800&nbsp;€",
+   "n": 95
+  },
+  "cayenne-e3": {
+   "precio": 63137,
+   "texto": "63.137&nbsp;€",
+   "n": 245
+  },
+  "cayenne-e3-2": {
+   "precio": 109990,
+   "texto": "109.990&nbsp;€",
+   "n": 175
+  },
+  "macan-ev": {
+   "precio": 86200,
+   "texto": "86.200&nbsp;€",
+   "n": 32
+  },
+  "boxster-987-1": {
+   "precio": 28545,
+   "texto": "28.545&nbsp;€",
+   "n": 16
+  },
+  "boxster-987-2": {
+   "precio": 55000,
+   "texto": "55.000&nbsp;€",
+   "n": 5
+  },
+  "boxster-981": {
+   "precio": 54900,
+   "texto": "54.900&nbsp;€",
+   "n": 19
+  },
+  "boxster-718": {
+   "precio": 70995,
+   "texto": "70.995&nbsp;€",
+   "n": 30
+  }
+ }
+}
