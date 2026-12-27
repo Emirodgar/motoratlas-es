@@ -22,7 +22,7 @@ Esta guía te ayuda a comprar un Macan usado con criterio: cuánto cuesta según
 
 **En resumen:**
 
-- Un Macan de primera generación (2014-2018) se encuentra desde unos 32.000-35.000 €. Un restyling (2019-2021) ronda los 54.000 € y un Macan T (2022-2024), los 68.000 €.
+- En los anuncios de diciembre de 2026, la mediana de un Macan de primera generación (2014-2018) es de 34.990 €, y la del restyling (2019-2023, Macan T incluido), de 53.295 €.
 - Los años más seguros son **2019 en adelante**. Entre 2017 y 2018 puede ser buena compra si el precio es bueno y el historial está completo.
 - Evita 2015-2016 salvo que la caja de transferencia haya sido revisada y esté documentado.
 - La versión con mejor equilibrio es el **Macan S**. El GTS es para quien busca prestaciones y acepta un consumo y un precio mucho más altos.
@@ -30,13 +30,12 @@ Esta guía te ayuda a comprar un Macan usado con criterio: cuánto cuesta según
 
 ## Cuánto cuesta un Macan de segunda mano
 
-Los precios varían mucho con el kilometraje, la versión y las opciones. Como referencia orientativa, con los datos de nuestro [análisis de precios de segunda mano](/porsche/precio-segunda-mano) y los anuncios de coches usados en España de octubre de 2026:
+Los precios varían mucho con el kilometraje, la versión y las opciones. Como referencia, estas son las medianas de los anuncios en España de diciembre de 2026, que actualizamos cada mes en los [precios de segunda mano](/porsche/precio-segunda-mano):
 
-| Generación | Años | Precio de ocasión orientativo |
-| :-- | :-- | :-- |
-| Macan (95B.1) | 2014-2018 | desde unos 32.000-35.000 € |
-| Restyling (95B.2) | 2019-2021 | unos 54.000 € de mediana, más según versión |
-| Macan T | 2022-2024 | unos 68.000 € |
+| Generación | Años | Mediana | La mitad está entre |
+| :-- | :-- | :-- | :-- |
+| Macan (95B.1) | 2014-2018 | 34.990 € | 31.990 € y 39.900 € |
+| Restyling (95B.2), Macan T incluido | 2019-2023 | 53.295 € | 44.498 € y 64.925 € |
 
 Dentro de cada generación, el **Macan S** y las versiones **GTS** y **Turbo** cuestan más que el Macan básico; en las generaciones más recientes, las GTS y Turbo superan con facilidad los 70.000 €, mientras que en la primera generación suelen costar bastante menos. Los eléctricos (2024 en adelante) son otro mercado: mira la [guía de versiones y precios del Macan](/porsche/porsche-macan) para verlos.
 

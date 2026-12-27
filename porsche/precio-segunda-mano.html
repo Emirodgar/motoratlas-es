@@ -11,8 +11,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/marco.css?v=1">
     <link rel="stylesheet" href="/assets/portal.css?v=3">
-    <title>¿Cuánto vale un Porsche de segunda mano? Precios y depreciación | MotorAtlas</title>
-    <meta name="description" content="Cuánto vale un Porsche de segunda mano por modelo y generación: evolución de precio de mercado del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, y qué modelos se deprecian más o mejor mantienen su valor.">
+    <title>¿Cuánto vale un Porsche de segunda mano? Precios por modelo | MotorAtlas</title>
+    <meta name="description" content="Cuánto vale un Porsche de segunda mano en España: mediana y rango de los anuncios de cada generación del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, con su evolución mes a mes.">
     <link rel="canonical" href="https://motoratlas.es/porsche/precio-segunda-mano">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
@@ -50,13 +50,9 @@
         .theme-light th, .theme-light td { border-color: #e0e0e0; }
         .theme-dark th, .theme-dark td { border-color: #444; }
         th { font-weight: 600; }
-        #price-table-body tr { cursor: pointer; transition: background-color 0.2s; }
-        .theme-light #price-table-body tr:hover { background-color: #f0f0f0; }
-        .theme-dark #price-table-body tr:hover { background-color: #3a3f47; }
-        .price-up { color: #1f7a3d; font-weight: bold; }
-        .price-down { color: #b3261e; font-weight: bold; }
-        .price-stable { color: var(--porsche-gold); }
 
+        #price-table a { text-decoration: underline; }
+        #price-filter-bar { margin: 14px 0 10px; }
         .anuncios-label { font-size: 14px; align-self: center; }
         #anuncios-modelo { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--hairline); background: #fff; color: inherit; max-width: 100%; }
         .anuncios-kpi { margin-left: auto; text-align: right; }
@@ -111,8 +107,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "¿Cuánto vale un Porsche de segunda mano? Precios y depreciación",
-  "description": "Cuánto vale un Porsche de segunda mano por modelo y generación: evolución de precio de mercado del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, y qué modelos se deprecian más o mejor mantienen su valor.",
+  "headline": "¿Cuánto vale un Porsche de segunda mano? Precios por modelo",
+  "description": "Cuánto vale un Porsche de segunda mano en España: mediana y rango de los anuncios de cada generación del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, con su evolución mes a mes.",
   "inLanguage": "es",
   "url": "https://motoratlas.es/porsche/precio-segunda-mano",
   "mainEntityOfPage": {
@@ -165,7 +161,7 @@
                 "name": "¿Cuánto vale un Porsche de segunda mano?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Varía enormemente según modelo, generación y estado: desde unos 5.000 € en un Cayenne de primera generación con mucho uso, hasta más de 120.000 € en un 911 clásico refrigerado por aire en buen estado, como el 993. Los modelos deportivos (911, Cayman, Boxster) suelen retener mejor su valor que los SUV y berlinas (Cayenne, Panamera)."
+                    "text": "Varía mucho según el modelo, la generación y el estado. En los anuncios de diciembre de 2026, la mediana va de 15.000 € en un Cayenne de primera generación (955/957) a 199.900 € en un 911 992, que mezcla todas las versiones, del Carrera al GT3 RS."
                 }
             },
             {
@@ -173,7 +169,7 @@
                 "name": "¿Cuánto vale un Porsche Cayenne de segunda mano?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "La primera generación (955/957) se encuentra hoy desde unos 5.000 €, con una depreciación muy fuerte. Es un coche barato de comprar pero con un coste de mantenimiento alto, por lo que conviene revisar bien su estado antes de comprarlo. Generaciones más recientes (958) mantienen bastante más su valor."
+                    "text": "En los anuncios de diciembre de 2026, la mediana es de 15.000 € en la primera generación (955/957), 30.000 € en el 958 (2011-2017) y 63.137 € en el E3 (2018-2022). El 955/957 es barato de comprar pero caro de mantener, así que conviene revisar bien su estado antes de comprarlo."
                 }
             },
             {
@@ -189,7 +185,7 @@
                 "name": "¿Cuánto vale un Porsche Panamera de segunda mano?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "La primera generación (970, 2010-2016) se deprecia con fuerza y hoy se encuentra desde unos 24.000 €, lo que la convierte en una de las formas más asequibles de acceder a un Porsche de cuatro puertas con mucho equipamiento."
+                    "text": "En los anuncios de diciembre de 2026, la mediana es de 32.945 € en la primera generación (970, 2010-2016) y de 67.400 € en la segunda (971, 2017-2023)."
                 }
             },
             {
@@ -197,7 +193,7 @@
                 "name": "¿Cuánto vale un Porsche Macan de segunda mano?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "La primera generación (95B.1, 2014-2018) ronda los 32.000 € en el mercado de ocasión, con una depreciación estándar para un SUV premium de este segmento."
+                    "text": "En los anuncios de diciembre de 2026, la mediana es de 34.990 € en la primera generación (2014-2018), 53.295 € en el restyling (2019-2023) y 86.200 € en el eléctrico."
                 }
             },
             {
@@ -205,7 +201,7 @@
                 "name": "¿Qué Porsche de segunda mano deprecia menos o es mejor inversión?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Los 911 refrigerados por aire (G-Model, 993) y el 997.2 son los que mejor mantienen o incluso incrementan su valor con el tiempo. En el extremo contrario, el Cayenne y el Panamera de primeras generaciones son los que más se deprecian, aunque eso los convierte en la entrada más barata a la marca."
+                    "text": "No tenemos una serie lo bastante larga para decirlo: recogemos anuncios desde octubre de 2026. Lo que sí se puede comparar es lo que se pide hoy con el precio de lanzamiento, sin descontar la inflación. En diciembre de 2026, por un 911 G-Model se pide casi cuatro veces lo que costaba nuevo, por un 997.2 cerca del 90 %, por un Panamera 970 el 30 % y por un Cayenne 955/957 el 20 %. Cada mediana mezcla todas las versiones, así que es una referencia y no una previsión."
                 }
             }
         ]
@@ -215,8 +211,8 @@
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="MotorAtlas">
     <meta property="og:locale" content="es_ES">
-    <meta property="og:title" content="¿Cuánto vale un Porsche de segunda mano? Precios y depreciación | MotorAtlas">
-    <meta property="og:description" content="Cuánto vale un Porsche de segunda mano por modelo y generación: evolución de precio de mercado del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, y qué modelos se deprecian más o mejor mantienen su valor.">
+    <meta property="og:title" content="¿Cuánto vale un Porsche de segunda mano? Precios por modelo | MotorAtlas">
+    <meta property="og:description" content="Cuánto vale un Porsche de segunda mano en España: mediana y rango de los anuncios de cada generación del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, con su evolución mes a mes.">
     <meta property="og:url" content="https://motoratlas.es/porsche/precio-segunda-mano.html">
     <meta property="og:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -224,8 +220,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="MotorAtlas: guía Porsche en España">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="¿Cuánto vale un Porsche de segunda mano? Precios y depreciación | MotorAtlas">
-    <meta name="twitter:description" content="Cuánto vale un Porsche de segunda mano por modelo y generación: evolución de precio de mercado del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, y qué modelos se deprecian más o mejor mantienen su valor.">
+    <meta name="twitter:title" content="¿Cuánto vale un Porsche de segunda mano? Precios por modelo | MotorAtlas">
+    <meta name="twitter:description" content="Cuánto vale un Porsche de segunda mano en España: mediana y rango de los anuncios de cada generación del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, con su evolución mes a mes.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
     <!-- estilos-prerender -->
@@ -286,17 +282,10 @@
     <div class="dashboard-container">
         <div class="intro-block banda">
             <h1>¿Cuánto vale un Porsche de segunda mano?</h1>
-            <p>El precio de un Porsche de ocasión depende sobre todo del modelo y la generación: un Cayenne de primera generación puede costar desde 5.000 €, mientras que un 911 clásico bien conservado supera los 120.000 €. Aquí tienes la evolución de precio de mercado de cada modelo, para saber cuáles se deprecian rápido y cuáles son una inversión sólida.</p>
+            <p>El precio de un Porsche de ocasión depende sobre todo del modelo y la generación. Aquí tienes cuánto se pide hoy en los anuncios de España por cada una: la mediana, el rango en el que está la mitad de los coches y cuántos anuncios hay detrás. Los recogemos cada mes desde octubre de 2026.</p>
         </div>
 
         <main class="grid-layout">
-            <section class="card chart-section">
-                <h2 class="card-title">Curvas de valor de mercado (segunda mano )</h2>
-                <div class="filter-bar" id="price-filter-bar"></div>
-                <div style="height: 450px;"><canvas id="priceChart" data-sin-tabla></canvas></div>
-                <p class="chart-note">Los valores de estas curvas están en el <a href="#price-table">análisis detallado de precios por modelo</a> de más abajo.</p>
-            </section>
-
             <section class="card chart-section" id="anuncios-section" hidden>
                 <h2 class="card-title">Evolución mensual del precio en anuncios (España)</h2>
                 <div class="filter-bar">
@@ -313,9 +302,9 @@
                 <caption>Evolución mensual del precio medio de anuncio</caption>
                 <thead><tr><th>Mes</th><th>Precio medio de anuncio (€)</th></tr></thead>
                 <tbody>
-                <tr><th scope="row">oct 26</th><td>68.250</td></tr>
-                <tr><th scope="row">nov 26</th><td>107.000</td></tr>
-                <tr><th scope="row">dic 26</th><td>99.000</td></tr>
+                <tr><th scope="row">oct 26</th><td>74.990</td></tr>
+                <tr><th scope="row">nov 26</th><td>77.911</td></tr>
+                <tr><th scope="row">dic 26</th><td>96.000</td></tr>
                 </tbody>
             </table></div>
         </details>
@@ -326,49 +315,57 @@
             </section>
 
             <section class="card table-section">
-                <h2 class="card-title">Análisis detallado de precios por modelo</h2>
-                <p class="chart-note">Los precios de 2021, 2023 y 2025 son estimaciones orientativas, no medianas de anuncios. Para saber cuánto se pide hoy, mira la <a href="#anuncios-section">evolución mensual de los anuncios</a>.</p>
+                <h2 class="card-title">Precio de los anuncios por generación</h2>
+                <p class="chart-note"><span id="tabla-fecha"></span>Son precios pedidos en anuncios de España, no de venta, y cada generación mezcla todas sus versiones. Con menos de 10 anuncios, la mediana es solo orientativa.</p>
+                <div class="filter-bar" id="price-filter-bar"></div>
                 <div class="table-container">
                     <table id="price-table">
                         <thead>
                             <tr>
                                 <th>Modelo</th>
                                 <th>Generación</th>
-                                <th>Año de Lanzamiento</th>
-                                <th>Precio Lanzamiento (€)</th>
-                                <th>Precio 2021 (€)</th>
-                                <th>Precio 2023 (€)</th>
-                                <th>Precio 2025 (€)</th>
-                                <th>Veredicto de Inversión</th>
+                                <th>Año de lanzamiento</th>
+                                <th>Precio de lanzamiento (€)</th>
+                                <th>Mediana de los anuncios (€)</th>
+                                <th>La mitad está entre (€)</th>
+                                <th>Anuncios</th>
+                                <th>Qué tener en cuenta</th>
                             </tr>
                         </thead>
                         <tbody id="price-table-body">
-                            <tr data-id="911-g"><td>911 (Classic)</td><td>G-Model</td><td>1974</td><td>25.000</td><td>55.000</td><td>65.000</td><td class="price-up">75.000 ▲</td><td>Apreciación constante. Inversión sólida.</td></tr>
-                            <tr data-id="993"><td>911 (Classic)</td><td>993</td><td>1994</td><td>70.000</td><td>80.000</td><td>100.000</td><td class="price-up">120.000 ▲</td><td>Fuerte apreciación. El último "air-cooled".</td></tr>
-                            <tr data-id="911-996"><td>911</td><td>996</td><td>1998</td><td>85.000</td><td>22.000</td><td>28.000</td><td class="price-up">35.000 ▲</td><td>Tocó fondo. Ahora en fase de apreciación.</td></tr>
-                            <tr data-id="911-997-2"><td>911</td><td>997.2</td><td>2009</td><td>105.000</td><td>65.000</td><td>70.000</td><td class="price-up">72.000 ▲</td><td>Muy estable. Retiene valor excepcionalmente bien.</td></tr>
-                            <tr data-id="911-991"><td>911</td><td>991.1</td><td>2012</td><td>104.300</td><td>90.000</td><td>85.000</td><td class="price-down">82.000 ▼</td><td>Depreciación suave. Valor muy sólido.</td></tr>
-                            <tr data-id="boxster-986"><td>Cayman/Boxster</td><td>986</td><td>1996</td><td>50.000</td><td>10.000</td><td>12.000</td><td class="price-up">14.000 ▲</td><td>Asequible y empezando a subir. Punto de entrada.</td></tr>
-                            <tr data-id="cayman-987-2"><td>Cayman/Boxster</td><td>987.2</td><td>2009</td><td>65.000</td><td>40.000</td><td>45.000</td><td class="price-up">48.000 ▲</td><td>Muy buscado por su fiabilidad. Se aprecia lentamente.</td></tr>
-                            <tr data-id="cayenne-955"><td>Cayenne</td><td>955/957</td><td>2003</td><td>75.000</td><td>8000</td><td>6500</td><td class="price-down">5000 ▼</td><td>Depreciación muy fuerte. Coste de compra bajo, mantenimiento alto.</td></tr>
-                            <tr data-id="macan-95b"><td>Macan</td><td>95B.1</td><td>2014</td><td>63.100</td><td>45.000</td><td>38.000</td><td class="price-down">32.000 ▼</td><td>Depreciación estándar para un SUV premium.</td></tr>
-                            <tr data-id="panamera-970"><td>Panamera</td><td>970</td><td>2010</td><td>110.000</td><td>35.000</td><td>28.000</td><td class="price-down">24.000 ▼</td><td>Depreciación significativa. Lujo asequible en el mercado de ocasión.</td></tr>
-                            <tr data-id="taycan-j1"><td>Taycan</td><td>J1</td><td>2020</td><td>108.000</td><td>95.000</td><td>80.000</td><td class="price-down">70.000 ▼</td><td>Depreciación inicial fuerte, típica de los EVs de lujo.</td></tr>
-                            <tr data-id="911-964"><td>911 (Classic)</td><td>964</td><td>1989</td><td>62.000</td><td>70.000</td><td>82.000</td><td class="price-up">95.000 ▲</td><td>Fuerte apreciación; el último 911 clásico que ya montaba dirección asistida y ABS de serie.</td></tr>
-                            <tr data-id="911-997-1"><td>911</td><td>997.1</td><td>2005</td><td>95.000</td><td>48.000</td><td>52.000</td><td class="price-up">58.000 ▲</td><td>Precio de compra atractivo, pero exige presupuestar una inspección de bore scoring antes de comprar.</td></tr>
-                            <tr data-id="911-991-2"><td>911</td><td>991.2</td><td>2016</td><td>110.800</td><td>98.000</td><td>94.000</td><td class="price-down">90.000 ▼</td><td>Depreciación suave; los motores turbo de esta generación dan más potencia sin penalizar mucho la reventa.</td></tr>
-                            <tr data-id="911-992"><td>911</td><td>992</td><td>2019</td><td>120.450</td><td>Sin dato</td><td>Sin dato</td><td class="price-stable">Sin dato</td><td>Mezcla muchas versiones, del Carrera al GT3 RS: consulta la mediana mensual de los anuncios.</td></tr>
-                            <tr data-id="cayman-987-1"><td>Cayman/Boxster</td><td>987.1</td><td>2005</td><td>55.000</td><td>24.000</td><td>21.000</td><td class="price-down">19.000 ▼</td><td>El más económico de entrada, pero el riesgo real de IMS y bore scoring justifica el descuento frente al 987.2.</td></tr>
-                            <tr data-id="cayman-981"><td>Cayman/Boxster</td><td>981</td><td>2013</td><td>57.500</td><td>50.000</td><td>46.000</td><td class="price-down">42.000 ▼</td><td>Buena relación prestaciones/precio si se descarta el bore scoring con un análisis de aceite o boroscopia previa.</td></tr>
-                            <tr data-id="cayman-718"><td>Cayman/Boxster</td><td>718, 4 Cil.</td><td>2017</td><td>60.500</td><td>56.000</td><td>54.000</td><td class="price-down">52.000 ▼</td><td>El motor de 4 cilindros turbo divide opiniones frente al 6 cilindros clásico, lo que frena algo su revalorización.</td></tr>
-                            <tr data-id="cayenne-958"><td>Cayenne</td><td>958</td><td>2011</td><td>85.100</td><td>45.000</td><td>38.000</td><td class="price-down">33.000 ▼</td><td>El usado más recomendable de la gama Cayenne: fiabilidad notable a un precio ya muy accesible.</td></tr>
-                            <tr data-id="panamera-971"><td>Panamera</td><td>971</td><td>2017</td><td>110.900</td><td>70.000</td><td>60.000</td><td class="price-down">52.000 ▼</td><td>Depreciación fuerte, típica de las berlinas de lujo; forma asequible de acceder a un Porsche con mucho equipamiento.</td></tr>
-                            <tr data-id="macan-restyling"><td>Macan</td><td>Restyling</td><td>2019</td><td>66.500</td><td>58.000</td><td>50.000</td><td class="price-down">42.000 ▼</td><td>Depreciación estándar de SUV premium; el diseño trasero con banda LED es el cambio más visible.</td></tr>
+                            <tr data-id="911-g"><td>911 (Classic)</td><td><a href="?serie=911-g#anuncios-section">G-Model</a></td><td>1974</td><td>25.000</td><td><strong>96.000</strong></td><td>74.990 a 129.900</td><td>23</td><td>Revisa los tensores de la cadena de distribución.</td></tr>
+                            <tr data-id="911-964"><td>911 (Classic)</td><td><a href="?serie=911-964#anuncios-section">964</a></td><td>1989</td><td>62.000</td><td><strong>154.900</strong></td><td>Muy pocos anuncios</td><td>8</td><td>El último 911 clásico que ya montaba dirección asistida y ABS de serie.</td></tr>
+                            <tr data-id="993"><td>911 (Classic)</td><td><a href="?serie=993#anuncios-section">993</a></td><td>1994</td><td>70.000</td><td><strong>99.000</strong></td><td>Muy pocos anuncios</td><td>3</td><td>El último 911 refrigerado por aire. Hay muy pocos a la venta.</td></tr>
+                            <tr data-id="911-996"><td>911</td><td><a href="?serie=911-996#anuncios-section">996</a></td><td>1998</td><td>85.000</td><td><strong>48.450</strong></td><td>38.500 a 61.242</td><td>38</td><td>Comprueba si se ha sustituido el rodamiento IMS.</td></tr>
+                            <tr data-id="911-997-1"><td>911</td><td><a href="?serie=911-997-1#anuncios-section">997.1</a></td><td>2005</td><td>95.000</td><td><strong>67.945</strong></td><td>54.996 a 89.968</td><td>24</td><td>Presupuesta una inspección de bore scoring antes de comprar.</td></tr>
+                            <tr data-id="911-997-2"><td>911</td><td><a href="?serie=911-997-2#anuncios-section">997.2</a></td><td>2009</td><td>105.000</td><td><strong>92.500</strong></td><td>76.000 a 109.900</td><td>11</td><td>Una de las generaciones más fiables del 911.</td></tr>
+                            <tr data-id="911-991"><td>911</td><td><a href="?serie=911-991#anuncios-section">991.1</a></td><td>2012</td><td>104.300</td><td><strong>93.750</strong></td><td>85.625 a 104.635</td><td>10</td><td>Pregunta por las válvulas del PDK y por el rayado de cilindros.</td></tr>
+                            <tr data-id="911-991-2"><td>911</td><td><a href="?serie=911-991-2#anuncios-section">991.2</a></td><td>2016</td><td>110.800</td><td><strong>119.180</strong></td><td>104.100 a 160.625</td><td>22</td><td>Primer Carrera con motor turbo de serie. Pide el historial de la bomba de agua.</td></tr>
+                            <tr data-id="911-992"><td>911</td><td><a href="?serie=911-992#anuncios-section">992</a></td><td>2019</td><td>120.450</td><td><strong>199.900</strong></td><td>157.500 a 269.900</td><td>59</td><td>Mezcla del Carrera al GT3 RS, y por eso la mediana es tan alta.</td></tr>
+                            <tr data-id="boxster-986"><td>Cayman/Boxster</td><td><a href="?serie=boxster-986#anuncios-section">Boxster 986</a></td><td>1996</td><td>50.000</td><td><strong>17.000</strong></td><td>14.695 a 19.750</td><td>21</td><td>El deportivo de entrada a la marca.</td></tr>
+                            <tr data-id="boxster-987-1"><td>Cayman/Boxster</td><td><a href="?serie=boxster-987-1#anuncios-section">Boxster 987.1</a></td><td>2005</td><td>Sin dato</td><td><strong>28.545</strong></td><td>25.175 a 31.372</td><td>16</td><td>Riesgo de IMS y bore scoring.</td></tr>
+                            <tr data-id="cayman-987-1"><td>Cayman/Boxster</td><td><a href="?serie=cayman-987-1#anuncios-section">Cayman 987.1</a></td><td>2005</td><td>55.000</td><td><strong>29.700</strong></td><td>Muy pocos anuncios</td><td>6</td><td>Riesgo de IMS y bore scoring.</td></tr>
+                            <tr data-id="boxster-987-2"><td>Cayman/Boxster</td><td><a href="?serie=boxster-987-2#anuncios-section">Boxster 987.2</a></td><td>2009</td><td>Sin dato</td><td><strong>55.000</strong></td><td>Muy pocos anuncios</td><td>5</td><td>Su motor eliminó el problema del IMS.</td></tr>
+                            <tr data-id="cayman-987-2"><td>Cayman/Boxster</td><td><a href="?serie=cayman-987-2#anuncios-section">Cayman 987.2</a></td><td>2009</td><td>65.000</td><td><strong>37.000</strong></td><td>Muy pocos anuncios</td><td>5</td><td>Su motor eliminó el problema del IMS.</td></tr>
+                            <tr data-id="boxster-981"><td>Cayman/Boxster</td><td><a href="?serie=boxster-981#anuncios-section">Boxster 981</a></td><td>2012</td><td>Sin dato</td><td><strong>54.900</strong></td><td>49.000 a 61.700</td><td>19</td><td>Pide un análisis de aceite o una boroscopia previa.</td></tr>
+                            <tr data-id="cayman-981"><td>Cayman/Boxster</td><td><a href="?serie=cayman-981#anuncios-section">Cayman 981</a></td><td>2013</td><td>57.500</td><td><strong>60.400</strong></td><td>47.250 a 70.750</td><td>13</td><td>Pide un análisis de aceite o una boroscopia previa.</td></tr>
+                            <tr data-id="boxster-718"><td>Cayman/Boxster</td><td><a href="?serie=boxster-718#anuncios-section">Boxster 718</a></td><td>2017</td><td>Sin dato</td><td><strong>70.995</strong></td><td>63.674 a 79.242</td><td>30</td><td>Mezcla los motores de 4 y 6 cilindros.</td></tr>
+                            <tr data-id="cayman-718"><td>Cayman/Boxster</td><td><a href="?serie=cayman-718#anuncios-section">Cayman 718</a></td><td>2017</td><td>60.500</td><td><strong>103.023</strong></td><td>68.492 a 123.672</td><td>32</td><td>Mezcla los motores de 4 y 6 cilindros, GT4 incluido.</td></tr>
+                            <tr data-id="cayenne-955"><td>Cayenne</td><td><a href="?serie=cayenne-955#anuncios-section">955/957</a></td><td>2003</td><td>75.000</td><td><strong>15.000</strong></td><td>11.095 a 19.994</td><td>69</td><td>Coste de compra bajo, mantenimiento alto.</td></tr>
+                            <tr data-id="cayenne-958"><td>Cayenne</td><td><a href="?serie=cayenne-958#anuncios-section">958</a></td><td>2011</td><td>85.100</td><td><strong>30.000</strong></td><td>21.997 a 35.999</td><td>146</td><td>El usado más recomendable de la gama Cayenne por su fiabilidad.</td></tr>
+                            <tr data-id="cayenne-e3"><td>Cayenne</td><td><a href="?serie=cayenne-e3#anuncios-section">E3</a></td><td>2018</td><td>Sin dato</td><td><strong>63.137</strong></td><td>55.445 a 73.925</td><td>245</td><td>Incluye todas las versiones, no solo la E-Hybrid.</td></tr>
+                            <tr data-id="cayenne-e3-2"><td>Cayenne</td><td><a href="?serie=cayenne-e3-2#anuncios-section">E3.2</a></td><td>2023</td><td>Sin dato</td><td><strong>109.990</strong></td><td>91.900 a 135.900</td><td>175</td><td>Incluye todas las versiones, no solo la E-Hybrid.</td></tr>
+                            <tr data-id="macan-95b"><td>Macan</td><td><a href="?serie=macan-95b#anuncios-section">95B.1</a></td><td>2014</td><td>63.100</td><td><strong>34.990</strong></td><td>31.990 a 39.900</td><td>184</td><td>Comprueba si se ha revisado la caja de transferencia.</td></tr>
+                            <tr data-id="macan-restyling"><td>Macan</td><td><a href="?serie=macan-restyling#anuncios-section">Restyling</a></td><td>2019</td><td>66.500</td><td><strong>53.295</strong></td><td>44.498 a 64.925</td><td>214</td><td>Incluye los Macan de 2019 a 2023.</td></tr>
+                            <tr data-id="macan-ev"><td>Macan</td><td><a href="?serie=macan-ev#anuncios-section">Eléctrico</a></td><td>2024</td><td>85.300</td><td><strong>86.200</strong></td><td>78.475 a 94.750</td><td>32</td><td>Muy reciente: hay poca oferta de segunda mano.</td></tr>
+                            <tr data-id="panamera-970"><td>Panamera</td><td><a href="?serie=panamera-970#anuncios-section">970</a></td><td>2010</td><td>110.000</td><td><strong>32.945</strong></td><td>25.250 a 41.000</td><td>80</td><td>Mucho equipamiento por un precio de compra contenido.</td></tr>
+                            <tr data-id="panamera-971"><td>Panamera</td><td><a href="?serie=panamera-971#anuncios-section">971</a></td><td>2017</td><td>110.900</td><td><strong>67.400</strong></td><td>54.399 a 79.999</td><td>159</td><td>Incluye el 971 y el 971.2.</td></tr>
+                            <tr data-id="taycan-j1"><td>Taycan</td><td><a href="?serie=taycan-j1#anuncios-section">J1</a></td><td>2020</td><td>108.000</td><td><strong>73.800</strong></td><td>61.900 a 85.000</td><td>95</td><td>Incluye todas las versiones y carrocerías.</td></tr>
                         </tbody>
                     </table>
                 </div>
         <!-- descarga:price-table-body -->
-        <p class="dataset-links">Descarga estos datos: <a href="/datos/porsche/precio-segunda-mano-price.csv" download>CSV</a> · <a href="/datos/porsche/precio-segunda-mano-price.json">JSON</a> <span>(21 filas, licencia CC BY 4.0)</span></p>
+        <p class="dataset-links">Descarga estos datos: <a href="/datos/porsche/precio-segunda-mano-price.csv" download>CSV</a> · <a href="/datos/porsche/precio-segunda-mano-price.json">JSON</a> <span>(28 filas, licencia CC BY 4.0)</span></p>
         <!-- /descarga:price-table-body -->
             </section>
         </main>
@@ -377,11 +374,11 @@
             <h2>Preguntas frecuentes sobre precios de Porsche de segunda mano</h2>
             <details class="faq-item" open>
                 <summary>¿Cuánto vale un Porsche de segunda mano?</summary>
-                <p>Varía enormemente según modelo, generación y estado: desde unos 5.000 € en un Cayenne de primera generación con mucho uso, hasta más de 120.000 € en un 911 clásico refrigerado por aire en buen estado, como el 993. Los modelos deportivos (911, Cayman, Boxster) suelen retener mejor su valor que los SUV y berlinas (Cayenne, Panamera).</p>
+                <p>Varía mucho según el modelo, la generación y el estado. En los anuncios de diciembre de 2026, la mediana va de 15.000 € en un Cayenne de primera generación (955/957) a 199.900 € en un 911 992, que mezcla todas las versiones, del Carrera al GT3 RS.</p>
             </details>
             <details class="faq-item">
                 <summary>¿Cuánto vale un Porsche Cayenne de segunda mano?</summary>
-                <p>La primera generación (955/957) se encuentra hoy desde unos 5.000 €, con una depreciación muy fuerte. Es barato de comprar pero con un coste de mantenimiento alto, así que conviene revisar bien su estado antes de comprarlo. Generaciones más recientes (958) mantienen bastante más su valor. Consulta la <a href="/porsche/cayenne-segunda-mano">guía para comprar un Cayenne de segunda mano</a> con precios por kilometraje.</p>
+                <p>En los anuncios de diciembre de 2026, la mediana es de 15.000 € en la primera generación (955/957), 30.000 € en el 958 (2011-2017) y 63.137 € en el E3 (2018-2022). El 955/957 es barato de comprar pero caro de mantener, así que conviene revisar bien su estado antes de comprarlo. Consulta la <a href="/porsche/cayenne-segunda-mano">guía para comprar un Cayenne de segunda mano</a> con precios por kilometraje.</p>
             </details>
             <details class="faq-item">
                 <summary>¿Cuánto vale un Porsche 911 de segunda mano?</summary>
@@ -389,19 +386,19 @@
             </details>
             <details class="faq-item">
                 <summary>¿Cuánto vale un Porsche Panamera de segunda mano?</summary>
-                <p>La primera generación (970, 2010-2016) se deprecia con fuerza y hoy se encuentra desde unos 24.000 €, lo que la convierte en una de las formas más asequibles de acceder a un Porsche de cuatro puertas con mucho equipamiento. Consulta la <a href="/porsche/panamera-segunda-mano">guía para comprar un Panamera de segunda mano</a> con precios por kilometraje y año.</p>
+                <p>En los anuncios de diciembre de 2026, la mediana es de 32.945 € en la primera generación (970, 2010-2016) y de 67.400 € en la segunda (971, 2017-2023). Consulta la <a href="/porsche/panamera-segunda-mano">guía para comprar un Panamera de segunda mano</a> con precios por kilometraje y año.</p>
             </details>
             <details class="faq-item">
                 <summary>¿Cuánto vale un Porsche Macan de segunda mano?</summary>
-                <p>La primera generación (95B.1, 2014-2018) ronda los 32.000 € en el mercado de ocasión, con una depreciación estándar para un SUV premium de este segmento. Consulta la <a href="/porsche/macan-segunda-mano">guía para comprar un Macan de segunda mano</a> con precios por kilometraje.</p>
+                <p>En los anuncios de diciembre de 2026, la mediana es de 34.990 € en la primera generación (2014-2018), 53.295 € en el restyling (2019-2023) y 86.200 € en el eléctrico. Consulta la <a href="/porsche/macan-segunda-mano">guía para comprar un Macan de segunda mano</a> con precios por kilometraje.</p>
             </details>
             <details class="faq-item">
                 <summary>¿Qué Porsche de segunda mano deprecia menos o es mejor inversión?</summary>
-                <p>Los 911 refrigerados por aire (G-Model, 993) y el 997.2 son los que mejor mantienen o incluso incrementan su valor con el tiempo. En el extremo contrario, el Cayenne y el Panamera de primeras generaciones son los que más se deprecian, aunque eso los convierte en la entrada más barata a la marca.</p>
+                <p>No tenemos una serie lo bastante larga para decirlo: recogemos anuncios desde octubre de 2026. Lo que sí se puede comparar es lo que se pide hoy con el precio de lanzamiento, sin descontar la inflación. En diciembre de 2026, por un 911 G-Model se pide casi cuatro veces lo que costaba nuevo, por un 997.2 cerca del 90 %, por un Panamera 970 el 30 % y por un Cayenne 955/957 el 20 %. Cada mediana mezcla todas las versiones, así que es una referencia y no una previsión.</p>
             </details>
 
             <div class="cross-link-box">
-                <strong>¿Vas a comprar de segunda mano?</strong> No te la juegues: usa nuestra <a href="/porsche/checklist-inspecciones-segunda-mano">guía de inspección de Porsche de segunda mano</a> antes de firmar, y revisa los <a href="/porsche/fallos">fallos comunes por modelo y generación</a>. ¿Vas más bien a vender el tuyo? Consulta <a href="/porsche/como-vender-tu-porsche">cómo y cuándo vender tu Porsche</a> según su curva de valor.
+                <strong>¿Vas a comprar de segunda mano?</strong> No te la juegues: usa nuestra <a href="/porsche/checklist-inspecciones-segunda-mano">guía de inspección de Porsche de segunda mano</a> antes de firmar, y revisa los <a href="/porsche/fallos">fallos comunes por modelo y generación</a>. ¿Vas más bien a vender el tuyo? Consulta <a href="/porsche/como-vender-tu-porsche">cómo vender tu Porsche</a>.
             </div>
         </section>
     </div>
@@ -432,29 +429,38 @@
 
     <script>
     const priceData = [
-        { id: '911-g', model: '911 (Classic)', generation: 'G-Model', launchYear: 1974, msrp: 25000, prices: { 2021: 55000, 2023: 65000, 2025: 75000 }, verdict: 'Apreciación constante. Inversión sólida.' },
-        { id: '993', model: '911 (Classic)', generation: '993', launchYear: 1994, msrp: 70000, prices: { 2021: 80000, 2023: 100000, 2025: 120000 }, verdict: 'Fuerte apreciación. El último "air-cooled".' },
-        { id: '911-996', model: '911', generation: '996', launchYear: 1998, msrp: 85000, prices: { 2021: 22000, 2023: 28000, 2025: 35000 }, verdict: 'Tocó fondo. Ahora en fase de apreciación.' },
-        { id: '911-997-2', model: '911', generation: '997.2', launchYear: 2009, msrp: 105000, prices: { 2021: 65000, 2023: 70000, 2025: 72000 }, verdict: 'Muy estable. Retiene valor excepcionalmente bien.' },
-        { id: '911-991', model: '911', generation: '991.1', launchYear: 2012, msrp: 104300, prices: { 2021: 90000, 2023: 85000, 2025: 82000 }, verdict: 'Depreciación suave. Valor muy sólido.' },
-        { id: 'boxster-986', model: 'Cayman/Boxster', generation: '986', launchYear: 1996, msrp: 50000, prices: { 2021: 10000, 2023: 12000, 2025: 14000 }, verdict: 'Asequible y empezando a subir. Punto de entrada.' },
-        { id: 'cayman-987-2', model: 'Cayman/Boxster', generation: '987.2', launchYear: 2009, msrp: 65000, prices: { 2021: 40000, 2023: 45000, 2025: 48000 }, verdict: 'Muy buscado por su fiabilidad. Se aprecia lentamente.' },
-        { id: 'cayenne-955', model: 'Cayenne', generation: '955/957', launchYear: 2003, msrp: 75000, prices: { 2021: 8000, 2023: 6500, 2025: 5000 }, verdict: 'Depreciación muy fuerte. Coste de compra bajo, mantenimiento alto.' },
-        { id: 'macan-95b', model: 'Macan', generation: '95B.1', launchYear: 2014, msrp: 63100, prices: { 2021: 45000, 2023: 38000, 2025: 32000 }, verdict: 'Depreciación estándar para un SUV premium.' },
-        { id: 'panamera-970', model: 'Panamera', generation: '970', launchYear: 2010, msrp: 110000, prices: { 2021: 35000, 2023: 28000, 2025: 24000 }, verdict: 'Depreciación significativa. Lujo asequible en el mercado de ocasión.' },
-        { id: 'taycan-j1', model: 'Taycan', generation: 'J1', launchYear: 2020, msrp: 108000, prices: { 2021: 95000, 2023: 80000, 2025: 70000 }, verdict: 'Depreciación inicial fuerte, típica de los EVs de lujo.' },
-
-        { id: '911-964', model: '911 (Classic)', generation: '964', launchYear: 1989, msrp: 62000, prices: { 2021: 70000, 2023: 82000, 2025: 95000 }, verdict: 'Fuerte apreciación; el último 911 clásico que ya montaba dirección asistida y ABS de serie.' },
-        { id: '911-997-1', model: '911', generation: '997.1', launchYear: 2005, msrp: 95000, prices: { 2021: 48000, 2023: 52000, 2025: 58000 }, verdict: 'Precio de compra atractivo, pero exige presupuestar una inspección de bore scoring antes de comprar.' },
-        { id: '911-991-2', model: '911', generation: '991.2', launchYear: 2016, msrp: 110800, prices: { 2021: 98000, 2023: 94000, 2025: 90000 }, verdict: 'Depreciación suave; los motores turbo de esta generación dan más potencia sin penalizar mucho la reventa.' },
-        { id: '911-992', model: '911', generation: '992', launchYear: 2019, msrp: 120450, prices: {}, verdict: 'Mezcla muchas versiones, del Carrera al GT3 RS: consulta la mediana mensual de los anuncios.' },
-        { id: 'cayman-987-1', model: 'Cayman/Boxster', generation: '987.1', launchYear: 2005, msrp: 55000, prices: { 2021: 24000, 2023: 21000, 2025: 19000 }, verdict: 'El más económico de entrada, pero el riesgo real de IMS y bore scoring justifica el descuento frente al 987.2.' },
-        { id: 'cayman-981', model: 'Cayman/Boxster', generation: '981', launchYear: 2013, msrp: 57500, prices: { 2021: 50000, 2023: 46000, 2025: 42000 }, verdict: 'Buena relación prestaciones/precio si se descarta el bore scoring con un análisis de aceite o boroscopia previa.' },
-        { id: 'cayman-718', model: 'Cayman/Boxster', generation: '718, 4 Cil.', launchYear: 2017, msrp: 60500, prices: { 2021: 56000, 2023: 54000, 2025: 52000 }, verdict: 'El motor de 4 cilindros turbo divide opiniones frente al 6 cilindros clásico, lo que frena algo su revalorización.' },
-        { id: 'cayenne-958', model: 'Cayenne', generation: '958', launchYear: 2011, msrp: 85100, prices: { 2021: 45000, 2023: 38000, 2025: 33000 }, verdict: 'El usado más recomendable de la gama Cayenne: fiabilidad notable a un precio ya muy accesible.' },
-        { id: 'panamera-971', model: 'Panamera', generation: '971', launchYear: 2017, msrp: 110900, prices: { 2021: 70000, 2023: 60000, 2025: 52000 }, verdict: 'Depreciación fuerte, típica de las berlinas de lujo; forma asequible de acceder a un Porsche con mucho equipamiento.' },
-        { id: 'macan-restyling', model: 'Macan', generation: 'Restyling', launchYear: 2019, msrp: 66500, prices: { 2021: 58000, 2023: 50000, 2025: 42000 }, verdict: 'Depreciación estándar de SUV premium; el diseño trasero con banda LED es el cambio más visible.' },
+        { id: '911-g', model: '911 (Classic)', generation: 'G-Model', launchYear: 1974, msrp: 25000, nota: 'Revisa los tensores de la cadena de distribución.' },
+        { id: '911-964', model: '911 (Classic)', generation: '964', launchYear: 1989, msrp: 62000, nota: 'El último 911 clásico que ya montaba dirección asistida y ABS de serie.' },
+        { id: '993', model: '911 (Classic)', generation: '993', launchYear: 1994, msrp: 70000, nota: 'El último 911 refrigerado por aire. Hay muy pocos a la venta.' },
+        { id: '911-996', model: '911', generation: '996', launchYear: 1998, msrp: 85000, nota: 'Comprueba si se ha sustituido el rodamiento IMS.' },
+        { id: '911-997-1', model: '911', generation: '997.1', launchYear: 2005, msrp: 95000, nota: 'Presupuesta una inspección de bore scoring antes de comprar.' },
+        { id: '911-997-2', model: '911', generation: '997.2', launchYear: 2009, msrp: 105000, nota: 'Una de las generaciones más fiables del 911.' },
+        { id: '911-991', model: '911', generation: '991.1', launchYear: 2012, msrp: 104300, nota: 'Pregunta por las válvulas del PDK y por el rayado de cilindros.' },
+        { id: '911-991-2', model: '911', generation: '991.2', launchYear: 2016, msrp: 110800, nota: 'Primer Carrera con motor turbo de serie. Pide el historial de la bomba de agua.' },
+        { id: '911-992', model: '911', generation: '992', launchYear: 2019, msrp: 120450, nota: 'Mezcla del Carrera al GT3 RS, y por eso la mediana es tan alta.' },
+        { id: 'boxster-986', model: 'Cayman/Boxster', generation: 'Boxster 986', launchYear: 1996, msrp: 50000, nota: 'El deportivo de entrada a la marca.' },
+        { id: 'boxster-987-1', model: 'Cayman/Boxster', generation: 'Boxster 987.1', launchYear: 2005, msrp: null, nota: 'Riesgo de IMS y bore scoring.' },
+        { id: 'cayman-987-1', model: 'Cayman/Boxster', generation: 'Cayman 987.1', launchYear: 2005, msrp: 55000, nota: 'Riesgo de IMS y bore scoring.' },
+        { id: 'boxster-987-2', model: 'Cayman/Boxster', generation: 'Boxster 987.2', launchYear: 2009, msrp: null, nota: 'Su motor eliminó el problema del IMS.' },
+        { id: 'cayman-987-2', model: 'Cayman/Boxster', generation: 'Cayman 987.2', launchYear: 2009, msrp: 65000, nota: 'Su motor eliminó el problema del IMS.' },
+        { id: 'boxster-981', model: 'Cayman/Boxster', generation: 'Boxster 981', launchYear: 2012, msrp: null, nota: 'Pide un análisis de aceite o una boroscopia previa.' },
+        { id: 'cayman-981', model: 'Cayman/Boxster', generation: 'Cayman 981', launchYear: 2013, msrp: 57500, nota: 'Pide un análisis de aceite o una boroscopia previa.' },
+        { id: 'boxster-718', model: 'Cayman/Boxster', generation: 'Boxster 718', launchYear: 2017, msrp: null, nota: 'Mezcla los motores de 4 y 6 cilindros.' },
+        { id: 'cayman-718', model: 'Cayman/Boxster', generation: 'Cayman 718', launchYear: 2017, msrp: 60500, nota: 'Mezcla los motores de 4 y 6 cilindros, GT4 incluido.' },
+        { id: 'cayenne-955', model: 'Cayenne', generation: '955/957', launchYear: 2003, msrp: 75000, nota: 'Coste de compra bajo, mantenimiento alto.' },
+        { id: 'cayenne-958', model: 'Cayenne', generation: '958', launchYear: 2011, msrp: 85100, nota: 'El usado más recomendable de la gama Cayenne por su fiabilidad.' },
+        { id: 'cayenne-e3', model: 'Cayenne', generation: 'E3', launchYear: 2018, msrp: null, nota: 'Incluye todas las versiones, no solo la E-Hybrid.' },
+        { id: 'cayenne-e3-2', model: 'Cayenne', generation: 'E3.2', launchYear: 2023, msrp: null, nota: 'Incluye todas las versiones, no solo la E-Hybrid.' },
+        { id: 'macan-95b', model: 'Macan', generation: '95B.1', launchYear: 2014, msrp: 63100, nota: 'Comprueba si se ha revisado la caja de transferencia.' },
+        { id: 'macan-restyling', model: 'Macan', generation: 'Restyling', launchYear: 2019, msrp: 66500, nota: 'Incluye los Macan de 2019 a 2023.' },
+        { id: 'macan-ev', model: 'Macan', generation: 'Eléctrico', launchYear: 2024, msrp: 85300, nota: 'Muy reciente: hay poca oferta de segunda mano.' },
+        { id: 'panamera-970', model: 'Panamera', generation: '970', launchYear: 2010, msrp: 110000, nota: 'Mucho equipamiento por un precio de compra contenido.' },
+        { id: 'panamera-971', model: 'Panamera', generation: '971', launchYear: 2017, msrp: 110900, nota: 'Incluye el 971 y el 971.2.' },
+        { id: 'taycan-j1', model: 'Taycan', generation: 'J1', launchYear: 2020, msrp: 108000, nota: 'Incluye todas las versiones y carrocerías.' },
     ];
+    // Medianas mensuales de anuncios: única fuente de precios de esta página.
+    const datosAnuncios = fetch('/porsche/precios-anuncios.json', { cache: 'no-cache' })
+        .then(r => r.ok ? r.json() : null).catch(() => null);
 
     const priceModelCategories = ['Todas', '911', 'Cayman/Boxster', 'Cayenne', 'Macan', 'Panamera', 'Taycan'];
     let activePriceFilter = 'Todas';
@@ -465,19 +471,10 @@
         return item.model === activePriceFilter;
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-        let priceChartInstance;
-
-        function initializePage() {
-            renderFilterBar();
-            renderPriceTable(getFilteredData());
-            renderPriceChart();
-            setupEventListeners();
-        }
-
-        function getFilteredData() {
-            return priceData.filter(matchesPriceFilter);
-        }
+    datosAnuncios.then(datos => {
+        if (!datos || !datos.series) return; // se queda la tabla que ya trae el HTML
+        const eur = v => v ? v.toLocaleString('es-ES') : 'Sin dato';
+        const ultimo = id => (datos.series[id] || []).slice(-1)[0];
 
         function renderFilterBar() {
             const bar = document.getElementById('price-filter-bar');
@@ -488,108 +485,35 @@
                 btn.addEventListener('click', () => {
                     activePriceFilter = btn.getAttribute('data-category');
                     renderFilterBar();
-                    renderPriceTable(getFilteredData());
-                    renderPriceChart();
+                    renderPriceTable();
                 });
             });
         }
 
-        function renderPriceTable(data) {
-            const tableBody = document.getElementById('price-table-body');
-            const eur = v => v ? v.toLocaleString('es-ES') : 'Sin dato';
-            tableBody.innerHTML = data.map(item => {
-                const trend = item.prices[2025] > item.prices[2023] ? 'price-up' : (item.prices[2025] < item.prices[2023] ? 'price-down' : 'price-stable');
-                const trendSymbol = trend === 'price-up' ? '▲' : (trend === 'price-down' ? '▼' : '▬');
-
+        function renderPriceTable() {
+            document.getElementById('price-table-body').innerHTML = priceData.filter(matchesPriceFilter).map(item => {
+                const a = ultimo(item.id);
                 return `
                     <tr data-id="${item.id}">
                         <td>${item.model}</td>
-                        <td>${item.generation}</td>
+                        <td>${a ? `<a href="?serie=${item.id}#anuncios-section">${item.generation}</a>` : item.generation}</td>
                         <td>${item.launchYear}</td>
-                        <td>${item.msrp.toLocaleString('es-ES')}</td>
-                        <td>${eur(item.prices[2021])}</td>
-                        <td>${eur(item.prices[2023])}</td>
-                        <td class="${trend}">${eur(item.prices[2025])}${item.prices[2025] ? ' ' + trendSymbol : ''}</td>
-                        <td>${item.verdict}</td>
+                        <td>${eur(item.msrp)}</td>
+                        <td><strong>${eur(a && a.precio)}</strong></td>
+                        <td>${!a || a.n < 10 ? 'Muy pocos anuncios' : `${eur(a.p25)} a ${eur(a.p75)}`}</td>
+                        <td>${a ? a.n : 0}</td>
+                        <td>${item.nota}</td>
                     </tr>
                 `;
             }).join('');
         }
 
-        function renderPriceChart() {
-            const ctx = document.getElementById('priceChart').getContext('2d');
-            const isDark = document.body.classList.contains('theme-dark');
-            const textColor = isDark ? 'white' : 'black';
-            const gridColor = isDark ? 'rgba(255, 255, 255, 0.1)' : 'rgba(0, 0, 0, 0.1)';
-
-            const datasets = getFilteredData().filter(item => item.prices[2025]).map((item, index) => {
-                const colors = ['#15277f', '#f4c50c', '#565d66', '#8B0000', '#FFD700', '#696969', '#FF4500', '#2E8B57', '#4682B4', '#D2691E', '#9ACD32', '#800080', '#00CED1', '#FF69B4', '#556B2F', '#1E90FF', '#A0522D', '#20B2AA', '#DAA520', '#C71585', '#008080'];
-                return {
-                    id: item.id,
-                    label: `${item.model} ${item.generation}`,
-                    data: Object.keys(item.prices).map(year => ({ x: parseInt(year), y: item.prices[year] })),
-                    borderColor: colors[index % colors.length],
-                    backgroundColor: colors[index % colors.length] + '33',
-                    tension: 0.1,
-                    borderWidth: 2,
-                };
-            });
-
-            if (priceChartInstance) priceChartInstance.destroy();
-            priceChartInstance = new Chart(ctx, {
-                type: 'line',
-                data: { datasets },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: {
-                        legend: { position: 'bottom', labels: { color: textColor, boxWidth: 15, padding: 15 } },
-                        tooltip: {
-                            mode: 'index',
-                            intersect: false,
-                            callbacks: {
-                                label: (context) => `${context.dataset.label}: ${context.parsed.y.toLocaleString('es-ES')} €`
-                            }
-                        }
-                    },
-                    scales: {
-                        x: {
-                            type: 'linear',
-                            title: { display: true, text: 'Año', color: textColor },
-                            ticks: { color: textColor, stepSize: 1 },
-                            grid: { color: gridColor }
-                        },
-                        y: {
-                            title: { display: true, text: 'Precio Medio de Mercado (€)', color: textColor },
-                            ticks: {
-                                color: textColor,
-                                callback: (value) => `${(value / 1000).toLocaleString('es-ES')}k`
-                            },
-                            grid: { color: gridColor }
-                        }
-                    }
-                }
-            });
-        }
-
-        function setupEventListeners() {
-            document.getElementById('price-table-body').addEventListener('click', (e) => {
-                const row = e.target.closest('tr');
-                if (!row) return;
-
-                const id = row.dataset.id;
-                const datasetIndex = priceChartInstance.data.datasets.findIndex(d => d.id === id);
-                
-                if (datasetIndex > -1) {
-                    priceChartInstance.data.datasets.forEach((dataset, index) => {
-                        dataset.borderWidth = (index === datasetIndex) ? 5 : 2;
-                    });
-                    priceChartInstance.update();
-                }
-            });
-        }
-
-        initializePage();
+        const meses = Object.values(datos.series).map(v => v[v.length - 1].mes).sort();
+        const [ano, mes] = meses[meses.length - 1].split('-');
+        document.getElementById('tabla-fecha').textContent = 'Datos de ' +
+            new Date(ano, mes - 1).toLocaleDateString('es-ES', { month: 'long', year: 'numeric' }) + '. ';
+        renderFilterBar();
+        renderPriceTable();
     });
     </script>
     <script>
@@ -672,11 +596,10 @@
             });
         }
 
-        fetch('/porsche/precios-anuncios.json', { cache: 'no-cache' })
-            .then(function (r) { return r.ok ? r.json() : null; })
+        datosAnuncios
             .then(function (j) {
                 if (!j || !j.series) return;
-                var ids = Object.keys(j.series).filter(function (k) { return j.series[k] && j.series[k].length >= 1; }); // con un solo punto se muestra el dato y un aviso
+                var ids = priceData.map(function (d) { return d.id; }).filter(function (k) { return j.series[k] && j.series[k].length >= 1; }); // con un solo punto se muestra el dato y un aviso
                 if (!ids.length) return;
                 series = j.series; meta = j;
                 var sel = document.getElementById('anuncios-modelo');
