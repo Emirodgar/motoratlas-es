@@ -17,6 +17,7 @@ SIGUE = {
     '/ayudas-coche': ('Ayudas para comprar coche', 'Programas abiertos, deducciones y descuentos locales, con su estado y su fuente.'),
     '/gastos-coche': ('Cuánto cuesta mantener un coche', 'Calculadora de gasto anual: energía, seguro, impuesto, ITV y pérdida de valor.'),
     '/seguros-coche': ('Precio de los seguros de coche', 'Cómo ha cambiado el precio desde 2002 y qué publica cada aseguradora.'),
+    '/contrato-compraventa-coche': ('Contrato de compraventa', 'Rellénalo, imprímelo y firmadlo: con cargas, defectos y plazos de Tráfico.'),
     '/porsche/modificaciones': ('Modificar un Porsche', 'Pantalla, vinilo, llantas o escape: precio, talleres y qué hay que homologar.'),
     '/porsche/coste-real': ('Coste real de un Porsche', 'Depreciación, mantenimiento, energía y seguro a cinco años, modelo a modelo.'),
     '/porsche/analisis-compra': ('Opciones de fábrica que compensan', 'Qué extras de Porsche conservan su valor en la reventa y cuáles no.'),
@@ -89,13 +90,13 @@ def sigue(urls):
     return seccion('Sigue por aquí', f'<ul class="sigue">{li}</ul>')
 
 
-def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None, script='', porsche=False, dataset=None):
+def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None, script='', porsche=False, dataset=None, publicado='2026-12-26'):
     """Escribe <ruta>.html. resp: respuesta corta visible bajo el H1. app: nombre de la herramienta para WebApplication."""
     url = SITE + ruta
     migas = [('Inicio', '/')] + ([('Guía Porsche', '/porsche/')] if porsche else [])
     graph = [
         {'@type': 'Article', '@id': url + '#article', 'headline': plano(h1), 'description': desc, 'inLanguage': 'es', 'url': url,
-         'mainEntityOfPage': url, 'datePublished': '2026-12-26', 'dateModified': actualizado,
+         'mainEntityOfPage': url, 'datePublished': publicado, 'dateModified': actualizado,
          'image': SITE + '/img/og-default.jpg', 'author': {'@id': 'https://emirodgar.com/#person'},
          'publisher': {'@id': SITE + '/#organization'}},
         {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'MotorAtlas', 'url': SITE + '/',
@@ -158,7 +159,7 @@ def pagina(ruta, title, desc, h1, resp, cuerpo, preguntas, actualizado, app=None
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/portal.css?v=2">
 {'<link rel="stylesheet" href="/assets/porsche.css">' if porsche else ''}
-<link rel="stylesheet" href="/assets/guia.css?v=1">
+<link rel="stylesheet" href="/assets/guia.css?v=2">
 <script type="application/ld+json">
 {ld}
 </script>
