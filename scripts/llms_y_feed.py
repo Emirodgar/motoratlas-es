@@ -20,6 +20,10 @@ DESC = ('Guía independiente en español para comprar y mantener un Porsche en E
         'selector de motor y de eléctricos, ayudas, gastos, seguros y contrato de compraventa. Idioma: español.')
 GUIAS = ['que-coche-me-compro', 'que-coche-electrico-comprar', 'ayudas-coche', 'gastos-coche', 'seguros-coche', 'contrato-compraventa-coche', 'porsche/modificaciones']
 
+APPS = ['asistente', 'comparador', 'comparativa-visual', 'precio-segunda-mano', 'precios', 'coste-real', 'fallos', 'checklist-inspecciones-segunda-mano',
+        'analisis', 'analisis-compra', 'financiacion', 'comprar-renting-leasing', 'importacion-alemania', 'garantia-porsche-approved',
+        'como-vender-tu-porsche', 'menciones', 'noticias']
+
 
 def front(path):
     """Devuelve el front matter de un archivo como dict de cadenas (solo claves de primer nivel)."""
@@ -53,12 +57,12 @@ def models():
     return rows
 
 
-def guias():
-    """Título y descripción de las páginas de scripts/genera_guias.py."""
+def guias(rutas=GUIAS):
+    """Título y descripción de páginas HTML sin front matter."""
     rows = []
-    for r in GUIAS:
+    for r in rutas:
         s = open(os.path.join(ROOT, *r.split('/')) + '.html', encoding='utf-8').read()
-        t = re.search(r'<title>(.*?) \| MotorAtlas</title>', s).group(1)
+        t = re.search(r'<title>(.*?)(?: \| MotorAtlas)?</title>', s).group(1)
         d = re.search(r'<meta name="description" content="(.*?)">', s).group(1)
         rows.append({'title': html.unescape(t), 'desc': html.unescape(d), 'url': f'{SITE}/{r}'})
     return rows
@@ -72,6 +76,8 @@ def llms():
     ps, ms = posts(), models()
     out = ['# MotorAtlas', '', '> ' + DESC, '', '## Herramientas para comprar coche']
     out += [f"- [{g['title']}]({g['url']}): {g['desc']}" for g in guias()]
+    out += ['', '## Herramientas y datos sobre Porsche']
+    out += [f"- [{g['title']}]({g['url']}): {g['desc']}" for g in guias('porsche/' + a for a in APPS)]
     out += ['', '## Modelos Porsche']
     out += [f"- [{m['title']}]({m['url']}): {m['desc']}" for m in ms]
     out += ['', '## Guías y artículos']

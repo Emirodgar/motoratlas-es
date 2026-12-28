@@ -148,7 +148,7 @@
                 <div class="hero-body">
                     <h1>{{ page.dealer_name }}</h1>
                     <div class="dealer-rating">
-                        <span id="dealer-stars" class="stars"></span>
+                        {% assign llenas = page.rating | floor %}{% assign resto = page.rating | minus: llenas %}{% assign vacias = 5 | minus: llenas %}{% if resto >= 0.5 %}{% assign vacias = vacias | minus: 1 %}{% endif %}<span class="stars" aria-hidden="true">{% for i in (1..5) %}{% if i <= llenas %}★{% endif %}{% endfor %}{% if resto >= 0.5 %}½{% endif %}{% for i in (1..5) %}{% if i <= vacias %}☆{% endif %}{% endfor %}</span>
                         <span class="score">{{ page.rating }}</span>
                         {% if page.review_count %}<span class="review-count">({{ page.review_count }} reseñas en Google)</span>{% endif %}
                     </div>
@@ -157,7 +157,7 @@
                         {% if page.cita_url and page.solo_servicio %}<a href="{{ page.cita_url }}" class="primary" target="_blank" rel="noopener">Pedir cita de taller</a>
                         {% endif %}<a href="tel:{{ page.phone }}"{% unless page.solo_servicio %} class="primary"{% endunless %}>📞 Llamar</a>{% if page.cita_url and page.solo_servicio != true %}
                         <a href="{{ page.cita_url }}" target="_blank" rel="noopener">Pedir cita de taller</a>{% endif %}
-                        <a id="directions-link" href="#" target="_blank">🧭 Cómo llegar</a>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query={{ page.dealer_name | append: ", " | append: page.address | url_encode }}" target="_blank" rel="noopener">🧭 Cómo llegar</a>
                     </div>
                 </div>
             </section>
@@ -229,7 +229,8 @@
 
             <section class="card">
                 <h2 class="card-title">Redes sociales</h2>
-                {% if page.instagram %}<div class="social-links"><a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram oficial del centro</a></div>{% else %}<div id="social-links" class="social-links"></div>
+                {% comment %}Sin perfil verificado no se publica ninguno: se enlaza a una búsqueda.{% endcomment %}
+                {% if page.instagram %}<div class="social-links"><a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram oficial del centro</a></div>{% else %}<div class="social-links">{% assign redes = "Instagram,Facebook,X / Twitter" | split: "," %}{% for red in redes %}<a href="https://www.google.com/search?q={{ page.dealer_name | append: " " | append: red | url_encode }}" target="_blank" rel="noopener">{{ red }}</a>{% endfor %}</div>
                 <p class="social-note">Buscamos los perfiles oficiales del centro en cada red social.</p>{% endif %}
             </section>
         </main>
@@ -245,18 +246,6 @@
             lng: {{ page.lng }}
         };
 
-        function renderStars() {
-            let stars = '★'.repeat(Math.floor(dealer.rating));
-            if (dealer.rating % 1 >= 0.5) stars += '½';
-            stars += '☆'.repeat(5 - stars.length);
-            document.getElementById('dealer-stars').textContent = stars;
-        }
-
-        function renderDirectionsLink() {
-            const url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(dealer.name + ', ' + dealer.address)}`;
-            document.getElementById('directions-link').href = url;
-        }
-
         function renderMap() {
             const map = L.map('dealer-map').setView([dealer.lat, dealer.lng], 15);
             L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', {
@@ -271,25 +260,7 @@
             L.marker([dealer.lat, dealer.lng], { icon: dealerIcon }).addTo(map).bindPopup(dealer.name).openPopup();
         }
 
-        // No publicamos perfiles de redes sociales sin verificar que son los reales del centro:
-        // en su lugar, enlazamos a una búsqueda para que el usuario llegue al perfil oficial.
-        function renderSocialLinks() {
-            const platforms = [
-                { label: 'Instagram', query: 'instagram' },
-                { label: 'Facebook', query: 'facebook' },
-                { label: 'X / Twitter', query: 'twitter' }
-            ];
-            const container = document.getElementById('social-links');
-            container.innerHTML = platforms.map(platform => {
-                const url = `https://www.google.com/search?q=${encodeURIComponent(dealer.name + ' ' + platform.query)}`;
-                return `<a href="${url}" target="_blank" rel="noopener">${platform.label}</a>`;
-            }).join('');
-        }
-
-        renderStars();
-        renderDirectionsLink();
         renderMap();
-        {% unless page.instagram %}renderSocialLinks();{% endunless %}
     });
     </script>
 

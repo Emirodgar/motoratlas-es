@@ -82,6 +82,8 @@ Repite esto para cada centro de la tabla (puedes trabajar en lotes dentro de la 
 
 10. **Publica el cambio**:
    ```
+   # Antes: pasa los datos al HTML estático (en Windows, desde PowerShell; hace falta Edge o Chrome). Así los rastreadores que no ejecutan JavaScript ven los datos nuevos. Si no hay navegador, dilo en el resumen y sigue
+   python -X utf8 scripts/prerender_porsche.py concesionarios
    git add porsche/concesionarios.html porsche/concesionarios/*.html
    git commit -m "Actualiza valoraciones y reseñas de los Centros Porsche (Google)"
    git push

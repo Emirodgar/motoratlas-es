@@ -93,7 +93,9 @@ Fuente del feed (Atom de Google Alerts para "Porsche"):
 
 12. **Publica el cambio**:
     ```
-    git add porsche/tendencias.html porsche/tendencias-editorial.json porsche/tendencias-semanas.json porsche/tendencias sitemap.xml .claude/state/tendencias-rss-seen.json
+    # Antes: pasa los datos al HTML estático (en Windows, desde PowerShell; hace falta Edge o Chrome). Así los rastreadores que no ejecutan JavaScript ven los datos nuevos. Si no hay navegador, dilo en el resumen y sigue
+    python -X utf8 scripts/prerender_porsche.py tendencias noticias
+    git add porsche/noticias.html _data/noticias_modelo.json porsche/tendencias.html porsche/tendencias-editorial.json porsche/tendencias-semanas.json porsche/tendencias sitemap.xml .claude/state/tendencias-rss-seen.json
     git commit -m "Actualiza tendencias con noticias de la semana (RSS)"
     git push
     ```

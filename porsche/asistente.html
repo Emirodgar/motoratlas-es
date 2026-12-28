@@ -172,6 +172,18 @@
     ]
 }
     </script>
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
 
@@ -291,6 +303,23 @@
 
             <p class="disclaimer">Recomendación orientativa basada en características generales de cada gama. No sustituye una prueba de conducción ni el asesoramiento de un concesionario oficial.</p>
         </div>
+        <section class="card">
+            <h2 style="margin-top:0;">Qué Porsche encaja con cada uso</h2>
+            <p>Las notas con las que el cuestionario ordena los modelos. El precio es el de la versión nueva más barata.</p>
+            <!-- estatico:asistente -->
+        <div class="chart-data-scroll"><table>
+<caption>Encaje de cada modelo según el uso, de 0 a 10</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Plazas</th><th scope="col">Motor</th><th scope="col">Nuevo desde</th><th scope="col">Circuito</th><th scope="col">Viajes</th><th scope="col">Día a día</th><th scope="col">Familia</th><th scope="col">En qué destaca</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/porsche/modelos/718">718 Cayman / Boxster</a></th><td>2</td><td>gasolina</td><td>77.850 €</td><td>9</td><td>4</td><td>6</td><td>1</td><td>El más puro y ágil de la gama, pensado para disfrutar de la carretera y el circuito por encima de todo.</td></tr>
+<tr><th scope="row"><a href="/porsche/modelos/911">911</a></th><td>4</td><td>gasolina</td><td>148.500 €</td><td>8</td><td>6</td><td>7</td><td>2</td><td>El icono de la marca: deportivo de referencia y, aun así, perfectamente utilizable en el día a día.</td></tr>
+<tr><th scope="row"><a href="/porsche/modelos/macan">Macan</a></th><td>5</td><td>gasolina, eléctrico</td><td>85.300 €</td><td>5</td><td>6</td><td>8</td><td>7</td><td>El SUV compacto de la gama: deportivo, práctico y ya disponible también en versión 100% eléctrica.</td></tr>
+<tr><th scope="row"><a href="/porsche/modelos/cayenne">Cayenne</a></th><td>5</td><td>gasolina, híbrido enchufable</td><td>107.300 €</td><td>5</td><td>8</td><td>8</td><td>9</td><td>El SUV insignia de Porsche: espacio de sobra para toda la familia sin renunciar a las sensaciones de la marca.</td></tr>
+<tr><th scope="row"><a href="/porsche/modelos/panamera">Panamera</a></th><td>5</td><td>gasolina, híbrido enchufable</td><td>127.800 €</td><td>4</td><td>9</td><td>7</td><td>8</td><td>La berlina de lujo de la gama: máximo confort en viajes largos con cinco plazas reales.</td></tr>
+<tr><th scope="row"><a href="/porsche/modelos/taycan">Taycan</a></th><td>4</td><td>eléctrico</td><td>121.000 €</td><td>6</td><td>7</td><td>8</td><td>6</td><td>El eléctrico de Porsche: aceleración brutal y cero emisiones locales, con el ADN de la marca intacto.</td></tr>
+</tbody></table></div>
+        <!-- /estatico:asistente -->
+        </section>
     </div>
 
     <!-- marco:pie -->

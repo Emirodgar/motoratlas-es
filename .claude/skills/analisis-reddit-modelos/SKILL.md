@@ -55,7 +55,9 @@ Los scripts usan solo la librería estándar. En Windows exporta `PYTHONUTF8=1` 
 
 6. **Publica.**
    ```
-   git add porsche/analisis.html porsche/analisis-reddit.json .claude/state/analisis-reddit sitemap.xml
+   # Antes: pasa los datos al HTML estático (en Windows, desde PowerShell; hace falta Edge o Chrome). Así los rastreadores que no ejecutan JavaScript ven los datos nuevos. Si no hay navegador, dilo en el resumen y sigue
+   python -X utf8 scripts/prerender_porsche.py analisis tendencias
+   git add porsche/tendencias.html datos/porsche porsche/analisis.html porsche/analisis-reddit.json .claude/state/analisis-reddit sitemap.xml
    git commit -m "Actualiza análisis de modelos Porsche desde Reddit"
    git push
    ```

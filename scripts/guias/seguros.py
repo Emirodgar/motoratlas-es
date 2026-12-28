@@ -65,8 +65,8 @@ def genera():
 <div><label class="lab" for="y">Un recibo antiguo, ¿de qué año?</label><select id="y">{ops}</select></div>
 <div><label class="lab" for="a">Lo que pagaste entonces (€)</label><input type="number" id="a" min="50" max="10000" step="1" value="350" inputmode="decimal"></div>
 <div><label class="lab" for="b">Lo que te piden ahora (€)</label><input type="number" id="b" min="50" max="10000" step="1" value="480" inputmode="decimal"></div></form>
-<div aria-live="polite"><h2 class="res-titulo" id="t-rec">¿Tu seguro ha subido más que el mercado?</h2><p class="total"><strong id="tot"></strong><span id="su"></span></p>
-<div class="barras" id="ba"></div><p class="nota" id="no"></p></div></div></section>'''
+<div aria-live="polite"><h2 class="res-titulo" id="t-rec">¿Tu seguro ha subido más que el mercado?</h2><p class="total"><strong id="tot" data-prerender></strong><span id="su" data-prerender></span></p>
+<div class="barras" id="ba" data-prerender></div><p class="nota" id="no" data-prerender></p></div></div></section>'''
     js = '''<script src="/assets/guia.js?v=1"></script><script>
 (function(){var R=@@R@@,F=@@F@@,$=function(i){return document.getElementById(i)};
 function p(v){return (v>0?'+':'')+v.toLocaleString('es-ES',{maximumFractionDigits:0})+' %'}

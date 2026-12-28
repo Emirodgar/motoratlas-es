@@ -60,9 +60,9 @@ def genera():
 <fieldset><legend>Qué se entrega con el coche</legend><div class="opts">{''.join(f'<label><input type="checkbox" name="doc" value="{d}"{" checked" if i < 3 else ""}><span>{d}</span></label>' for i, d in enumerate(docs))}</div></fieldset>
 </form>
 <div class="con-lado"><h2 class="res-titulo" id="t-con">Tu contrato</h2>
-<p class="res-sub" id="faltan" role="status"></p>
+<p class="res-sub" id="faltan" data-prerender role="status"></p>
 <div class="con-bot"><button type="button" id="imp">Imprimir o guardar en PDF</button><button type="button" id="bla" class="sec">Imprimir en blanco</button></div>
-<div class="contrato" id="doc" tabindex="0" role="region" aria-label="Vista previa del contrato"></div></div>
+<div class="contrato" id="doc" data-prerender tabindex="0" role="region" aria-label="Vista previa del contrato"></div></div>
 </div></section>'''
 
     js = r'''<script src="/assets/guia.js?v=1"></script><script>

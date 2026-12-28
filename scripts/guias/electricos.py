@@ -43,13 +43,13 @@ def genera():
     dat = [[nombre(r), version(r), tipo(r), r['plazas'], r['precio_es'], r['autonomia_wltp_km'], r['carga_10_80_min'], r['maletero_l'], r['longitud_mm'], r['consumo_wltp_kwh100'], r['fuente_ficha']] for r in F]
 
     tool = f'''<section class="tool" id="selector" aria-labelledby="t-res"><div class="wrap"><form id="f">
-<div><label class="lab" for="p">Presupuesto, sin ayudas <output id="o-p"></output></label><input type="range" id="p" min="18000" max="110000" step="1000" value="38000"></div>
+<div><label class="lab" for="p">Presupuesto, sin ayudas <output id="o-p" data-prerender></output></label><input type="range" id="p" min="18000" max="110000" step="1000" value="38000"></div>
 <fieldset><legend>Tipo de coche</legend><div class="opts"><label><input type="radio" name="t" value="" checked><span>Me da igual</span></label><label><input type="radio" name="t" value="urbano"><span>Urbano</span></label><label><input type="radio" name="t" value="compacto"><span>Compacto</span></label><label><input type="radio" name="t" value="suv"><span>SUV</span></label><label><input type="radio" name="t" value="berlina"><span>Berlina</span></label><label><input type="radio" name="t" value="familiar-7"><span>7 plazas</span></label></div></fieldset>
-<div><label class="lab" for="k">Autovía sin parar a cargar <output id="o-k"></output></label><input type="range" id="k" min="100" max="500" step="25" value="250"></div>
-<div><label class="lab" for="l">Largo máximo <output id="o-l"></output></label><input type="range" id="l" min="3.7" max="5.1" step="0.05" value="5.1"></div>
-<div><label class="lab" for="m">Maletero mínimo <output id="o-m"></output></label><input type="range" id="m" min="200" max="800" step="25" value="300"></div>
+<div><label class="lab" for="k">Autovía sin parar a cargar <output id="o-k" data-prerender></output></label><input type="range" id="k" min="100" max="500" step="25" value="250"></div>
+<div><label class="lab" for="l">Largo máximo <output id="o-l" data-prerender></output></label><input type="range" id="l" min="3.7" max="5.1" step="0.05" value="5.1"></div>
+<div><label class="lab" for="m">Maletero mínimo <output id="o-m" data-prerender></output></label><input type="range" id="m" min="200" max="800" step="25" value="300"></div>
 <fieldset><legend>Lo que más te importa</legend><div class="opts"><label><input type="radio" name="o" value="equilibrio" checked><span>Equilibrio</span></label><label><input type="radio" name="o" value="precio"><span>Pagar menos</span></label><label><input type="radio" name="o" value="viaje"><span>Viajar</span></label><label><input type="radio" name="o" value="maletero"><span>Maletero</span></label></div></fieldset>
-</form><div aria-live="polite"><h2 class="res-titulo" id="t-res"></h2><p class="res-sub" id="su"></p><ol class="res-lista" id="li"></ol><p class="nota" id="no"></p></div></div></section>'''
+</form><div aria-live="polite"><h2 class="res-titulo" id="t-res" data-prerender></h2><p class="res-sub" id="su" data-prerender></p><ol class="res-lista" id="li" data-prerender></ol><p class="nota" id="no" data-prerender></p></div></div></section>'''
     js = '''<script src="/assets/guia.js?v=1"></script><script>
 (function(){var D=@@D@@,A=@@A@@,$=function(i){return document.getElementById(i)},f=$('f');
 function num(v){return v.toLocaleString('es-ES',{useGrouping:'always'})}

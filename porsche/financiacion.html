@@ -200,6 +200,18 @@
     <meta name="twitter:description" content="Calcula la cuota mensual de financiar un Porsche: introduce precio, entrada, plazo y TIN. Incluye financiación clásica y con cuota final (PCP), y resuelve las dudas más comunes sobre financiar un coche de lujo.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
 
@@ -255,7 +267,7 @@
 
                 <div class="form-group">
                     <label for="model-select">Precio de referencia (opcional)</label>
-                    <select id="model-select"></select>
+                    <select id="model-select" data-prerender><option value="">-- Introduce tu propio precio --</option><option value="77850">718 Cayman (Actual) (77.850 €)</option><option value="148500">911 Carrera (992.2) (148.500 €)</option><option value="85300">Macan Eléctrico (PPE) (85.300 €)</option><option value="107300">Cayenne E-Hybrid (E3.2) (107.300 €)</option><option value="127800">Panamera (972 4 E-Hybrid) (127.800 €)</option><option value="121000">Taycan (Restyling) (121.000 €)</option></select>
                 </div>
 
                 <div class="form-group">
@@ -302,24 +314,42 @@
                 <h2 class="card-title">Resultado</h2>
                 <div class="results-grid">
                     <div class="result-box highlight">
-                        <div id="result-monthly" class="value">-</div>
+                        <div id="result-monthly" data-prerender class="value">1693 €</div>
                         <div class="label">Cuota mensual</div>
                     </div>
                     <div class="result-box">
-                        <div id="result-interest" class="value">-</div>
+                        <div id="result-interest" data-prerender class="value">11.241 €</div>
                         <div class="label">Intereses totales</div>
                     </div>
                     <div class="result-box">
-                        <div id="result-total" class="value">-</div>
+                        <div id="result-total" data-prerender class="value">101.241 €</div>
                         <div class="label">Coste total</div>
                     </div>
                 </div>
 
-                <p id="savings-note" class="savings-note"></p>
+                <p id="savings-note" data-prerender class="savings-note">Pagando al contado te ahorrarías aproximadamente 11.241 € en intereses a lo largo de 48 meses.</p>
 
                 <div style="height: 260px; position: relative;"><canvas id="breakdown-chart" data-sin-tabla></canvas></div>
             </section>
         </main>
+
+        <section class="card content-section">
+            <h2>Cuánto se paga al mes por cada Porsche</h2>
+            <p>Cuotas calculadas con las condiciones que trae la calculadora por defecto. Es un ejemplo, no una oferta: cambia la entrada, el plazo o el TIN arriba para ver tu caso.</p>
+            <!-- estatico:financiacion -->
+        <div class="chart-data-scroll"><table>
+<caption>Cuota de cada Porsche con 20.000 € de entrada, 48 meses, un TIN del 7,5 % y sin cuota final</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Precio nuevo</th><th scope="col">Cuota al mes</th><th scope="col">Intereses</th><th scope="col">Total pagado</th></tr></thead>
+<tbody>
+<tr><th scope="row">718 Cayman (Actual)</th><td>77.850 €</td><td>1399 €</td><td>9290 €</td><td>87.140 €</td></tr>
+<tr><th scope="row">911 Carrera (992.2)</th><td>148.500 €</td><td>3107 €</td><td>20.635 €</td><td>169.135 €</td></tr>
+<tr><th scope="row">Macan Eléctrico (PPE)</th><td>85.300 €</td><td>1579 €</td><td>10.486 €</td><td>95.786 €</td></tr>
+<tr><th scope="row">Cayenne E-Hybrid (E3.2)</th><td>107.300 €</td><td>2111 €</td><td>14.019 €</td><td>121.319 €</td></tr>
+<tr><th scope="row">Panamera (972 4 E-Hybrid)</th><td>127.800 €</td><td>2606 €</td><td>17.311 €</td><td>145.111 €</td></tr>
+<tr><th scope="row">Taycan (Restyling)</th><td>121.000 €</td><td>2442 €</td><td>16.219 €</td><td>137.219 €</td></tr>
+</tbody></table></div>
+        <!-- /estatico:financiacion -->
+        </section>
 
         <section class="card content-section">
             <h2>¿Cómo funciona la financiación de un Porsche?</h2>
