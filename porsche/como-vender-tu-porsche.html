@@ -211,6 +211,18 @@
     <meta name="twitter:description" content="Cuánto se pide hoy por un Porsche como el tuyo, qué canal de venta te da más dinero (concesionario, compra profesional o particular), y los trámites legales en España: notificación a la DGT e ITP.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
 
@@ -266,7 +278,7 @@
 
                 <div class="form-group">
                     <label for="model-select">Modelo y generación</label>
-                    <select id="model-select"></select>
+                    <select id="model-select" data-prerender><option value="911-g">911 (Classic) G-Model</option><option value="911-964">911 (Classic) 964</option><option value="993">911 (Classic) 993</option><option value="911-996">911 996</option><option value="911-997-1">911 997.1</option><option value="911-997-2">911 997.2</option><option value="911-991">911 991.1</option><option value="911-991-2">911 991.2</option><option value="911-992">911 992</option><option value="boxster-986">Boxster 986</option><option value="boxster-987-1">Boxster 987.1</option><option value="cayman-987-1">Cayman 987.1</option><option value="boxster-987-2">Boxster 987.2</option><option value="cayman-987-2">Cayman 987.2</option><option value="boxster-981">Boxster 981</option><option value="cayman-981">Cayman 981</option><option value="boxster-718">Boxster 718</option><option value="cayman-718">Cayman 718</option><option value="cayenne-955">Cayenne 955/957</option><option value="cayenne-958">Cayenne 958</option><option value="cayenne-e3">Cayenne E3</option><option value="cayenne-e3-2">Cayenne E3.2</option><option value="macan-95b">Macan 95B.1</option><option value="macan-restyling">Macan Restyling</option><option value="macan-ev">Macan Eléctrico</option><option value="panamera-970">Panamera 970</option><option value="panamera-971">Panamera 971</option><option value="taycan-j1">Taycan J1</option></select>
                     <p class="hint">Son los mismos datos de nuestros <a href="/porsche/precio-segunda-mano">precios de segunda mano</a>.</p>
                 </div>
 
@@ -276,19 +288,59 @@
             <section class="card">
                 <h2 class="card-title">Lo que dicen los anuncios</h2>
                 <div id="trend-box" class="trend-box">
-                    <div id="trend-title" class="trend-title">Elige tu modelo</div>
-                    <div id="trend-detail" class="trend-detail">Si no carga el dato, está en los <a href="/porsche/precio-segunda-mano#price-table">precios por generación</a>.</div>
+                    <div id="trend-title" data-prerender class="trend-title">Se piden 96.000 € de mediana</div>
+                    <div id="trend-detail" data-prerender class="trend-detail">La mitad de los anuncios está entre 74.990 € y 129.900 €.</div>
                 </div>
 
                 <ul class="breakdown-list">
-                    <li><span class="item-label" id="label-ref">Mediana anterior</span><span id="line-ref" class="item-value">-</span></li>
-                    <li><span class="item-label" id="label-now">Mediana actual</span><span id="line-now" class="item-value">-</span></li>
-                    <li><span class="item-label">Anuncios recogidos</span><span id="line-n" class="item-value">-</span></li>
+                    <li><span class="item-label" id="label-ref" data-prerender>Mediana en octubre de 2026</span><span id="line-ref" data-prerender class="item-value">74.990 €</span></li>
+                    <li><span class="item-label" id="label-now" data-prerender>Mediana en diciembre de 2026</span><span id="line-now" data-prerender class="item-value">96.000 €</span></li>
+                    <li><span class="item-label">Anuncios recogidos</span><span id="line-n" data-prerender class="item-value">23</span></li>
                 </ul>
 
-                <p id="verdict-note" class="verdict-note"></p>
+                <p id="verdict-note" data-prerender class="verdict-note">Compara tu coche con anuncios de su misma versión, año y kilometraje.</p>
             </section>
         </main>
+
+        <section class="card content-section">
+            <h2>Cuánto se pide por cada Porsche</h2>
+            <p>Medianas de anuncios de coches usados en España. Son precios pedidos, no de venta.</p>
+            <!-- estatico:vender -->
+        <div class="chart-data-scroll"><table>
+<caption>Precio que se pide por cada Porsche usado (diciembre de 2026)</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Precio mediano</th><th scope="col">La mitad de los anuncios</th><th scope="col">Anuncios</th><th scope="col">Consejo al vender</th></tr></thead>
+<tbody>
+<tr><th scope="row">911 (Classic) G-Model</th><td>96.000 €</td><td>74.990 € a 129.900 €</td><td>23</td><td>–</td></tr>
+<tr><th scope="row">911 (Classic) 964</th><td>154.900 €</td><td>Muy pocos anuncios</td><td>8</td><td>–</td></tr>
+<tr><th scope="row">911 (Classic) 993</th><td>99.000 €</td><td>Muy pocos anuncios</td><td>3</td><td>–</td></tr>
+<tr><th scope="row">911 996</th><td>48.450 €</td><td>38.500 € a 61.242 €</td><td>38</td><td>Si el rodamiento IMS ya se ha sustituido, enseña la factura.</td></tr>
+<tr><th scope="row">911 997.1</th><td>67.945 €</td><td>54.996 € a 89.968 €</td><td>24</td><td>Documenta el estado del motor (bore scoring) para vender con confianza.</td></tr>
+<tr><th scope="row">911 997.2</th><td>92.500 €</td><td>76.000 € a 109.900 €</td><td>11</td><td>–</td></tr>
+<tr><th scope="row">911 991.1</th><td>93.750 €</td><td>85.625 € a 104.635 €</td><td>10</td><td>–</td></tr>
+<tr><th scope="row">911 991.2</th><td>119.180 €</td><td>104.100 € a 160.625 €</td><td>22</td><td>Si se ha cambiado la bomba de agua, enseña la factura.</td></tr>
+<tr><th scope="row">911 992</th><td>199.900 €</td><td>157.500 € a 269.900 €</td><td>59</td><td>–</td></tr>
+<tr><th scope="row">Boxster 986</th><td>17.000 €</td><td>14.695 € a 19.750 €</td><td>21</td><td>–</td></tr>
+<tr><th scope="row">Boxster 987.1</th><td>28.545 €</td><td>25.175 € a 31.372 €</td><td>16</td><td>Un informe de aceite o una boroscopia despeja las dudas sobre bore scoring.</td></tr>
+<tr><th scope="row">Cayman 987.1</th><td>29.700 €</td><td>Muy pocos anuncios</td><td>6</td><td>Un informe de aceite o una boroscopia despeja las dudas sobre bore scoring.</td></tr>
+<tr><th scope="row">Boxster 987.2</th><td>55.000 €</td><td>Muy pocos anuncios</td><td>5</td><td>–</td></tr>
+<tr><th scope="row">Cayman 987.2</th><td>37.000 €</td><td>Muy pocos anuncios</td><td>5</td><td>–</td></tr>
+<tr><th scope="row">Boxster 981</th><td>54.900 €</td><td>49.000 € a 61.700 €</td><td>19</td><td>Un informe de aceite o una boroscopia despeja las dudas sobre bore scoring.</td></tr>
+<tr><th scope="row">Cayman 981</th><td>60.400 €</td><td>47.250 € a 70.750 €</td><td>13</td><td>Un informe de aceite o una boroscopia despeja las dudas sobre bore scoring.</td></tr>
+<tr><th scope="row">Boxster 718</th><td>70.995 €</td><td>63.674 € a 79.242 €</td><td>30</td><td>–</td></tr>
+<tr><th scope="row">Cayman 718</th><td>103.023 €</td><td>68.492 € a 123.672 €</td><td>32</td><td>–</td></tr>
+<tr><th scope="row">Cayenne 955/957</th><td>15.000 €</td><td>11.095 € a 19.994 €</td><td>69</td><td>El comprador mirará el mantenimiento: reúne todas las facturas.</td></tr>
+<tr><th scope="row">Cayenne 958</th><td>30.000 €</td><td>21.997 € a 35.999 €</td><td>146</td><td>–</td></tr>
+<tr><th scope="row">Cayenne E3</th><td>63.137 €</td><td>55.445 € a 73.925 €</td><td>245</td><td>–</td></tr>
+<tr><th scope="row">Cayenne E3.2</th><td>109.990 €</td><td>91.900 € a 135.900 €</td><td>175</td><td>–</td></tr>
+<tr><th scope="row">Macan 95B.1</th><td>34.990 €</td><td>31.990 € a 39.900 €</td><td>184</td><td>Si se ha revisado la caja de transferencia, enseña la factura.</td></tr>
+<tr><th scope="row">Macan Restyling</th><td>53.295 €</td><td>44.498 € a 64.925 €</td><td>214</td><td>–</td></tr>
+<tr><th scope="row">Macan Eléctrico</th><td>86.200 €</td><td>78.475 € a 94.750 €</td><td>32</td><td>–</td></tr>
+<tr><th scope="row">Panamera 970</th><td>32.945 €</td><td>25.250 € a 41.000 €</td><td>80</td><td>–</td></tr>
+<tr><th scope="row">Panamera 971</th><td>67.400 €</td><td>54.399 € a 79.999 €</td><td>159</td><td>–</td></tr>
+<tr><th scope="row">Taycan J1</th><td>73.800 €</td><td>61.900 € a 85.000 €</td><td>95</td><td>–</td></tr>
+</tbody></table></div>
+        <!-- /estatico:vender -->
+        </section>
 
         <section class="card content-section">
             <h2>Los 3 canales para vender tu Porsche</h2>

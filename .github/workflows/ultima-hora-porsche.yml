@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# Mismo grupo que actualiza-tendencias-rss.yml: los dos escriben tendencias.html y noticias.html
+concurrency:
+  group: actualiza-tendencias-rss
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
@@ -24,11 +29,15 @@ jobs:
       - name: Actualizar bloque de última hora desde el RSS
         run: node scripts/actualiza-ultima-hora.js
 
+      - name: Pasar el archivo de noticias al HTML estático (para rastreadores sin JS)
+        continue-on-error: true # si falla el navegador, se publica igual el dato nuevo
+        run: python3 scripts/prerender_porsche.py noticias
+
       - name: Commit y push si hay cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add porsche/tendencias.html porsche/noticias-historico.json sitemap.xml
+          git add porsche/noticias.html _data/noticias_modelo.json porsche/tendencias.html porsche/noticias-historico.json sitemap.xml
           if git diff --cached --quiet; then
             echo "Sin cambios, no se hace commit."
           else

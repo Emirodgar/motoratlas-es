@@ -61,36 +61,4 @@
     });
   }), { rootMargin: '-30% 0px -65%' });
   $$('main section[id]').forEach(s => ver.observe(s));
-
-  // --- Noticias: archivo editorial etiquetado por modelo; si falla, tarjetas de /porsche/tendencias ---
-  const lista = $('#lista-noticias'), modelo = document.body.dataset.newsModel;
-  const claves = document.body.dataset.newsKeywords.toLowerCase().split(',').map(k => k.trim()).filter(Boolean);
-  const fecha = iso => {
-    const d = new Date(iso);
-    return isNaN(d) ? '' : d.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
-  };
-  async function editorial() {
-    const r = await fetch('/porsche/tendencias-editorial.json');
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const items = (await r.json()).filter(i => (i.models || []).includes(modelo))
-      .sort((a, b) => new Date(b.published) - new Date(a.published)).slice(0, 3);
-    if (items.length) $('#ver-noticias').href = '/porsche/tendencias?modelo=' + encodeURIComponent(modelo);
-    return items.map(i => `<li><time datetime="${esc(i.published)}">${esc([i.source, fecha(i.published)].filter(Boolean).join(', '))}</time>
-      <h3><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.headline)}</a></h3><p>${esc(i.excerpt)}</p>
-      ${i.impact ? `<p><b>Nuestra lectura:</b> ${esc(i.impact)}</p>` : ''}</li>`);
-  }
-  async function tarjetas() {
-    const r = await fetch('/porsche/tendencias');
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const doc = new DOMParser().parseFromString(await r.text(), 'text/html');
-    const t = (c, s) => { const e = c.querySelector(s); return esc(e ? e.textContent : ''); };
-    return [...doc.querySelectorAll('#news-container .news-card')]
-      .filter(c => claves.some(k => c.textContent.toLowerCase().includes(k))).slice(0, 3)
-      .map(c => `<li><time>${t(c, '.source')}</time><h3>${t(c, 'h3')}</h3><p>${t(c, '.excerpt')}</p></li>`);
-  }
-  (async () => {
-    let items = await editorial().catch(() => []);
-    if (!items.length) items = await tarjetas().catch(() => []);
-    lista.innerHTML = items.join('') || '<li><p>Por ahora no hay noticias específicas sobre este modelo.</p></li>';
-  })();
 })();

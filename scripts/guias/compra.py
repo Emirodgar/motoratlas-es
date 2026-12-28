@@ -48,14 +48,14 @@ def genera():
     print('cruces', cruce, cruce_h, cruce_dg, {k: round(v) for k, v in eq.items()})
 
     tool = f'''<section class="tool" id="selector" aria-labelledby="t-res"><div class="wrap"><form id="f">
-<div><label class="lab" for="km">Kilómetros al año <output id="o-km"></output></label><input type="range" id="km" min="3000" max="50000" step="1000" value="12000"></div>
+<div><label class="lab" for="km">Kilómetros al año <output id="o-km" data-prerender></output></label><input type="range" id="km" min="3000" max="50000" step="1000" value="12000"></div>
 <fieldset><legend>¿Puedes cargar en casa o en el trabajo?</legend><div class="opts"><label><input type="radio" name="c" value="1" checked><span>Sí</span></label><label><input type="radio" name="c" value="0"><span>No</span></label></div></fieldset>
 <fieldset><legend>¿Por dónde te mueves?</legend><div class="opts"><label><input type="radio" name="u" value="ciudad"><span>Ciudad</span></label><label><input type="radio" name="u" value="mixto" checked><span>De todo</span></label><label><input type="radio" name="u" value="carretera"><span>Carretera</span></label></div></fieldset>
 <fieldset><legend>Viajes de más de 300 km</legend><div class="opts"><label><input type="radio" name="v" value="0"><span>Casi nunca</span></label><label><input type="radio" name="v" value="1" checked><span>Algunos al año</span></label><label><input type="radio" name="v" value="2"><span>Cada mes</span></label></div></fieldset>
 <fieldset><legend>¿Entras en Madrid o Barcelona?</legend><div class="opts"><label><input type="radio" name="z" value="1"><span>Sí, a menudo</span></label><label><input type="radio" name="z" value="0" checked><span>No</span></label></div></fieldset>
-<div><label class="lab" for="p">Presupuesto <output id="o-p"></output></label><input type="range" id="p" min="12000" max="90000" step="1000" value="28000"></div>
-<div><label class="lab" for="a">Años que lo tendrás <output id="o-a"></output></label><input type="range" id="a" min="3" max="10" step="1" value="5"></div>
-</form><div aria-live="polite"><h2 class="res-titulo" id="t-res"></h2><p class="res-sub" id="su"></p><ol class="res-lista" id="li"></ol><p class="nota" id="no"></p></div></div></section>'''
+<div><label class="lab" for="p">Presupuesto <output id="o-p" data-prerender></output></label><input type="range" id="p" min="12000" max="90000" step="1000" value="28000"></div>
+<div><label class="lab" for="a">Años que lo tendrás <output id="o-a" data-prerender></output></label><input type="range" id="a" min="3" max="10" step="1" value="5"></div>
+</form><div aria-live="polite"><h2 class="res-titulo" id="t-res" data-prerender></h2><p class="res-sub" id="su" data-prerender></p><ol class="res-lista" id="li" data-prerender></ol><p class="nota" id="no" data-prerender></p></div></div></section>'''
     js = '''<script src="/assets/guia.js?v=1"></script><script>
 (function(){var M=@@M@@,N={gas:'Gasolina',die:'Diésel',hev:'Híbrido',phev:'Híbrido enchufable',bev:'Eléctrico'},$=function(i){return document.getElementById(i)},f=$('f');
 // Valor a los n años: dato Ganvam a los tres y, después, el ritmo de la tabla de Hacienda (39 % a los cinco años, 19 % a los nueve...)

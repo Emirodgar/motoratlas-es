@@ -200,6 +200,18 @@
     <meta name="twitter:description" content="Compara la silueta, la longitud, la anchura, la altura, la distancia entre ejes, el peso y el maletero de los principales Porsche: 911 (992, 997 y clásico G-Model), 718 Cayman, Taycan, Panamera, Macan y Cayenne.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
     <!-- marco:cabecera -->
@@ -253,12 +265,12 @@
             <div class="selector-grid">
                 <div class="selector-column">
                     <label for="car-a-select">Coche A (Base )</label>
-                    <select id="car-a-select"></select>
+                    <select id="car-a-select" data-prerender><option value="911_992">911 Carrera (992)</option><option value="911_997">911 Carrera (997 )</option><option value="911_G">911 Clásico (G-Model )</option><option value="718_cayman">718 Cayman (982 )</option><option value="taycan">Taycan</option><option value="panamera">Panamera (G2 )</option><option value="macan">Macan</option><option value="cayenne">Cayenne</option></select>
                     <div class="legend"><div id="legend-a" class="legend-box"></div><span>Silueta base</span></div>
                 </div>
                 <div class="selector-column">
                     <label for="car-b-select">Coche B (Superpuesto)</label>
-                    <select id="car-b-select"></select>
+                    <select id="car-b-select" data-prerender><option value="911_992">911 Carrera (992)</option><option value="911_997">911 Carrera (997 )</option><option value="911_G">911 Clásico (G-Model )</option><option value="718_cayman">718 Cayman (982 )</option><option value="taycan">Taycan</option><option value="panamera">Panamera (G2 )</option><option value="macan">Macan</option><option value="cayenne">Cayenne</option></select>
                     <div class="legend"><div id="legend-b" class="legend-box"></div><span>Silueta superpuesta</span></div>
                 </div>
             </div>
@@ -269,13 +281,13 @@
             <div class="comparison-grid">
                 <div class="visual-container">
                     <h3 style="text-align: center;">Vista Lateral</h3>
-                    <img id="side-view-a" src="" alt="Coche A - Vista Lateral">
-                    <img id="side-view-b" class="car-b" src="" alt="Coche B - Vista Lateral">
+                    <img id="side-view-a" src="/img/Modelos/911992-lateral.webp" alt="Coche A - Vista Lateral">
+                    <img id="side-view-b" class="car-b" src="/img/Modelos/cayman-lateral.webp" alt="Coche B - Vista Lateral">
                 </div>
                 <div class="visual-container">
                     <h3 style="text-align: center;">Vista Frontal</h3>
-                    <img id="front-view-a" src="" alt="Coche A - Vista Frontal">
-                    <img id="front-view-b" class="car-b" src="" alt="Coche B - Vista Frontal">
+                    <img id="front-view-a" src="/img/Modelos/911992-frontal.webp" alt="Coche A - Vista Frontal">
+                    <img id="front-view-b" class="car-b" src="/img/Modelos/cayman-frontal.webp" alt="Coche B - Vista Frontal">
                 </div>
             </div>
         </div>
@@ -287,52 +299,72 @@
                 <thead>
                     <tr>
                         <th>Dimensión</th>
-                        <th id="header-a">Coche A</th>
-                        <th id="header-b">Coche B</th>
+                        <th id="header-a" data-prerender>911 Carrera (992)</th>
+                        <th id="header-b" data-prerender>718 Cayman (982 )</th>
                         <th>Diferencia (B vs A)</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>Longitud</td>
-                        <td id="length-a"></td>
-                        <td id="length-b"></td>
-                        <td id="length-diff"></td>
+                        <td id="length-a" data-prerender>4.52 m</td>
+                        <td id="length-b" data-prerender>4.38 m</td>
+                        <td id="length-diff" data-prerender>-14.0 cm</td>
                     </tr>
                     <tr>
                         <td>Anchura</td>
-                        <td id="width-a"></td>
-                        <td id="width-b"></td>
-                        <td id="width-diff"></td>
+                        <td id="width-a" data-prerender>1.85 m</td>
+                        <td id="width-b" data-prerender>1.80 m</td>
+                        <td id="width-diff" data-prerender>-5.1 cm</td>
                     </tr>
                     <tr>
                         <td>Altura</td>
-                        <td id="height-a"></td>
-                        <td id="height-b"></td>
-                        <td id="height-diff"></td>
+                        <td id="height-a" data-prerender>1.30 m</td>
+                        <td id="height-b" data-prerender>1.29 m</td>
+                        <td id="height-diff" data-prerender>-0.3 cm</td>
                     </tr>
                     <tr>
                         <td>Distancia entre ejes</td>
-                        <td id="wheelbase-a"></td>
-                        <td id="wheelbase-b"></td>
-                        <td id="wheelbase-diff"></td>
+                        <td id="wheelbase-a" data-prerender>2.45 m</td>
+                        <td id="wheelbase-b" data-prerender>2.48 m</td>
+                        <td id="wheelbase-diff" data-prerender>+2.5 cm</td>
                     </tr>
                     <tr>
                         <td>Peso (aprox.)</td>
-                        <td id="weight-a"></td>
-                        <td id="weight-b"></td>
-                        <td id="weight-diff"></td>
+                        <td id="weight-a" data-prerender>1505 kg</td>
+                        <td id="weight-b" data-prerender>1420 kg</td>
+                        <td id="weight-diff" data-prerender>-85 kg</td>
                     </tr>
                     <tr>
                         <td>Maletero (aprox.)</td>
-                        <td id="boot-a"></td>
-                        <td id="boot-b"></td>
-                        <td id="boot-diff"></td>
+                        <td id="boot-a" data-prerender>132 L</td>
+                        <td id="boot-b" data-prerender>275 L</td>
+                        <td id="boot-diff" data-prerender>+143 L</td>
                     </tr>
                 </tbody>
             </table>
             </div>
         </div>
+
+        <section class="card content-section">
+            <h2>Medidas de todos los Porsche</h2>
+            <p>Longitud, anchura, altura, batalla, peso y maletero de los ocho modelos que puedes superponer arriba.</p>
+            <!-- estatico:dimensiones -->
+        <div class="chart-data-scroll"><table>
+<caption>Medidas, peso y maletero de cada Porsche</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Longitud</th><th scope="col">Anchura</th><th scope="col">Altura</th><th scope="col">Batalla</th><th scope="col">Peso</th><th scope="col">Maletero</th></tr></thead>
+<tbody>
+<tr><th scope="row">911 Carrera (992)</th><td>4,52 m</td><td>1,85 m</td><td>1,30 m</td><td>2,45 m</td><td>1505 kg</td><td>132 l</td></tr>
+<tr><th scope="row">911 Carrera (997)</th><td>4,43 m</td><td>1,81 m</td><td>1,31 m</td><td>2,35 m</td><td>1425 kg</td><td>135 l</td></tr>
+<tr><th scope="row">911 Clásico (G-Model)</th><td>4,29 m</td><td>1,65 m</td><td>1,31 m</td><td>2,27 m</td><td>1160 kg</td><td>115 l</td></tr>
+<tr><th scope="row">718 Cayman (982)</th><td>4,38 m</td><td>1,80 m</td><td>1,29 m</td><td>2,48 m</td><td>1420 kg</td><td>275 l</td></tr>
+<tr><th scope="row">Taycan</th><td>4,96 m</td><td>1,97 m</td><td>1,38 m</td><td>2,90 m</td><td>2295 kg</td><td>488 l</td></tr>
+<tr><th scope="row">Panamera (G2)</th><td>5,05 m</td><td>1,94 m</td><td>1,42 m</td><td>2,95 m</td><td>1995 kg</td><td>494 l</td></tr>
+<tr><th scope="row">Macan</th><td>4,73 m</td><td>1,92 m</td><td>1,62 m</td><td>2,81 m</td><td>1795 kg</td><td>488 l</td></tr>
+<tr><th scope="row">Cayenne</th><td>4,93 m</td><td>1,98 m</td><td>1,70 m</td><td>2,90 m</td><td>2135 kg</td><td>772 l</td></tr>
+</tbody></table></div>
+        <!-- /estatico:dimensiones -->
+        </section>
 
         <section class="card content-section">
             <h2>¿Por qué importan las dimensiones a la hora de elegir un Porsche?</h2>
@@ -447,6 +479,7 @@
         const selectB = document.getElementById('car-b-select');
 
         function populateSelectors() {
+            selectA.innerHTML = selectB.innerHTML = ''; // traen las opciones ya escritas en el HTML
             Object.keys(carData).forEach(key => {
                 const optionA = new Option(carData[key].name, key);
                 const optionB = new Option(carData[key].name, key);

@@ -110,18 +110,18 @@ def genera():
 <fieldset><legend>Antigüedad</legend><div class="opts">
 <label><input type="radio" name="a" value="0" checked><span>Nuevo</span></label><label><input type="radio" name="a" value="5"><span>5 años</span></label>
 <label><input type="radio" name="a" value="10"><span>10 años o más</span></label></div></fieldset>
-<div><label class="lab" for="v">Valor del coche hoy <output id="o-v"></output></label><input type="range" id="v" min="2000" max="100000" step="1000" value="25000"></div>
-<div><label class="lab" for="km">Kilómetros al año <output id="o-km"></output></label><input type="range" id="km" min="2000" max="40000" step="1000" value="12000"></div>
-<div><label class="lab" for="sg">Tu seguro al año <output id="o-sg"></output></label><input type="range" id="sg" min="150" max="2500" step="1" value="{MO['seguro']}"></div>
+<div><label class="lab" for="v">Valor del coche hoy <output id="o-v" data-prerender></output></label><input type="range" id="v" min="2000" max="100000" step="1000" value="25000"></div>
+<div><label class="lab" for="km">Kilómetros al año <output id="o-km" data-prerender></output></label><input type="range" id="km" min="2000" max="40000" step="1000" value="12000"></div>
+<div><label class="lab" for="sg">Tu seguro al año <output id="o-sg" data-prerender></output></label><input type="range" id="sg" min="150" max="2500" step="1" value="{MO['seguro']}"></div>
 <div><label class="lab" for="c">Ciudad (impuesto de circulación)</label><select id="c">{ops_c}</select></div>
 <div><label class="lab" for="p">Potencia fiscal</label><select id="p"><option value="0">Menos de 8 CVF</option><option value="1" selected>De 8 a 11,99 CVF</option><option value="2">De 12 a 15,99 CVF</option><option value="3">De 16 a 19,99 CVF</option><option value="4">20 CVF o más</option></select></div>
 <div><label class="lab" for="i">Comunidad (ITV)</label><select id="i">{ops_i}</select></div>
-<div><label class="lab" for="g">Garaje al mes <output id="o-g"></output></label><input type="range" id="g" min="0" max="250" step="5" value="0"></div>
+<div><label class="lab" for="g">Garaje al mes <output id="o-g" data-prerender></output></label><input type="range" id="g" min="0" max="250" step="5" value="0"></div>
 <fieldset id="recarga" hidden><legend>¿Dónde cargas?</legend><div class="opts"><label><input type="radio" name="r" value="casa" checked><span>En casa</span></label><label><input type="radio" name="r" value="pub"><span>En la calle</span></label></div></fieldset>
 </form>
 <div aria-live="polite"><h2 class="res-titulo" id="t-calc">Tu coche cuesta al año</h2>
-<p class="total"><strong id="tot"></strong><span id="mes"></span></p><div class="barras" id="b"></div>
-<p class="nota" id="n"></p></div></div></section>'''
+<p class="total"><strong id="tot" data-prerender></strong><span id="mes" data-prerender></span></p><div class="barras" id="b" data-prerender></div>
+<p class="nota" id="n" data-prerender></p></div></div></section>'''
 
     js = '''<script src="/assets/guia.js?v=1"></script><script>
 (function(){

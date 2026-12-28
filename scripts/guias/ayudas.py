@@ -85,14 +85,14 @@ def genera():
 <label><input type="radio" name="tipo" value="bev" checked><span>Eléctrico</span></label>
 <label><input type="radio" name="tipo" value="phev"><span>Enchufable</span></label>
 <label><input type="radio" name="tipo" value="otro"><span>Híbrido, gasolina o diésel</span></label></div></fieldset>
-<div><label class="lab" for="precio">Precio con impuestos <output id="o-precio"></output></label>
+<div><label class="lab" for="precio">Precio con impuestos <output id="o-precio" data-prerender></output></label>
 <input type="range" id="precio" min="12000" max="80000" step="500" value="30000"></div>
 <fieldset><legend>¿Dónde se fabrica?</legend><div class="opts">
 <label><input type="radio" name="ue" value="0"><span>Fuera de la UE</span></label>
 <label><input type="radio" name="ue" value="15" checked><span>En la UE</span></label>
 <label><input type="radio" name="ue" value="25"><span>UE, batería incluida</span></label></div></fieldset>
 <div><label class="lab" for="ccaa">Comunidad donde vives</label><select id="ccaa">{opts}</select></div>
-<div><label class="lab" for="punto">Coste del punto de recarga <output id="o-punto"></output></label>
+<div><label class="lab" for="punto">Coste del punto de recarga <output id="o-punto" data-prerender></output></label>
 <input type="range" id="punto" min="0" max="4000" step="100" value="0"></div>
 <fieldset id="f-pago" hidden><legend>¿Pagaste al menos el 25 % del coche en 2026?</legend><div class="opts">
 <label><input type="radio" name="pago" value="0" checked><span>No</span></label>
@@ -100,7 +100,7 @@ def genera():
 </form>
 <div aria-live="polite"><h2 class="res-titulo" id="t-calc">Lo que puedes pedir</h2>
 <p class="res-sub">Compra nueva de un particular, no vinculada a una actividad económica.</p>
-<ul class="res-lista" id="res"></ul></div>
+<ul class="res-lista" id="res" data-prerender></ul></div>
 </div></section>'''
 
     js = '''<script src="/assets/guia.js?v=1"></script><script>

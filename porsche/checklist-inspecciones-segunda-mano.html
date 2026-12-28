@@ -197,6 +197,18 @@
     <meta name="twitter:description" content="Checklist de inspección gratuita y personalizada por modelo y generación de Porsche (911, 718, Cayenne, Macan, Panamera, Taycan y clásicos Transaxle): puntos críticos, fallos comunes y documentación a revisar antes de comprar de segunda mano. Guarda tu progreso automáticamente.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
 
@@ -252,11 +264,11 @@
                 <div class="selector-container">
                     <div class="control-group">
                         <label for="model-select">Modelo</label>
-                        <select id="model-select"></select>
+                        <select id="model-select" data-prerender><option value="911">911</option><option value="Cayman/Boxster">Cayman/Boxster</option><option value="Cayenne">Cayenne</option><option value="Panamera">Panamera</option><option value="Macan">Macan</option><option value="Taycan">Taycan</option><option value="Transaxle (924/944/968)">Transaxle (924/944/968)</option></select>
                     </div>
                     <div class="control-group">
                         <label for="generation-select">Generación</label>
-                        <select id="generation-select"></select>
+                        <select id="generation-select" data-prerender><option value="964 (1989-1994)">964 (1989-1994)</option><option value="993 (1995-1998)">993 (1995-1998)</option><option value="996 (1998-2004 )">996 (1998-2004 )</option><option value="997.1 (2005-2008)">997.1 (2005-2008)</option><option value="997.2 (2009-2012)">997.2 (2009-2012)</option><option value="991.1 (2012-2015)">991.1 (2012-2015)</option><option value="991.2 (2016-2019)">991.2 (2016-2019)</option><option value="992 (2019-Hoy)">992 (2019-Hoy)</option></select>
                     </div>
                 </div>
             </div>
@@ -264,15 +276,176 @@
             <div class="card">
                 <h2 class="card-title">2. Checklist de inspección personalizada</h2>
                 <div class="progress-header">
-                    <span class="progress-count" id="progress-count">0 / 0 completado</span>
+                    <span class="progress-count" id="progress-count" data-prerender>0 / 21 completado</span>
                     <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-bar-fill"></div></div>
                     <button type="button" class="reset-btn" id="reset-btn">Reiniciar checklist</button>
                 </div>
-                <div id="checklist-container" class="checklist">
-                    <!-- La checklist se generará aquí -->
-                </div>
+                <div id="checklist-container" data-prerender class="checklist"><h3 class="category-title">🚨 Puntos Críticos Específicos</h3><ul><li><input type="checkbox" data-item-key="0"><label>Revisar fugas de aceite en motor y culata; el diseño sin juntas de este motor hace casi inevitable alguna fuga leve, pero un goteo activo indica que hace falta un re-sellado completo (3.000-8.000 €).</label></li>
+<li><input type="checkbox" data-item-key="1"><label>Comprobar el estado de los brazos de suspensión, propensos a agrietarse con la edad.</label></li></ul><h3 class="category-title">🔧 Problemas Comunes Conocidos</h3><ul><li><input type="checkbox" data-item-key="2"><label>Verificar el funcionamiento del aire acondicionado, poco efectivo incluso de serie.</label></li>
+<li><input type="checkbox" data-item-key="3"><label>Revisar bajos y pasos de rueda en busca de óxido si el coche no ha estado en garaje.</label></li></ul><h3 class="category-title">📄 Documentación Esencial</h3><ul><li><input type="checkbox" data-item-key="4"><label>Libro de mantenimiento sellado y al día.</label></li>
+<li><input type="checkbox" data-item-key="5"><label>Facturas de reparaciones importantes (IMS, embrague, bore scoring, suspensión neumática, etc.).</label></li>
+<li><input type="checkbox" data-item-key="6"><label>Informe de la DGT para verificar dueños y cargas.</label></li>
+<li><input type="checkbox" data-item-key="7"><label>ITV en vigor y reportes de inspecciones pasadas.</label></li></ul><h3 class="category-title">✅ Inspección General del Vehículo</h3><ul><li><input type="checkbox" data-item-key="8"><label>Inspeccionar la pintura en busca de diferencias de tono (posible golpe).</label></li>
+<li><input type="checkbox" data-item-key="9"><label>Revisar el estado de los neumáticos (desgaste uniforme, fecha de fabricación).</label></li>
+<li><input type="checkbox" data-item-key="10"><label>Comprobar el estado de los discos y pastillas de freno.</label></li>
+<li><input type="checkbox" data-item-key="11"><label>Verificar que todos los cristales sean originales (mismo logo y fecha).</label></li>
+<li><input type="checkbox" data-item-key="12"><label>Probar TODOS los botones, luces y funciones eléctricas.</label></li>
+<li><input type="checkbox" data-item-key="13"><label>Revisar el desgaste del asiento del conductor, volante y pomo.</label></li>
+<li><input type="checkbox" data-item-key="14"><label>Comprobar el funcionamiento del aire acondicionado (que enfríe de verdad).</label></li>
+<li><input type="checkbox" data-item-key="15"><label>Buscar olores a humedad o moho.</label></li></ul><h3 class="category-title">🛣️ Prueba de Carretera</h3><ul><li><input type="checkbox" data-item-key="16"><label>Arrancar el motor en frío (sin que el vendedor lo haya puesto en marcha antes) y escuchar ruidos anómalos.</label></li>
+<li><input type="checkbox" data-item-key="17"><label>Probar todos los modos de conducción y, si tiene cambio manual, todas las marchas incluida la reversa.</label></li>
+<li><input type="checkbox" data-item-key="18"><label>Frenar con firmeza en línea recta: el coche no debe tirar hacia ningún lado.</label></li>
+<li><input type="checkbox" data-item-key="19"><label>Circular sobre baches o adoquinado para detectar ruidos en la suspensión o la dirección.</label></li>
+<li><input type="checkbox" data-item-key="20"><label>Verificar que no vibre el volante ni la carrocería a partir de 100-120 km/h.</label></li></ul></div>
             </div>
         </main>
+
+        <section class="card content-section">
+            <h2>Qué revisar en cada generación de Porsche</h2>
+            <p>Los fallos conocidos de cada modelo y generación, para llevarlos vistos antes de ir a ver el coche. A estos puntos se suman la documentación, la inspección general y la prueba de carretera de la lista de arriba.</p>
+            <!-- estatico:checklist -->
+        <details class="chart-data">
+<summary>Qué revisar en un Porsche 911 usado</summary>
+<h3>911 964 (1989-1994)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Revisar fugas de aceite en motor y culata; el diseño sin juntas de este motor hace casi inevitable alguna fuga leve, pero un goteo activo indica que hace falta un re-sellado completo (3.000-8.000 €).</li><li>Comprobar el estado de los brazos de suspensión, propensos a agrietarse con la edad.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar el funcionamiento del aire acondicionado, poco efectivo incluso de serie.</li><li>Revisar bajos y pasos de rueda en busca de óxido si el coche no ha estado en garaje.</li></ul>
+<h3>911 993 (1995-1998)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Comprobar si se enciende la luz de Check Engine por acumulación de carbonilla en los conductos de aire secundario (SAI); no es grave pero la limpieza es cara (800-2.000 €).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar el estado de la carrocería galvanizada (muy resistente, pero comprobar zonas con impactos o repintados).</li><li>Comprobar el funcionamiento del techo en versiones Targa o Cabriolet.</li></ul>
+<h3>911 996 (1998-2004)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Preguntar y pedir facturas sobre el cambio preventivo del rodamiento IMS. Si no hay pruebas, asumir que hay que hacerlo (coste ~€2.500).</li><li>Revisar si hay fugas de aceite en el retén del cigüeñal (RMS). Mancha de aceite entre motor y caja de cambios.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar si el tanque de expansión del refrigerante tiene fisuras o está amarillento.</li><li>Verificar que la pantalla del climatizador y del ordenador de a bordo no haya perdido píxeles.</li><li>Asegurarse de que los faros no estén empañados o amarillentos (muy común).</li></ul>
+<h3>911 997.1 (2005-2008)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>¡IMPRESCINDIBLE! Pedir una inspección con boroscopio para detectar 'Bore Scoring' (rayado de cilindros). Buscar humo azulado en el escape al arrancar en frío.</li><li>Aunque menos probable que en el 996, verificar el estado del rodamiento IMS (solo en modelos hasta 2006).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar el desgaste de los botones del climatizador y la radio (se pelan con facilidad).</li><li>Comprobar si hay fugas en los amortiguadores (especialmente si tiene PASM).</li><li>Escuchar si la bomba de la dirección asistida hace ruidos extraños.</li></ul>
+<h3>911 997.2 (2009-2012)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Preguntar por el historial de la bomba de combustible de alta presión (DFI); es un fallo conocido de los primeros motores de inyección directa (1.000-1.800 € reparar).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Motor 9A1 mucho más fiable que el 997.1; céntrate en el desgaste normal de embrague, frenos y neumáticos.</li><li>Comprobar el funcionamiento de la caja PDK si la lleva.</li></ul>
+<h3>911 991.1 (2012-2015)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>En coches con PDK, probar cambios de marcha bruscos (en modo Sport Plus) para detectar tirones o fallos en la mecatrónica.</li><li>Pedir análisis de aceite o boroscopia para descartar rayado de cilindros en motores 3.4L/3.8L; menos frecuente que en el 997.1 pero real.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar el correcto funcionamiento de las válvulas de cambio del escape deportivo (PSE), a veces se atascan.</li><li>Comprobar si los soportes dinámicos del motor (si los equipa) presentan fugas.</li><li>Revisar el sistema de elevación del eje delantero (LIFT) si lo tiene, es propenso a fallos.</li></ul>
+<h3>911 991.2 (2016-2019)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Buscar fugas de refrigerante en la bomba de agua, sobre todo en coches de 2017 y 2018, y pedir la factura si ya se ha cambiado.</li><li>Revisar el funcionamiento del turbo (motores turboalimentados de serie desde esta generación); vigilar humos, silbidos o pérdida de potencia progresiva.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar que el software del sistema PCM esté actualizado.</li><li>Verificar el estado de los intercoolers y sus conductos, más numerosos que en generaciones atmosféricas.</li></ul>
+<h3>911 992 (2019-Hoy)</h3>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar que el software del sistema PCM (infoentretenimiento) esté en su última versión.</li><li>Comprobar el funcionamiento de las ayudas a la conducción (Lane Keep, crucero adaptativo) si las lleva.</li><li>Verificar que la garantía de fábrica o extendida siga vigente; a esta edad suele ser el caso.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Cayman/Boxster usado</summary>
+<h3>Cayman/Boxster 986 (1997-2004)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Igual que el 996: pedir historial o presupuestar el cambio preventivo del rodamiento IMS (~2.000-2.500 €) en modelos hasta 2006.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar la capota y sus desagües para evitar filtraciones que dañen la centralita, situada bajo el asiento.</li><li>Comprobar el estado de los faros (empañamiento habitual).</li></ul>
+<h3>Cayman/Boxster 987.1 (2005-2008)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Mismos puntos críticos que el 997.1: Inspección con boroscopio para 'Bore Scoring' es OBLIGATORIA.</li><li>Verificar historial del IMS en modelos hasta 2006.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar el estado de los cables de la palanca de cambios (pueden romperse).</li><li>En Boxster, revisar el estado de la capota y los desagües para evitar inundaciones en la centralita (debajo del asiento).</li></ul>
+<h3>Cayman/Boxster 987.2 (2009-2012)</h3>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Motor 9A1 mucho más fiable que el 987.1 (sin IMS y con mucho menos riesgo de bore scoring); céntrate en el desgaste general y el historial de mantenimiento.</li><li>Revisar la capota en las versiones Boxster.</li></ul>
+<h3>Cayman/Boxster 981 (2012-2016)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Pedir análisis de aceite o boroscopia para descartar rayado de cilindros en los motores 3.4L, que comparten arquitectura con el 991.1; menos frecuente que en el 987.1 pero conviene descartarlo.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar el funcionamiento del techo eléctrico.</li><li>Comprobar el estado de los amortiguadores PASM si los lleva.</li></ul>
+<h3>Cayman/Boxster 718 (2017-Hoy)</h3>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Preguntar por el historial de cambios de aceite; los motores turbo son más sensibles.</li><li>Escuchar si hay ruidos o silbidos anómalos del turbo.</li><li>Verificar el estado de la bomba de agua, algunos fallos prematuros reportados.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Cayenne usado</summary>
+<h3>Cayenne 955/957 (2003-2010)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>¡MUY IMPORTANTE! Verificar si las tuberías de refrigerante de plástico han sido reemplazadas por las de aluminio. Si no, es una reparación inminente y necesaria.</li><li>En modelos Turbo/S, buscar síntomas de 'Bore Scoring' (similar al 997.1).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar si hay vibraciones en la transmisión alrededor de 40-60 km/h (indica fallo del cardán).</li><li>Verificar el funcionamiento de la suspensión neumática; que suba, baje y mantenga la altura sin problemas.</li></ul>
+<h3>Cayenne 958 (2011-2017)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Comprobar el funcionamiento de la caja de transferencia (tracción total); el motor que la controla puede fallar y provocar tirones (600-1.200 € reparar).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar la suspensión neumática en busca de fugas en los fuelles.</li><li>Verificar el estado de discos y pastillas de freno; vehículo pesado con desgaste elevado.</li></ul>
+<h3>Cayenne 9Y0 / E3 (2018-Hoy)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Revisar historial de actualizaciones de software y campañas de recall en el concesionario.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar el funcionamiento de la suspensión neumática y del sistema de tracción integral.</li><li>En versiones E-Hybrid, verificar el estado de salud de la batería de alto voltaje y la autonomía eléctrica real.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Panamera usado</summary>
+<h3>Panamera 970 (2009-2016)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Revisar funcionamiento de la suspensión neumática (costosa de reparar).</li><li>En motores V8 gasolina, preguntar por historial de consumo de aceite excesivo.</li><li>En híbridos, comprobar estado de batería de alto voltaje y su autonomía real.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar desgaste prematuro en discos y pastillas de freno (vehículo pesado).</li><li>Revisar que las pantallas interiores funcionen correctamente, algunas pierden píxeles.</li><li>Escuchar ruidos en la caja de cambios PDK a baja velocidad.</li></ul>
+<h3>Panamera 971 (2017-Hoy)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Comprobar historial de revisiones en concesionario oficial (software y actualizaciones son clave).</li><li>Revisar los fuelles de la suspensión neumática en busca de fugas o grietas; si no se atajan a tiempo terminan quemando el compresor.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar el buen funcionamiento de los sensores de asistencia (radares, cámaras).</li><li>Comprobar que el sistema multimedia PCM responda sin bloqueos.</li><li>En híbridos, revisar capacidad real de la batería y tiempos de carga.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Macan usado</summary>
+<h3>Macan 95B (2014-2018)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Verificar posibles fugas de aceite en la tapa de distribución (fallo conocido de estas primeras unidades, 1.500-2.500 € reparar).</li><li>Revisar funcionamiento del cambio PDK, especialmente en reducciones bruscas.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar el estado de la suspensión (los silentblocks se desgastan prematuramente).</li><li>Escuchar ruidos en la dirección asistida.</li><li>Verificar desgaste irregular de neumáticos por desalineación frecuente.</li></ul>
+<h3>Macan 95B Facelift / II (2019-2023)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Si lleva suspensión neumática opcional, comprobar fugas en los fuelles y el funcionamiento del compresor; es un punto débil habitual a partir de los 40.000-60.000 km.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Revisar el estado de la dirección asistida.</li><li>Comprobar que el software de infoentretenimiento (PCM) esté actualizado.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Taycan usado</summary>
+<h3>Taycan J1 (2020-2023)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Revisar estado de la batería de alto voltaje y preguntar por degradación (% de salud).</li><li>Comprobar historial de cargas rápidas (demasiadas pueden acelerar la degradación).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Verificar correcto funcionamiento del sistema eléctrico general (software puede dar fallos).</li><li>Comprobar que las actualizaciones OTA estén instaladas.</li><li>Revisar el estado de los cargadores de a bordo (algunos fallos reportados en trifásicos).</li></ul>
+<h3>Taycan J1 Facelift (2024-Hoy)</h3>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Modelo muy reciente: céntrate en el historial de actualizaciones OTA y en que la garantía de la batería (8 años/160.000 km) siga vigente.</li><li>Comprobar el estado de salud (%SoH) de la batería aunque sea un coche joven, para tener una referencia de partida.</li></ul>
+
+</details>
+<details class="chart-data">
+<summary>Qué revisar en un Porsche Transaxle (924/944/968) usado</summary>
+<h3>Transaxle (924/944/968) 924 / 944 (1976-1991)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>OBLIGATORIO: revisar a fondo bajos, subchasis y pasos de rueda en busca de corrosión; el 924 es especialmente propenso.</li><li>En el 944, verificar el historial de cambio de la correa de distribución y de la correa de balance por intervalo de tiempo, no solo de kilometraje; si falla, el motor se destruye.</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar el estado del embrague y del tubo transaxle (conecta el motor delantero con la caja trasera).</li><li>Revisar el funcionamiento de los elevalunas y el techo solar si lo lleva.</li></ul>
+<h3>Transaxle (924/944/968) 968 (1992-1995)</h3>
+<p><strong>Puntos críticos</strong></p>
+<ul><li>Revisar el sistema Variocam: los patines de plástico de la cadena se desgastan y pueden romperse, causando problemas de sincronización (1.500-2.500 € reparar).</li></ul>
+<p><strong>Problemas comunes</strong></p>
+<ul><li>Comprobar el historial de mantenimiento del motor M44, muy similar al del 944 S2.</li><li>Revisar bajos y subchasis en busca de corrosión, igual que en el 924/944.</li></ul>
+
+</details>
+        <!-- /estatico:checklist -->
+        </section>
 
         <section class="card content-section">
             <h2>Consejos generales antes de la inspección</h2>
@@ -629,6 +802,7 @@
         }
 
         function populateModelSelect() {
+            modelSelect.innerHTML = ''; // trae las opciones ya escritas en el HTML
             Object.keys(inspectionData).forEach(model => {
                 const option = document.createElement('option');
                 option.value = model;

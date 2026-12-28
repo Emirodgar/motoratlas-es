@@ -203,10 +203,10 @@
     <style>
         .chart-data { margin-top: 12px; font-size: 14px; }
         .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
-        .chart-data-scroll { overflow-x: auto; }
-        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
-        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
-        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
         .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
         .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
     </style>
@@ -263,39 +263,22 @@
         <main class="grid-layout">
             <section class="card chart-section">
                 <h2 class="card-title">Gráfico de personalidad del modelo</h2>
-                <div style="height: 500px;"><canvas id="personalityChart"></canvas></div>
-        <!-- datos-grafico:personalityChart -->
-        <details class="chart-data">
-            <summary>Ver los datos del gráfico en tabla</summary>
-            <div class="chart-data-scroll"><table>
-                <caption>Gráfico de personalidad del modelo</caption>
-                <thead><tr><th></th><th>911 Carrera T (992)</th><th>718 Cayman GT4 RS</th><th>Taycan Turbo S</th></tr></thead>
-                <tbody>
-                <tr><th scope="row">Uso en Circuito</th><td>7</td><td>10</td><td>6</td></tr>
-                <tr><th scope="row">Comodidad en Viajes</th><td>7</td><td>3</td><td>9</td></tr>
-                <tr><th scope="row">Practicidad Diaria</th><td>6</td><td>2</td><td>8</td></tr>
-                <tr><th scope="row">Factor Diversión</th><td>9</td><td>10</td><td>7</td></tr>
-                <tr><th scope="row">Exclusividad</th><td>6</td><td>10</td><td>7</td></tr>
-                <tr><th scope="row">Tecnología a Bordo</th><td>8</td><td>6</td><td>10</td></tr>
-                </tbody>
-            </table></div>
-        </details>
-        <!-- /datos-grafico:personalityChart -->
+                <div style="height: 500px;"><canvas id="personalityChart" data-sin-tabla></canvas></div>
             </section>
 
             <section class="card selector-section">
                 <h2 class="card-title">Selecciona modelos a comparar</h2>
                 <div class="control-group">
                     <label for="model1">Modelo 1 (Rojo )</label>
-                    <select id="model1"></select>
+                    <select id="model1" data-prerender><option value="">-- Ninguno --</option><option value="911_carrera_t">911 Carrera T (992)</option><option value="911_gt3_rs">911 GT3 RS (992)</option><option value="718_gt4_rs">718 Cayman GT4 RS</option><option value="718_cayman_s">718 Cayman S (4-Cil)</option><option value="taycan_turbo_s">Taycan Turbo S</option><option value="cayenne_turbo_gt">Cayenne Turbo GT</option><option value="macan_gts">Macan GTS</option><option value="panamera_turbo_s">Panamera Turbo S</option></select>
                 </div>
                 <div class="control-group">
                     <label for="model2">Modelo 2 (Dorado)</label>
-                    <select id="model2"></select>
+                    <select id="model2" data-prerender><option value="">-- Ninguno --</option><option value="911_carrera_t">911 Carrera T (992)</option><option value="911_gt3_rs">911 GT3 RS (992)</option><option value="718_gt4_rs">718 Cayman GT4 RS</option><option value="718_cayman_s">718 Cayman S (4-Cil)</option><option value="taycan_turbo_s">Taycan Turbo S</option><option value="cayenne_turbo_gt">Cayenne Turbo GT</option><option value="macan_gts">Macan GTS</option><option value="panamera_turbo_s">Panamera Turbo S</option></select>
                 </div>
                 <div class="control-group">
                     <label for="model3">Modelo 3 (Gris)</label>
-                    <select id="model3"></select>
+                    <select id="model3" data-prerender><option value="">-- Ninguno --</option><option value="911_carrera_t">911 Carrera T (992)</option><option value="911_gt3_rs">911 GT3 RS (992)</option><option value="718_gt4_rs">718 Cayman GT4 RS</option><option value="718_cayman_s">718 Cayman S (4-Cil)</option><option value="taycan_turbo_s">Taycan Turbo S</option><option value="cayenne_turbo_gt">Cayenne Turbo GT</option><option value="macan_gts">Macan GTS</option><option value="panamera_turbo_s">Panamera Turbo S</option></select>
                 </div>
             </section>
 
@@ -331,6 +314,26 @@
         <!-- /descarga:specs-table-body -->
             </section>
         </main>
+
+        <section class="card content-section">
+            <h2>Puntuación de cada modelo por uso</h2>
+            <p>Las notas con las que se dibuja el gráfico del comparador, para los ocho modelos.</p>
+            <!-- estatico:caracter -->
+        <div class="chart-data-scroll"><table>
+<caption>Carácter de cada modelo, de 0 a 10</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Uso en Circuito</th><th scope="col">Comodidad en Viajes</th><th scope="col">Practicidad Diaria</th><th scope="col">Factor Diversión</th><th scope="col">Exclusividad</th><th scope="col">Tecnología a Bordo</th></tr></thead>
+<tbody>
+<tr><th scope="row">911 Carrera T (992)</th><td>7</td><td>7</td><td>6</td><td>9</td><td>6</td><td>8</td></tr>
+<tr><th scope="row">911 GT3 RS (992)</th><td>10</td><td>2</td><td>1</td><td>10</td><td>9</td><td>7</td></tr>
+<tr><th scope="row">718 Cayman GT4 RS</th><td>10</td><td>3</td><td>2</td><td>10</td><td>10</td><td>6</td></tr>
+<tr><th scope="row">718 Cayman S (4-Cil)</th><td>8</td><td>6</td><td>7</td><td>7</td><td>5</td><td>8</td></tr>
+<tr><th scope="row">Taycan Turbo S</th><td>6</td><td>9</td><td>8</td><td>7</td><td>7</td><td>10</td></tr>
+<tr><th scope="row">Cayenne Turbo GT</th><td>8</td><td>7</td><td>9</td><td>8</td><td>8</td><td>9</td></tr>
+<tr><th scope="row">Macan GTS</th><td>6</td><td>8</td><td>9</td><td>7</td><td>6</td><td>9</td></tr>
+<tr><th scope="row">Panamera Turbo S</th><td>5</td><td>10</td><td>9</td><td>6</td><td>7</td><td>10</td></tr>
+</tbody></table></div>
+        <!-- /estatico:caracter -->
+        </section>
 
         <section class="card content-section" style="margin-top: 20px;">
             <h2>Preguntas frecuentes sobre rendimiento Porsche</h2>

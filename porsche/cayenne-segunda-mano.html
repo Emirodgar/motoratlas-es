@@ -237,10 +237,10 @@
     <style>
         .chart-data { margin-top: 12px; font-size: 14px; }
         .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
-        .chart-data-scroll { overflow-x: auto; }
-        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
-        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
-        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
         .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
         .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
     </style>
@@ -309,32 +309,32 @@
                 <p class="anuncios-nota">Anuncios de coches usados en España (AutoScout24.es), recogidos en octubre de 2026. Son precios de anuncio, no de venta. «25 % más barato» y «25 % más caro» marcan los extremos entre los que se mueve la mitad central de los anuncios.</p>
             </section>
 
-            <section class="card chart-section" id="anuncios-section" hidden>
+            <section class="card chart-section" id="anuncios-section">
                 <h2 class="card-title">Evolución mensual del precio del Cayenne en anuncios (España)</h2>
                 <div class="filter-bar">
                     <label for="anuncios-modelo" class="anuncios-label">Generación</label>
-                    <select id="anuncios-modelo"></select>
-                    <div class="anuncios-kpi"><b id="anuncios-precio"></b><span id="anuncios-fecha"></span></div>
+                    <select id="anuncios-modelo" data-prerender><option value="cayenne-955">Cayenne 955/957 (2003-2010)</option><option value="cayenne-958">Cayenne 958 (2010-2017)</option><option value="cayenne-e3">Cayenne E3 (2018-2022)</option><option value="cayenne-e3-2">Cayenne E3.2 (2023-hoy)</option></select>
+                    <div class="anuncios-kpi"><b id="anuncios-precio" data-prerender>15.000 €</b><span id="anuncios-fecha" data-prerender>Precio mediano en dic 26</span></div>
                 </div>
                 <p class="anuncios-nota" id="anuncios-aviso" hidden>Hemos empezado a registrar esta serie en octubre de 2026 y el dato de arriba es el primer punto. El gráfico se dibujará en cuanto tengamos el segundo mes y se ampliará cada mes sin modificar el histórico.</p>
-                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" data-eje="Mes" role="img" aria-label="Evolución mensual del precio mediano de anuncio del Cayenne"></canvas></div>
-        <!-- datos-grafico:anuncios-chart -->
+                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" data-sin-tabla data-eje="Mes" role="img" aria-label="Evolución mensual del precio mediano de anuncio del Cayenne"></canvas></div>
+                <!-- estatico:anuncios -->
         <details class="chart-data">
-            <summary>Ver los datos del gráfico en tabla</summary>
-            <div class="chart-data-scroll"><table>
-                <caption>Evolución mensual del precio mediano de anuncio del Cayenne</caption>
-                <thead><tr><th>Mes</th><th>Precio mediano de anuncio (€)</th></tr></thead>
-                <tbody>
-                <tr><th scope="row">oct 26</th><td>14.850</td></tr>
-                <tr><th scope="row">nov 26</th><td>14.945</td></tr>
-                <tr><th scope="row">dic 26</th><td>15.000</td></tr>
-                </tbody>
-            </table></div>
-        </details>
-        <!-- /datos-grafico:anuncios-chart -->
-                <p class="anuncios-leyenda" id="anuncios-leyenda"><i class="up"></i>Tramo al alza <i class="down"></i>Tramo a la baja <span id="anuncios-muestra"></span></p>
+<summary>Ver el precio mediano de cada generación, mes a mes</summary>
+<div class="chart-data-scroll"><table>
+<caption>Precio mediano de anuncio por generación (* menos de 5 anuncios)</caption>
+<thead><tr><th scope="col">Generación</th><th scope="col">oct 2026</th><th scope="col">nov 2026</th><th scope="col">dic 2026</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cayenne 955/957 (2003-2010)</th><td>14.850 €</td><td>14.945 €</td><td>15.000 €</td></tr>
+<tr><th scope="row">Cayenne 958 (2010-2017)</th><td>31.500 €</td><td>30.945 €</td><td>30.000 €</td></tr>
+<tr><th scope="row">Cayenne E3 (2018-2022)</th><td>63.995 €</td><td>64.900 €</td><td>63.137 €</td></tr>
+<tr><th scope="row">Cayenne E3.2 (2023-hoy)</th><td>114.600 €</td><td>113.790 €</td><td>109.990 €</td></tr>
+</tbody></table></div>
+</details>
+        <!-- /estatico:anuncios -->
+                <p class="anuncios-leyenda" id="anuncios-leyenda"><i class="up"></i>Tramo al alza <i class="down"></i>Tramo a la baja <span id="anuncios-muestra" data-prerender>· Anuncios en el último mes: 69</span></p>
                 <div class="anuncios-prog" id="anuncios-prog"></div>
-                <p class="anuncios-nota" id="anuncios-nota"></p>
+                <p class="anuncios-nota" id="anuncios-nota" data-prerender>Mediana de los precios de anuncio de coches usados, no de venta. Fuente: AutoScout24.es. Última recogida: 2026-12-02.</p>
             </section>
 
             <section class="card content-section" style="grid-column: span 12;">
@@ -507,6 +507,7 @@
                 if (!ids.length) return;
                 series = j.series; meta = j;
                 var sel = document.getElementById('anuncios-modelo');
+                sel.innerHTML = ''; // trae las opciones ya escritas en el HTML
                 ids.forEach(function (id) { sel.add(new Option(nombre(id), id)); });
                 sel.addEventListener('change', pinta);
                 document.getElementById('anuncios-nota').textContent =

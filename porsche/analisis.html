@@ -191,10 +191,10 @@
     <style>
         .chart-data { margin-top: 12px; font-size: 14px; }
         .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
-        .chart-data-scroll { overflow-x: auto; }
-        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
-        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
-        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
         .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
         .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
     </style>
@@ -246,18 +246,16 @@
         <div class="page-hero banda">
         <h1>Qué opinan los propietarios de cada Porsche</h1>
         <p class="lead">Ranking de modelos a partir de la experiencia real de propietarios y conductores en hilos de Reddit. Cada usuario cuenta una sola vez por modelo, y solo se cuentan opiniones con experiencia propia.</p>
-        <p class="page-meta" id="page-meta">Cargando datos…</p>
+        <p class="page-meta" id="page-meta" data-prerender>Datos de Reddit · Clasificación automática con revisión de método · Actualizado el 8 de octubre de 2026.</p>
         </div>
 
-        <div id="status">Cargando análisis…</div>
-
-        <div id="content" hidden>
-            <section class="kpis" id="kpis"></section>
+        <div id="content">
+            <section class="kpis" id="kpis" data-prerender><div class="card"><div class="kpi-title">Hilos analizados</div><div class="kpi-value">113</div><div class="kpi-sub">de Reddit</div></div><div class="card"><div class="kpi-title">Comentarios leídos</div><div class="kpi-value">8770</div><div class="kpi-sub">1635 con experiencia propia</div></div><div class="card"><div class="kpi-title">Usuarios contados</div><div class="kpi-value">1096</div><div class="kpi-sub">un voto por usuario y modelo</div></div><div class="card"><div class="kpi-title">Periodo</div><div class="kpi-value">may 2025 – oct 2026</div><div class="kpi-sub">fecha de los hilos</div></div></section>
 
             <section class="card">
                 <h2>Por familia</h2>
                 <p class="section-note">Reparto de votos de usuarios únicos entre positivos, neutros y negativos. Ordenado por puntuación de ranking.</p>
-                <div id="families"></div>
+                <div id="families" data-prerender><div class="fam-row"><div class="fam-name">718</div><div class="bar" title="154 positivos · 20 neutros · 8 negativos"><span class="b-pos" style="width:84.61538461538461%"></span><span class="b-neu" style="width:10.989010989010989%"></span><span class="b-neg" style="width:4.395604395604396%"></span></div><div class="fam-stat">184 usuarios<br>95 % positivo</div></div><div class="fam-row"><div class="fam-name">911</div><div class="bar" title="245 positivos · 58 neutros · 40 negativos"><span class="b-pos" style="width:71.42857142857143%"></span><span class="b-neu" style="width:16.909620991253643%"></span><span class="b-neg" style="width:11.661807580174926%"></span></div><div class="fam-stat">345 usuarios<br>86 % positivo</div></div><div class="fam-row"><div class="fam-name">Cayenne</div><div class="bar" title="162 positivos · 30.5 neutros · 28 negativos"><span class="b-pos" style="width:73.46938775510205%"></span><span class="b-neu" style="width:13.832199546485262%"></span><span class="b-neg" style="width:12.698412698412698%"></span></div><div class="fam-stat">224 usuarios<br>85 % positivo</div></div><div class="fam-row"><div class="fam-name">Panamera</div><div class="bar" title="82 positivos · 10 neutros · 15 negativos"><span class="b-pos" style="width:76.6355140186916%"></span><span class="b-neu" style="width:9.345794392523365%"></span><span class="b-neg" style="width:14.018691588785046%"></span></div><div class="fam-stat">107 usuarios<br>85 % positivo</div></div><div class="fam-row"><div class="fam-name">Taycan</div><div class="bar" title="141 positivos · 42 neutros · 84 negativos"><span class="b-pos" style="width:52.80898876404494%"></span><span class="b-neu" style="width:15.730337078651685%"></span><span class="b-neg" style="width:31.46067415730337%"></span></div><div class="fam-stat">268 usuarios<br>63 % positivo</div></div><div class="fam-row"><div class="fam-name">Macan</div><div class="bar" title="74 positivos · 18 neutros · 47 negativos"><span class="b-pos" style="width:53.23741007194245%"></span><span class="b-neu" style="width:12.949640287769784%"></span><span class="b-neg" style="width:33.81294964028777%"></span></div><div class="fam-stat">145 usuarios<br>61 % positivo</div></div></div>
                 <div class="legend"><span><i style="background:var(--sentiment-positive)"></i>Positivo</span><span><i style="background:var(--sentiment-neutral)"></i>Neutro</span><span><i style="background:var(--sentiment-negative)"></i>Negativo</span></div>
             </section>
 
@@ -303,6 +301,37 @@
         <!-- /descarga:models-body -->
             </section>
 
+            <section class="card">
+                <h2>Qué valoran y de qué se quejan, modelo a modelo</h2>
+                <!-- estatico:opiniones -->
+        <div class="chart-data-scroll"><table>
+<caption>Lo que más valoran y de lo que más se quejan los propietarios (entre paréntesis, usuarios que lo mencionan)</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Usuarios</th><th scope="col">% positivo</th><th scope="col">Valoran</th><th scope="col">Se quejan de</th></tr></thead>
+<tbody>
+<tr><th scope="row">718 Cayman / Boxster (982)</th><td>71</td><td>95 %</td><td>Conducción y prestaciones (41), Depreciación / valor (9), Diseño (7)</td><td>Diseño (3), Depreciación / valor (3), Conducción y prestaciones (2)</td></tr>
+<tr><th scope="row">Cayenne (PO536 / E3, 2018-hoy)</th><td>175</td><td>82 %</td><td>Conducción y prestaciones (67), Uso diario y comodidad (40), Calidad de construcción (16)</td><td>Costes de mantenimiento (20), Fiabilidad (12), Conducción y prestaciones (9)</td></tr>
+<tr><th scope="row">Cayenne (958, 2010-2017)</th><td>92</td><td>93 %</td><td>Conducción y prestaciones (28), Uso diario y comodidad (19), Fiabilidad (13)</td><td>Costes de mantenimiento (4), Conducción y prestaciones (3), Fiabilidad (2)</td></tr>
+<tr><th scope="row">Boxster (986)</th><td>80</td><td>93 %</td><td>Conducción y prestaciones (29), Depreciación / valor (15), Fiabilidad (11)</td><td>Fiabilidad (9), Costes de mantenimiento (8), Calidad de construcción (3)</td></tr>
+<tr><th scope="row">911 (991, 2012-2019)</th><td>120</td><td>88 %</td><td>Conducción y prestaciones (33), Uso diario y comodidad (13), Depreciación / valor (12)</td><td>Conducción y prestaciones (8), Costes de mantenimiento (6), Uso diario y comodidad (4)</td></tr>
+<tr><th scope="row">911 (992, 2019-hoy)</th><td>176</td><td>78 %</td><td>Conducción y prestaciones (53), Uso diario y comodidad (20), Depreciación / valor (14)</td><td>Conducción y prestaciones (21), Uso diario y comodidad (15), Costes de mantenimiento (8)</td></tr>
+<tr><th scope="row">Cayman / Boxster (981)</th><td>50</td><td>98 %</td><td>Conducción y prestaciones (17), Depreciación / valor (8), Fiabilidad (5)</td><td>Costes de mantenimiento (1), Conducción y prestaciones (1), Depreciación / valor (1)</td></tr>
+<tr><th scope="row">Cayman / Boxster (987)</th><td>49</td><td>94 %</td><td>Conducción y prestaciones (21), Depreciación / valor (6), Uso diario y comodidad (6)</td><td>Fiabilidad (4), Costes de mantenimiento (3), Diseño (1)</td></tr>
+<tr><th scope="row">911 (996, 1998-2004)</th><td>61</td><td>93 %</td><td>Conducción y prestaciones (19), Depreciación / valor (9), Uso diario y comodidad (6)</td><td>Conducción y prestaciones (2), Costes de mantenimiento (2), Fiabilidad (1)</td></tr>
+<tr><th scope="row">Panamera (971, 2016-2023)</th><td>66</td><td>87 %</td><td>Conducción y prestaciones (19), Uso diario y comodidad (15), Fiabilidad (9)</td><td>Costes de mantenimiento (6), Fiabilidad (5), Conducción y prestaciones (3)</td></tr>
+<tr><th scope="row">911 (997, 2004-2012)</th><td>73</td><td>89 %</td><td>Conducción y prestaciones (15), Uso diario y comodidad (8), Depreciación / valor (7)</td><td>Costes de mantenimiento (4), Conducción y prestaciones (3), Fiabilidad (2)</td></tr>
+<tr><th scope="row">911 GT3 / GT3 RS / GT2 RS</th><td>54</td><td>86 %</td><td>Conducción y prestaciones (31), Uso diario y comodidad (5), Depreciación / valor (3)</td><td>Uso diario y comodidad (9), Fiabilidad (4), Costes de mantenimiento (4)</td></tr>
+<tr><th scope="row">911 refrigerado por aire (964/993)</th><td>33</td><td>99 %</td><td>Conducción y prestaciones (8), Diseño (3), Depreciación / valor (3)</td><td>Fiabilidad (1)</td></tr>
+<tr><th scope="row">Taycan</th><td>268</td><td>63 %</td><td>Conducción y prestaciones (102), Fiabilidad (44), Tecnología y software (37)</td><td>Fiabilidad (64), Tecnología y software (42), Costes de mantenimiento (29)</td></tr>
+<tr><th scope="row">Panamera (970, 2009-2016)</th><td>61</td><td>81 %</td><td>Uso diario y comodidad (16), Conducción y prestaciones (15), Fiabilidad (8)</td><td>Costes de mantenimiento (13), Fiabilidad (5), Uso diario y comodidad (3)</td></tr>
+<tr><th scope="row">Panamera (972, 2024-hoy)</th><td>35</td><td>91 %</td><td>Conducción y prestaciones (12), Uso diario y comodidad (6), Calidad de construcción (2)</td><td>Uso diario y comodidad (1), Tecnología y software (1), Costes de mantenimiento (1)</td></tr>
+<tr><th scope="row">Macan (gasolina, 95B)</th><td>106</td><td>62 %</td><td>Conducción y prestaciones (34), Uso diario y comodidad (9), Calidad de construcción (5)</td><td>Conducción y prestaciones (22), Uso diario y comodidad (12), Costes de mantenimiento (10)</td></tr>
+<tr><th scope="row">Cayenne (955/957, 2002-2010)</th><td>48</td><td>74 %</td><td>Conducción y prestaciones (7), Uso diario y comodidad (7), Fiabilidad (4)</td><td>Costes de mantenimiento (8), Fiabilidad (4), Conducción y prestaciones (1)</td></tr>
+<tr><th scope="row">Cayenne Electric (2026-hoy)</th><td>6</td><td>100 %</td><td>Conducción y prestaciones (4), Uso diario y comodidad (3), Calidad de construcción (2)</td><td>Tecnología y software (1), Depreciación / valor (1)</td></tr>
+<tr><th scope="row">Macan Electric</th><td>52</td><td>58 %</td><td>Uso diario y comodidad (13), Conducción y prestaciones (13), Tecnología y software (7)</td><td>Calidad de construcción (6), Conducción y prestaciones (6), Tecnología y software (5)</td></tr>
+</tbody></table></div>
+        <!-- /estatico:opiniones -->
+            </section>
+
             <section class="card method">
                 <h2>Cómo se calcula</h2>
                 <ol>
@@ -314,8 +343,120 @@
                 </ol>
                 <p><strong>Limitaciones.</strong> Reddit lo escribe una comunidad de aficionados, con más peso de quien tiene algo que contar, para bien o para mal. Los hilos de tipo «¿merece la pena?» o «lo mejor que he tenido» atraen sobre todo a propietarios satisfechos, y los subreddits de un modelo concreto (como r/boxster o r/PorscheCayenne) tienden a ser más favorables que los generales. Los modelos con pocos usuarios se marcan como muestra baja o insuficiente. La clasificación de cada comentario la hace un modelo de IA y puede equivocarse; por eso cada resumen enlaza al comentario original. Los resúmenes están reescritos en español, no son citas literales. No se muestran nombres de usuario.</p>
                 <details>
-                    <summary>Hilos analizados (<span id="thread-count">0</span>)</summary>
-                    <ul class="thread-list" id="thread-list"></ul>
+                    <summary>Hilos analizados (<span id="thread-count" data-prerender>113</span>)</summary>
+                    <ul class="thread-list" id="thread-list" data-prerender><li><a href="https://www.reddit.com/r/cars/comments/1uw47y0/sixt_upgraded_my_camry_to_a_2026_mercedes_c300/" target="_blank" rel="noopener nofollow">SIXT "upgraded" my Camry to a 2026 Mercedes C300. Here is my short review of the terrible, terrible car</a> <span>· r/cars · 610 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1w3kvt9/bought_a_porsche_911_gts_but_i_dont_feel_the_joy/" target="_blank" rel="noopener nofollow">Bought a Porsche 911 GTS but I don't feel the joy about it... anyone feel/felt the same?</a> <span>· r/porsche911 · 471 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1qylzrj/rate_roast_my_build_be_brutally_honest/" target="_blank" rel="noopener nofollow">Rate / roast my build. Be brutally honest.</a> <span>· r/porsche911 · 395 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1sq5s4y/porsche_911_regret/" target="_blank" rel="noopener nofollow">Porsche 911 Regret</a> <span>· r/porsche911 · 374 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1u4eqtt/people_who_have_a_porsche_was_it_worth_it/" target="_blank" rel="noopener nofollow">People who have a Porsche, was it worth it?</a> <span>· r/porsche911 · 320 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1udq0r6/trade_9911_gt3_for_c8_z06/" target="_blank" rel="noopener nofollow">Trade 991.1 GT3 for C8 Z06??</a> <span>· r/porsche911 · 290 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1scxwz1/what_of_your_net_worth_is_tied_up_in_a_911_or/" target="_blank" rel="noopener nofollow">What % of your net worth is tied up in a 911 or multi 911s</a> <span>· r/porsche911 · 290 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1umeq1g/is_the_market_for_9922s_softening/" target="_blank" rel="noopener nofollow">Is the market for 992.2's Softening?</a> <span>· r/porsche911 · 289 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1uui02p/did_i_overhype_myself_on_the_911/" target="_blank" rel="noopener nofollow">Did I overhype myself on the 911?</a> <span>· r/porsche911 · 273 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1w2wffk/holy_service_cost/" target="_blank" rel="noopener nofollow">Holy service cost!</a> <span>· r/porsche911 · 272 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1sg61g6/to_ppf_or_not/" target="_blank" rel="noopener nofollow">To PPF or not?</a> <span>· r/porsche911 · 262 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1t74yzu/i_stupidly_pulled_the_trigger/" target="_blank" rel="noopener nofollow">I stupidly pulled the trigger</a> <span>· r/porsche911 · 250 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/cars/comments/1vh7hfp/porsche_ceo_confirms_the_electric_718_is_still/" target="_blank" rel="noopener nofollow">Porsche CEO Confirms The Electric 718 Is Still Coming</a> <span>· r/cars · 246 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1tvretx/torn_between_signal_yellow_and_carmine_red/" target="_blank" rel="noopener nofollow">Torn between Signal Yellow and Carmine Red</a> <span>· r/porsche911 · 245 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1umim7x/24hour_decision_am_i_crazy_for_going_stripper/" target="_blank" rel="noopener nofollow">24-hour decision… am I crazy for going “stripper spec” on a GT3 Touring?</a> <span>· r/porsche911 · 241 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1s111jx/new_911_purchase_gift_from_dealership/" target="_blank" rel="noopener nofollow">New 911 Purchase Gift from Dealership?</a> <span>· r/porsche911 · 227 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1wi5wih/most_expensive_997_just_sold_on_bat_320000_buyers/" target="_blank" rel="noopener nofollow">Most expensive 997 just sold on BaT - $320,000 + buyers fee</a> <span>· r/Porsche · 214 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1re2nq7/at_what_financial_stage_of_your_life_did_you_get/" target="_blank" rel="noopener nofollow">At what financial stage of your life did you get 911?</a> <span>· r/porsche911 · 207 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/cars/comments/1vbtejk/porsches_1139hp_cayenne_ev_weighs_nearly_three/" target="_blank" rel="noopener nofollow">Porsche's 1139-HP Cayenne EV Weighs Nearly Three Tons but Hits 60 MPH Quicker Than a Corvette ZR1</a> <span>· r/cars · 190 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wegbbr/honestly_at_my_breaking_point_over_a_full_year_in/" target="_blank" rel="noopener nofollow">Honestly at my breaking point. Over a FULL YEAR in the shop, 11+ battery modules swapped, and our Taycan just died for the 4th time. Porsche still refuses to replace the pack.</a> <span>· r/Taycan · 168 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1vx6jzc/which_one_are_you_driving_this_morning/" target="_blank" rel="noopener nofollow">Which One Are You Driving This Morning?</a> <span>· r/PorscheCayenne · 155 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1nype63/accident_at_dealership_service_what_should_i_do/" target="_blank" rel="noopener nofollow">Accident at Dealership Service - What Should I Do? (2025 Cayenne S Coupe, 3 Months Old)</a> <span>· r/PorscheCayenne · 152 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1wifmqq/cant_make_up_my_mind_before_my_build_gets_frozen/" target="_blank" rel="noopener nofollow">Can’t make up my mind before my build gets frozen, PTS Problems.</a> <span>· r/porsche911 · 151 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1p13flz/cayenne_electric_leaked_what_do_you_think/" target="_blank" rel="noopener nofollow">Cayenne Electric leaked! What do you think?</a> <span>· r/PorscheCayenne · 144 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1usf640/whats_the_max_speed_someone_has_gone_in_one_of/" target="_blank" rel="noopener nofollow">What's the max speed someone has gone in one of these?</a> <span>· r/PorscheCayenne · 135 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1ptb2jr/the_taycan_24_4s_ct_is_my_favorite_vehicle_i_have/" target="_blank" rel="noopener nofollow">The Taycan (24 4S CT) is my favorite vehicle I have ever owned (by a mile). It is also hilariously bad at many things.</a> <span>· r/Taycan · 133 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1u15cyz/honest_questiondont_roast_me/" target="_blank" rel="noopener nofollow">Honest question...don't roast me!</a> <span>· r/boxster · 128 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1tdgdwv/i_am_far_from_wealthy/" target="_blank" rel="noopener nofollow">I am far from wealthy</a> <span>· r/PorscheCayenne · 128 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1tpl2tw/opinions_on_the_new_ev_ferrari/" target="_blank" rel="noopener nofollow">Opinions on the new EV Ferrari?</a> <span>· r/Taycan · 126 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1ko67rb/got_dumped_bought_my_first_porsche/" target="_blank" rel="noopener nofollow">Got dumped, bought my first Porsche</a> <span>· r/PorscheCayenne · 126 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1wumrev/expensive_maintenance/" target="_blank" rel="noopener nofollow">Expensive maintenance</a> <span>· r/PorscheCayenne · 124 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1rhti9q/thinking_of_getting_rid_of_my_taycan/" target="_blank" rel="noopener nofollow">Thinking of getting rid of my Taycan</a> <span>· r/Taycan · 121 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1oys5w8/cayenne_electric_interior_photos/" target="_blank" rel="noopener nofollow">Cayenne Electric interior photos!</a> <span>· r/PorscheCayenne · 121 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1ookryo/taycan_is_such_an_underrated_car_in_the_porsche/" target="_blank" rel="noopener nofollow">Taycan is such an under-rated car in the Porsche world. Shame it does not sell better, it is such a good car.</a> <span>· r/Taycan · 117 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1wqxi9z/thoughts_on_ice_grey_metalic/" target="_blank" rel="noopener nofollow">Thoughts on Ice Grey Metalic</a> <span>· r/porsche911 · 116 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1vdlzyr/will_i_regret_it_swap_9911_gts_for_gts_coupe/" target="_blank" rel="noopener nofollow">Will I regret it: swap 991.1 GTS for GTS Coupe</a> <span>· r/PorscheCayenne · 116 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1v8f4kb/be_honest_do_you_get_your_moneys_worth_from_your/" target="_blank" rel="noopener nofollow">Be honest - do you get your money's worth from your Cayenne?</a> <span>· r/PorscheCayenne · 113 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1sz0xjv/porsche_electric_sound_party_trick_or_must_have/" target="_blank" rel="noopener nofollow">Porsche Electric Sound.... party trick? or must have?</a> <span>· r/Taycan · 111 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1v4m445/best_place_to_sell_2025_pts_black_olive_gt4rs/" target="_blank" rel="noopener nofollow">Best place to sell 2025 PTS Black Olive GT4RS?</a> <span>· r/Porsche · 111 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1sq7o7a/why_so_much_hate/" target="_blank" rel="noopener nofollow">Why so much hate???</a> <span>· r/Taycan · 110 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1st4o95/does_the_cayenne_hype_actually_fade_away_after_46/" target="_blank" rel="noopener nofollow">Does the Cayenne "hype" actually fade away after 4-6 months? Need honest opinions</a> <span>· r/PorscheCayenne · 109 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1od4828/how_to_turn_off_slow_speed_creeping/" target="_blank" rel="noopener nofollow">How to turn off slow speed creeping</a> <span>· r/Taycan · 108 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wj7tmz/2025_taycanonly_12k_miles_and_all_four_tires_are/" target="_blank" rel="noopener nofollow">2025 Taycan—only 12k miles and all four tires are cooked!</a> <span>· r/Taycan · 106 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1s68qo5/taycan_vs_panamera/" target="_blank" rel="noopener nofollow">Taycan vs Panamera</a> <span>· r/Taycan · 106 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1pzsi6y/lets_talk_depreciation/" target="_blank" rel="noopener nofollow">Let’s talk depreciation</a> <span>· r/Taycan · 105 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wgnj57/taycan_no_battery_issues_ever/" target="_blank" rel="noopener nofollow">Taycan - No battery Issues EVER</a> <span>· r/Taycan · 101 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1tcvkr6/i_bought_a_taycan_porsche_accidentally_enrolled/" target="_blank" rel="noopener nofollow">I bought a Taycan. Porsche accidentally enrolled me into quality testing</a> <span>· r/Taycan · 101 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1ted6t5/excited_to_join_the_family_but_bad_delivery/" target="_blank" rel="noopener nofollow">Excited to join the family but bad delivery experience</a> <span>· r/Taycan · 98 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1oxpqh9/worrying_about_putting_on_miles/" target="_blank" rel="noopener nofollow">Worrying about putting on miles</a> <span>· r/boxster · 97 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1ryqnx2/one_pedal_drive_does_it_have_it/" target="_blank" rel="noopener nofollow">One pedal drive, does it have it?</a> <span>· r/Taycan · 95 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1rwbbvv/the_cayenne_effect_is_real/" target="_blank" rel="noopener nofollow">The Cayenne Effect Is Real</a> <span>· r/PorscheCayenne · 94 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1suvq56/mixed_emotions_first_30_days_with_a_taycan/" target="_blank" rel="noopener nofollow">Mixed emotions first 30 days with a taycan</a> <span>· r/Taycan · 94 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1qc5o3b/should_i_upgrade_trade_or_say_goodbye/" target="_blank" rel="noopener nofollow">Should I Upgrade, Trade or Say Goodbye?</a> <span>· r/Taycan · 93 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1olpx1f/panamera_owners_we_need_to_talk/" target="_blank" rel="noopener nofollow">Panamera owners… we need to talk 😄</a> <span>· r/Panamera · 91 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1ww6sc2/please_rate_my_spec_about_to_pull_triggers/" target="_blank" rel="noopener nofollow">Please rate my spec. About to pull triggers</a> <span>· r/PorscheCayenne · 90 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1szg6lh/a_graduation_gift_for_myself/" target="_blank" rel="noopener nofollow">A graduation gift for myself</a> <span>· r/PorscheCayenne · 88 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1s5ip34/the_porsche_taycan_is_the_best_daily_driver_ever/" target="_blank" rel="noopener nofollow">THE Porsche Taycan IS THE best daily driver ever</a> <span>· r/Taycan · 85 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/whatcarshouldIbuy/comments/1wqlobj/is_it_irresponsible_to_buy_a_new_expensive_car/" target="_blank" rel="noopener nofollow">Is it irresponsible to buy a new expensive car?</a> <span>· r/whatcarshouldIbuy · 82 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1txuh28/might_sell_my_boxster/" target="_blank" rel="noopener nofollow">Might sell my Boxster</a> <span>· r/boxster · 81 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/whatcarshouldIbuy/comments/1wkp2y5/my_best_manual_cars_post_went_viral_yesterday/" target="_blank" rel="noopener nofollow">My 'Best Manual Cars' post went viral yesterday. Today I turned the 700 comments into a peer reviewed ranking nobody asked for. Here are the winners, do you agree?</a> <span>· r/whatcarshouldIbuy · 80 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1whxv3l/bad_experience_with_porsche_drive_experience/" target="_blank" rel="noopener nofollow">Bad experience with Porsche drive experience Stuttgart</a> <span>· r/Porsche · 79 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1oiojmr/what_is_the_deal_with_the_panamera_hate/" target="_blank" rel="noopener nofollow">What is the deal with the Panamera hate?</a> <span>· r/Panamera · 79 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1tq2q3x/talk_me_out_of_buying_a_boxster/" target="_blank" rel="noopener nofollow">Talk me out of buying a Boxster</a> <span>· r/boxster · 75 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1om5z0c/5k_986_s_148000_miles/" target="_blank" rel="noopener nofollow">$5K 986 S 148,000 Miles</a> <span>· r/boxster · 70 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/whatcarshouldIbuy/comments/1wgkwqu/what_car_to_buy/" target="_blank" rel="noopener nofollow">What car to buy</a> <span>· r/whatcarshouldIbuy · 69 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1rsioxp/second_ims_replacement/" target="_blank" rel="noopener nofollow">Second IMS replacement</a> <span>· r/boxster · 67 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1p7es3g/got_a_macan_ev_as_my_loaner_car/" target="_blank" rel="noopener nofollow">Got a Macan EV as my loaner car</a> <span>· r/Taycan · 64 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/porsche911/comments/1tjxb0d/second_porsche_my_very_first_was_718_boxster_but/" target="_blank" rel="noopener nofollow">Second Porsche. My very first was 718 Boxster but had to upgrade due to accident. Do you guys like the color? Love this blue! ☺️</a> <span>· r/porsche911 · 63 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1upmzk6/1999_boxster_what_am_i_missing/" target="_blank" rel="noopener nofollow">1999 Boxster, what am I missing?</a> <span>· r/boxster · 58 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1rk5vu2/986_as_a_first_car_hear_me_out/" target="_blank" rel="noopener nofollow">986 as a first car? Hear me out.</a> <span>· r/boxster · 58 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wcsh77/718_ev_now_99_uncovered_anyone_switching_or/" target="_blank" rel="noopener nofollow">718 EV now 99% uncovered. 📸  Anyone switching or adding it to your Taycan?</a> <span>· r/Taycan · 57 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1wrtbgq/would_you_put_8k_into_a_2004_s_550_anniversary/" target="_blank" rel="noopener nofollow">Would you put $8k into a 2004 S 550 Anniversary Edition Boxster with 75k miles, or sell it?</a> <span>· r/boxster · 53 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1ovl268/am_i_the_only_one_waiting_to_buy_a_new_car_for/" target="_blank" rel="noopener nofollow">Am I the only one waiting to buy a new car for Panamera EV to come out?</a> <span>· r/Panamera · 52 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1vsyywy/considering_981_to_9872_am_i_crazy/" target="_blank" rel="noopener nofollow">Considering 981 to 987.2. Am I crazy?</a> <span>· r/boxster · 52 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/boxster/comments/1sp9vxl/the_986_has_the_best_headlight_shape_of_any/" target="_blank" rel="noopener nofollow">The 986 has the best headlight shape of any Boxster line</a> <span>· r/boxster · 52 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1skgqud/panamera_purchase/" target="_blank" rel="noopener nofollow">Panamera purchase</a> <span>· r/Panamera · 51 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1vd02om/2020_panamera_4s_for_60k/" target="_blank" rel="noopener nofollow">2020 Panamera 4S for 60k?</a> <span>· r/Panamera · 48 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wcusoz/macan_ev_impressions_vs_taycan/" target="_blank" rel="noopener nofollow">Macan EV impressions (vs Taycan)</a> <span>· r/Taycan · 47 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1tklgic/used_970_turbo/" target="_blank" rel="noopener nofollow">Used 970 turbo</a> <span>· r/Panamera · 47 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1t22wls/after_18_months_of_debating_i_replaced_my_panamera/" target="_blank" rel="noopener nofollow">After 18 months of debating, I replaced my Panamera</a> <span>· r/Panamera · 43 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1v98wep/porsche_cayenne_versus_macan/" target="_blank" rel="noopener nofollow">Porsche Cayenne versus Macan</a> <span>· r/PorscheCayenne · 41 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1vkvkq1/is_a_panamera_a_safer_bet_than_a_taycan_for_35k/" target="_blank" rel="noopener nofollow">Is a Panamera a safer bet than a Taycan for £35k?</a> <span>· r/Panamera · 39 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1u341cc/bought_my_first_porsche_2017_panamera_4s/" target="_blank" rel="noopener nofollow">Bought my first Porsche (2017 Panamera 4S)</a> <span>· r/Panamera · 39 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1ryk871/porsche_suggests_taycan_and_ev_panamera_will/" target="_blank" rel="noopener nofollow">Porsche suggests Taycan and EV Panamera will merge into a single product</a> <span>· r/Panamera · 38 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/whatcarshouldIbuy/comments/1wdgbjw/bmw_i8_got_totaled_g80_vs_panamera/" target="_blank" rel="noopener nofollow">Bmw i8 got totaled — G80 vs Panamera?</a> <span>· r/whatcarshouldIbuy · 38 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1wacnk5/why_didnt_anyone_tell_me/" target="_blank" rel="noopener nofollow">Why didn’t anyone tell me?</a> <span>· r/Panamera · 36 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1qr6ohq/i_built_a_privacyfirst_analytics_dashboard_for/" target="_blank" rel="noopener nofollow">I built a privacy-first analytics dashboard for Porsche Taycan/Macan EV trip data</a> <span>· r/Taycan · 35 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1taek5s/panamera_vs_cayenne_coupe_is_there_big_difference/" target="_blank" rel="noopener nofollow">Panamera vs cayenne coupe , is there big difference?</a> <span>· r/Panamera · 33 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1vgtpwb/cayman_gts_40_to_cayenne_gts/" target="_blank" rel="noopener nofollow">Cayman GTS 4.0 to Cayenne GTS?</a> <span>· r/PorscheCayenne · 33 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1lc7bz6/should_i_buy_2009_porsche_cayenne_turbo_s_with/" target="_blank" rel="noopener nofollow">Should I buy 2009 Porsche cayenne turbo s with 183k miles for 12k?? What to look for? Life expectancy?</a> <span>· r/PorscheCayenne · 32 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1tbe9dg/911_geländewagen/" target="_blank" rel="noopener nofollow">911 Geländewagen</a> <span>· r/PorscheCayenne · 31 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/whatcarshouldIbuy/comments/1wroarr/at_88795_a_brandnew_2026_macan_4cylinder_base/" target="_blank" rel="noopener nofollow">At $88,795, a brand-new 2026 Macan 4-cylinder Base costs more than a brand-new 2026 6-cylinder S</a> <span>· r/whatcarshouldIbuy · 30 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1m5wkar/bye_911_hello_turbo_gt/" target="_blank" rel="noopener nofollow">Bye 911 - Hello Turbo GT</a> <span>· r/PorscheCayenne · 30 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1vowvfi/cayman911_owners_is_cayenne_worth_it/" target="_blank" rel="noopener nofollow">Cayman/911 owners: Is cayenne worth it?</a> <span>· r/PorscheCayenne · 29 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1vnyp8a/im_new_to_the_sub_but_heres_my_baby_shes_a_2005/" target="_blank" rel="noopener nofollow">I’m new to the sub but here’s my baby, she’s a 2005 955 V8 twin turbo S in matte pearl white with blue pearl in the matting agent, third stage turbos and a 2008 GTS body kit, carbon fibre accents inside and out anywhere they fit. Her name is Rocket.</a> <span>· r/PorscheCayenne · 28 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1txtt4w/gts_or_turbo_s_e_hybrid/" target="_blank" rel="noopener nofollow">GTS or Turbo S / E Hybrid</a> <span>· r/PorscheCayenne · 26 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Panamera/comments/1ubikc2/porsche_owners_do_you_think_20122015_panamera_or/" target="_blank" rel="noopener nofollow">Porsche owners, do you think 2012-2015 Panamera or Cayenne is good first car?</a> <span>· r/Panamera · 25 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1narvka/going_from_macan_s_to_cayenne_coupe/" target="_blank" rel="noopener nofollow">Going from Macan S to Cayenne Coupe</a> <span>· r/PorscheCayenne · 25 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1uxfhm1/advice_for_selling_2017_macan_gts/" target="_blank" rel="noopener nofollow">Advice for selling 2017 Macan GTS</a> <span>· r/Porsche · 22 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1wrjssa/carerra_4s_vs_cayenne_turbo_gt/" target="_blank" rel="noopener nofollow">Carerra 4s vs Cayenne Turbo GT</a> <span>· r/Porsche · 18 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1op06ml/the_interior_is_pretty_nice_on_the_panamera_4/" target="_blank" rel="noopener nofollow">the interior is pretty nice on the Panamera 4</a> <span>· r/PorscheCayenne · 16 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Taycan/comments/1wf0jv7/taycan_vs_new_macan_what_would_you_choose/" target="_blank" rel="noopener nofollow">Taycan vs. new Macan – what would you choose</a> <span>· r/Taycan · 15 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1veuigf/did_anyone_else_here_have_a_similar_experience/" target="_blank" rel="noopener nofollow">Did anyone else here have a similar experience when test driving a first generation Macan S?</a> <span>· r/Porsche · 15 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1wiqeiu/considering_buying_a_cpo_cayenne_s_2024_but/" target="_blank" rel="noopener nofollow">Considering buying a CPO Cayenne S 2024 but engine got replaced under warranty</a> <span>· r/Porsche · 14 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1kcqs3f/2021_macan_vs_2019_cayenne_which_one_should_i/" target="_blank" rel="noopener nofollow">2021 Macan vs. 2019 Cayenne – Which One Should I Choose?</a> <span>· r/PorscheCayenne · 14 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1vt4gg3/2022_macan_s_extended_warranty_advice/" target="_blank" rel="noopener nofollow">2022 Macan S extended warranty advice</a> <span>· r/Porsche · 13 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1vo8uks/tire_and_wheel_coverage_price_issue_for_2026/" target="_blank" rel="noopener nofollow">tire and wheel coverage price issue for 2026 macan s</a> <span>· r/Porsche · 13 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/Porsche/comments/1vyk0ob/if_i_recently_bought_a_used_car_a_one_owner_2017/" target="_blank" rel="noopener nofollow">If I recently bought a used car (a one owner 2017 Porsche Macan S with 41k miles about a month ago and realized just how much I miss driving sedans, I know I’ll take a massive depreciation hit, but would dealerships think I’m crazy if I wanted to already trade the Macan in for a sedan this early on?</a> <span>· r/Porsche · 12 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1pc0c90/replaced_my_taycan/" target="_blank" rel="noopener nofollow">Replaced my Taycan :)</a> <span>· r/PorscheCayenne · 10 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1lf0fe1/2015_porsche_macan_s_vs_2015_porsche_cayenne/" target="_blank" rel="noopener nofollow">2015 Porsche Macan S VS 2015 Porsche Cayenne?</a> <span>· r/PorscheCayenne · 10 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1nizube/curious_about_cayenne_ev_ingress_egress_and_frost/" target="_blank" rel="noopener nofollow">Curious about Cayenne EV ingress egress and frost seat vs Macan EV</a> <span>· r/PorscheCayenne · 9 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1u8w0zo/coupe_s_verse_macan_turbo/" target="_blank" rel="noopener nofollow">Coupe S verse macan turbo</a> <span>· r/PorscheCayenne · 8 comentarios</span></li>
+<li><a href="https://www.reddit.com/r/PorscheCayenne/comments/1n60x39/2025_cayenne_s_cpo_or_macan_4s_ev_new/" target="_blank" rel="noopener nofollow">2025 Cayenne S CPO or Macan 4S EV (New)</a> <span>· r/PorscheCayenne · 8 comentarios</span></li></ul>
                 </details>
             </section>
         </div>
@@ -446,17 +587,12 @@
             document.getElementById('thread-list').innerHTML = data.threads.map(function (t) {
                 return '<li><a href="' + safeUrl(t.url) + '" target="_blank" rel="noopener nofollow">' + esc(t.title) + '</a> <span>· r/' + esc(t.sub) + ' · ' + t.comments + ' comentarios</span></li>';
             }).join('');
-            document.getElementById('status').hidden = true;
-            document.getElementById('content').hidden = false;
         }
 
         fetch('/porsche/analisis-reddit.json', { cache: 'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) { data = d; init(); })
-            .catch(function () {
-                document.getElementById('page-meta').textContent = '';
-                document.getElementById('status').textContent = 'Todavía no hay datos publicados para este análisis.';
-            });
+            .catch(function () { /* se quedan los datos que ya vienen en el HTML */ });
     })();
     </script>
 

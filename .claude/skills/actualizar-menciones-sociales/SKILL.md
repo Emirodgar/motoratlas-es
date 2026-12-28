@@ -145,7 +145,9 @@ Y opcionalmente 2-3 subreddits más específicos si hay actividad reciente relev
 
 14. **Publica el cambio**:
     ```
-    git add porsche/menciones.html porsche/menciones-historico.json porsche/menciones-recopiladas.json .claude/state/menciones-seen.json .claude/state/menciones-history.json
+    # Antes: pasa los datos al HTML estático (en Windows, desde PowerShell; hace falta Edge o Chrome). Así los rastreadores que no ejecutan JavaScript ven los datos nuevos. Si no hay navegador, dilo en el resumen y sigue
+    python -X utf8 scripts/prerender_porsche.py menciones
+    git add porsche/menciones.html datos/porsche porsche/menciones-historico.json porsche/menciones-recopiladas.json .claude/state/menciones-seen.json .claude/state/menciones-history.json
     git commit -m "Actualiza menciones sociales de Porsche"
     git push
     ```

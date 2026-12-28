@@ -240,14 +240,14 @@
 <label><input type="radio" name="tipo" value="bev" checked><span>Eléctrico</span></label>
 <label><input type="radio" name="tipo" value="phev"><span>Enchufable</span></label>
 <label><input type="radio" name="tipo" value="otro"><span>Híbrido, gasolina o diésel</span></label></div></fieldset>
-<div><label class="lab" for="precio">Precio con impuestos <output id="o-precio"></output></label>
+<div><label class="lab" for="precio">Precio con impuestos <output id="o-precio" data-prerender>30.000 €</output></label>
 <input type="range" id="precio" min="12000" max="80000" step="500" value="30000"></div>
 <fieldset><legend>¿Dónde se fabrica?</legend><div class="opts">
 <label><input type="radio" name="ue" value="0"><span>Fuera de la UE</span></label>
 <label><input type="radio" name="ue" value="15" checked><span>En la UE</span></label>
 <label><input type="radio" name="ue" value="25"><span>UE, batería incluida</span></label></div></fieldset>
 <div><label class="lab" for="ccaa">Comunidad donde vives</label><select id="ccaa"><option>Andalucía</option><option>Aragón</option><option>Asturias</option><option>Baleares</option><option>Canarias</option><option>Cantabria</option><option>Castilla-La Mancha</option><option>Castilla y León</option><option>Cataluña</option><option>Comunitat Valenciana</option><option>Extremadura</option><option>Galicia</option><option>La Rioja</option><option>Madrid</option><option>Murcia</option><option>Navarra</option><option>País Vasco</option><option>Ceuta</option><option>Melilla</option></select></div>
-<div><label class="lab" for="punto">Coste del punto de recarga <output id="o-punto"></output></label>
+<div><label class="lab" for="punto">Coste del punto de recarga <output id="o-punto" data-prerender>No lo necesito</output></label>
 <input type="range" id="punto" min="0" max="4000" step="100" value="0"></div>
 <fieldset id="f-pago" hidden><legend>¿Pagaste al menos el 25 % del coche en 2026?</legend><div class="opts">
 <label><input type="radio" name="pago" value="0" checked><span>No</span></label>
@@ -255,7 +255,10 @@
 </form>
 <div aria-live="polite"><h2 class="res-titulo" id="t-calc">Lo que puedes pedir</h2>
 <p class="res-sub">Compra nueva de un particular, no vinculada a una actividad económica.</p>
-<ul class="res-lista" id="res"></ul></div>
+<ul class="res-lista" id="res" data-prerender><li><span class="nm">Deducción en el IRPF</span><span class="pr">3.000 €</span><span class="de">Matriculado antes del 31-12-2026</span><p class="pq">Se resta en la próxima declaración de la renta, y solo si tienes cuota suficiente. Si no llegas a matricularlo a tiempo, vale con pagar el 25 % antes de esa fecha y completar la compra antes de que acabe 2028.</p></li>
+<li><span class="nm">Programa Auto+</span><span class="pr">Hasta 4.050 €</span><span class="de">Sin fondos: lista de espera</span><p class="pq">Es lo que te tocaría si se libera o amplía presupuesto. No lo descuentes de tus cuentas: estar en la lista no da derecho a cobrar.</p></li>
+<li><span class="nm">Certificado de ahorro (CAE)</span><span class="pr">200-700 €</span><span class="de">Si dejas un coche de combustión</span><p class="pq">El coche antiguo debe haber sido tuyo más de dos años y salir de tus manos entre 3 meses antes y 6 después. Pide oferta a varios intermediarios.</p></li>
+<li><span class="nm">En Madrid</span><span class="pr">Abierta</span><span class="de"></span><p class="pq">Plan Mueve Madrid: 2.000 € por achatarrar un vehículo sin etiqueta y comprar un turismo ECO o CERO. Hasta el 31-12-2028.</p></li></ul></div>
 </div></section><section class="wrap g-sec " id="estatales">
 <h2>Estado de las ayudas estatales</h2>
 <div class="g-scroll" tabindex="0" role="region" aria-label="Ayudas estatales, a 26 de diciembre de 2026"><table class="g-tabla ancha"><caption>Ayudas estatales, a 26 de diciembre de 2026</caption><thead><tr><th scope="col">Ayuda</th><th scope="col">Cuánto</th><th scope="col">Estado</th><th scope="col">Fuente</th></tr></thead><tbody>

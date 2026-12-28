@@ -54,7 +54,7 @@
     }
     </script>
 </head>
-<body class="ficha" data-modelo="{{ page.news_model | downcase }}" data-news-keywords="{{ page.news_keywords | join: ',' }}" data-news-model="{{ page.news_model }}">
+<body class="ficha" data-modelo="{{ page.news_model | downcase }}">
 <a class="saltar" href="#contenido">Ir al contenido</a>
 {% include cabecera.html %}
 {%- comment -%} Precio de segunda mano más bajo del modelo, entre las generaciones con al menos 10 anuncios {%- endcomment -%}
@@ -143,12 +143,18 @@
 </section>
 
 <section class="bloque wrap noticias" id="noticias" aria-labelledby="t6">
-  <div><h2 id="t6">Últimas noticias del {{ page.model_short }}</h2><p class="mas"><a id="ver-noticias" href="/porsche/tendencias">Ver todas las tendencias</a></p></div>
-  <ul id="lista-noticias"><li><p>Cargando noticias…</p></li></ul>
+  <div><h2 id="t6">Últimas noticias del {{ page.model_short }}</h2><p class="mas"><a href="/porsche/tendencias?modelo={{ page.news_model }}">Ver todas las tendencias</a></p></div>
+  {% assign clave = page.news_model | append: "" %}{% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}
+  <ul id="lista-noticias">{% for n in site.data.noticias_modelo[clave] %}{% assign mes = n.published | slice: 5, 2 | plus: 0 | minus: 1 %}
+    <li><time datetime="{{ n.published }}">{{ n.source | escape }}, {{ n.published | slice: 8, 2 | plus: 0 }} de {{ meses[mes] }} de {{ n.published | slice: 0, 4 }}</time>
+      <h3><a href="{{ n.url | escape }}" target="_blank" rel="noopener">{{ n.headline | escape }}</a></h3><p>{{ n.excerpt | escape }}</p>
+      {% if n.impact != "" %}<p><b>Nuestra lectura:</b> {{ n.impact | escape }}</p>{% endif %}</li>{% else %}
+    <li><p>Por ahora no hay noticias específicas sobre este modelo.</p></li>{% endfor %}
+  </ul>
 </section>
 </main>
 {% include pie.html %}
 <script src="/assets/base.js?v=1"></script>
-<script src="/assets/ficha.js?v=1"></script>
+<script src="/assets/ficha.js?v=2"></script>
 </body>
 </html>

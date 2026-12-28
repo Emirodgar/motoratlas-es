@@ -231,6 +231,18 @@
     <meta name="twitter:description" content="Calcula el coste real de traer un Porsche de Alemania a España: impuesto de matriculación (IEDMT) según las emisiones de CO2, IVA, trámites y comparación con el precio oficial en España.">
     <meta name="twitter:image" content="https://motoratlas.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="MotorAtlas: guía Porsche en España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #565d66); }
+        .chart-data-scroll { overflow-x: auto; font-size: 14px; }
+        .chart-data-scroll table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data-scroll caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data-scroll th, .chart-data-scroll td { padding: 4px 8px; vertical-align: top; border-bottom: 1px solid rgba(21, 24, 28,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #565d66); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="interior theme-light" data-modelo="911">
 
@@ -286,7 +298,7 @@
 
                 <div class="form-group">
                     <label for="model-select">Modelo de referencia</label>
-                    <select id="model-select"></select>
+                    <select id="model-select" data-prerender><option value="">-- Introduce tus propios datos --</option><option value="0">911 Carrera (992.2, gasolina)</option><option value="1">718 Cayman (gasolina, solo stock)</option><option value="2">Cayenne (gasolina, sin hibridar)</option><option value="3">Cayenne E-Hybrid</option><option value="4">Panamera (gasolina, sin hibridar)</option><option value="5">Panamera 4 E-Hybrid</option><option value="6">Taycan (eléctrico)</option><option value="7">Macan Eléctrico</option></select>
                     <p class="hint">Rellena las emisiones de CO2 orientativas y el precio oficial en España para comparar. Ajusta lo que necesites.</p>
                 </div>
 
@@ -339,28 +351,28 @@
             <section class="card">
                 <h2 class="card-title">Coste estimado en España</h2>
 
-                <p id="bracket-note" class="bracket-note"></p>
+                <p id="bracket-note" data-prerender class="bracket-note">Tramo aplicable: 14,75%. Más de 200 g/km: tramo máximo del 14,75%. Este impuesto se paga igual si matriculas el coche nuevo en España, así que no penaliza especialmente a la importación.</p>
 
                 <div class="results-grid">
                     <div class="result-box highlight">
-                        <div id="result-total" class="value">-</div>
+                        <div id="result-total" data-prerender class="value">161.790 €</div>
                         <div class="label">Coste total puesto en España</div>
                     </div>
                     <div class="result-box">
-                        <div id="result-iedmt" class="value">-</div>
+                        <div id="result-iedmt" data-prerender class="value">20.650 €</div>
                         <div class="label">Impuesto de matriculación</div>
                     </div>
                     <div class="result-box">
-                        <div id="result-tramites" class="value">-</div>
+                        <div id="result-tramites" data-prerender class="value">1140 €</div>
                         <div class="label">IVA + trámites</div>
                     </div>
                 </div>
 
                 <ul class="breakdown-list">
-                    <li><span class="item-label">Precio de compra</span><span id="line-price" class="item-value">-</span></li>
-                    <li><span class="item-label">Impuesto de matriculación (IEDMT)</span><span id="line-iedmt" class="item-value">-</span></li>
-                    <li><span class="item-label">IVA</span><span id="line-iva" class="item-value">-</span></li>
-                    <li><span class="item-label">Transporte, ITV, DGT y gestoría</span><span id="line-tramites" class="item-value">-</span></li>
+                    <li><span class="item-label">Precio de compra</span><span id="line-price" data-prerender class="item-value">140.000 €</span></li>
+                    <li><span class="item-label">Impuesto de matriculación (IEDMT)</span><span id="line-iedmt" data-prerender class="item-value">20.650 €</span></li>
+                    <li><span class="item-label">IVA</span><span id="line-iva" data-prerender class="item-value">No aplica</span></li>
+                    <li><span class="item-label">Transporte, ITV, DGT y gestoría</span><span id="line-tramites" data-prerender class="item-value">1140 €</span></li>
                 </ul>
 
                 <p id="warning-note" class="warning-note">⚠ Sin COC o con especificación no europea, cuenta con una horquilla adicional de <strong>1.500 € a 3.500 €</strong> de homologación individual, más posibles reformas (1.000 € - 2.000 €). Confírmalo con un experto antes de pagar una señal.</p>
@@ -370,6 +382,26 @@
                 <div style="height: 220px; position: relative;"><canvas id="breakdown-chart" data-sin-tabla></canvas></div>
             </section>
         </main>
+
+        <section class="card content-section">
+            <h2>Impuesto de matriculación de cada modelo</h2>
+            <p>El tramo depende de las emisiones oficiales de CO₂. El precio en España ya incluye IVA e impuesto de matriculación.</p>
+            <!-- estatico:importacion -->
+        <div class="chart-data-scroll"><table>
+<caption>Emisiones, tramo del impuesto de matriculación y precio en España</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">CO₂ (WLTP)</th><th scope="col">Impuesto de matriculación</th><th scope="col">Precio nuevo en España</th></tr></thead>
+<tbody>
+<tr><th scope="row">911 Carrera (992.2, gasolina)</th><td>230 g/km</td><td>14,75 %</td><td>159.511 €</td></tr>
+<tr><th scope="row">718 Cayman (gasolina, solo stock)</th><td>210 g/km</td><td>14,75 %</td><td>74.755 €</td></tr>
+<tr><th scope="row">Cayenne (gasolina, sin hibridar)</th><td>254 g/km</td><td>14,75 %</td><td>119.405 €</td></tr>
+<tr><th scope="row">Cayenne E-Hybrid</th><td>95 g/km</td><td>0 %</td><td>121.497 €</td></tr>
+<tr><th scope="row">Panamera (gasolina, sin hibridar)</th><td>227 g/km</td><td>14,75 %</td><td>137.547 €</td></tr>
+<tr><th scope="row">Panamera 4 E-Hybrid</th><td>77 g/km</td><td>0 %</td><td>137.578 €</td></tr>
+<tr><th scope="row">Taycan (eléctrico)</th><td>0 g/km</td><td>0 %</td><td>106.252 €</td></tr>
+<tr><th scope="row">Macan Eléctrico</th><td>0 g/km</td><td>0 %</td><td>83.296 €</td></tr>
+</tbody></table></div>
+        <!-- /estatico:importacion -->
+        </section>
 
         <section class="card content-section">
             <h2>Cómo importar un Porsche de Alemania a España, paso a paso</h2>
