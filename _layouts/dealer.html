@@ -184,7 +184,19 @@
                 </div>
             </section>
 
-            {% if page.reviews_positive or page.reviews_negative %}
+            {% unless page.solo_servicio %}<section class="card">
+                <h2 class="card-title">Antes de comprar o llevar el coche</h2>
+                <div class="about-content">
+                    <ul>
+                        <li><a href="/porsche/coste-real">Coste real a cinco años</a>: mantenimiento, seguro, consumibles y pérdida de valor de cada modelo.</li>
+                        <li><a href="/porsche/fallos">Fallos por generación</a>: averías típicas y lo que suele costar repararlas.</li>
+                        <li><a href="/porsche/garantia-porsche-approved">Garantía Porsche Approved</a>: qué cubre, qué coches la admiten y cómo contratarla si compraste a un particular.</li>
+                    </ul>
+                </div>
+                <p class="reviews-note">Son guías de MotorAtlas para toda la gama, no precios ni condiciones de este centro.</p>
+            </section>
+
+            {% endunless %}            {% if page.reviews_positive or page.reviews_negative %}
             <section class="card">
                 <h2 class="card-title">Opiniones de los clientes en Google</h2>
                 <div class="reviews-summary">
