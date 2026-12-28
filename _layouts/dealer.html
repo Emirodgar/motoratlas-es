@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.dealer_name }}{% if page.solo_servicio %}: taller, horario y cita{% endif %} | MotorAtlas</title>
-    <meta name="description" content="{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}">
+    <meta name="description" content="{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, {% if page.horario %}horario, {% endif %}opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}">
     <link rel="canonical" href="https://motoratlas.es{{ page.url | replace: 'index.html', '' | replace: '.html', '' }}">
-    {% capture og_desc %}{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}{% endcapture %}
+    {% capture og_desc %}{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, {% if page.horario %}horario, {% endif %}opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}{% endcapture %}
     {% capture og_title %}{{ page.dealer_name }}{% if page.solo_servicio %}: taller, horario y cita{% endif %} | MotorAtlas{% endcapture %}
     {% include opengraph.html title=og_title description=og_desc %}
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -155,16 +155,22 @@
                     </div>
                     <p class="dealer-address">📍 {{ page.address }}</p>
                     <div class="dealer-actions">
-                        {% if page.cita_url %}<a href="{{ page.cita_url }}" class="primary" target="_blank" rel="noopener">Pedir cita de taller</a>
-                        {% endif %}<a href="tel:{{ page.phone }}"{% unless page.cita_url %} class="primary"{% endunless %}>📞 Llamar</a>
+                        {% if page.cita_url and page.solo_servicio %}<a href="{{ page.cita_url }}" class="primary" target="_blank" rel="noopener">Pedir cita de taller</a>
+                        {% endif %}<a href="tel:{{ page.phone }}"{% unless page.solo_servicio %} class="primary"{% endunless %}>📞 Llamar</a>{% if page.cita_url and page.solo_servicio != true %}
+                        <a href="{{ page.cita_url }}" target="_blank" rel="noopener">Pedir cita de taller</a>{% endif %}
                         <a id="directions-link" href="#" target="_blank">🧭 Cómo llegar</a>
                     </div>
                 </div>
             </section>
 
             {% if page.horario %}<section class="card">
-                <h2 class="card-title">Horario del taller</h2>
-                <div class="about-content">
+                <h2 class="card-title">Horario{% unless page.horario_ventas %} del taller{% endunless %}</h2>
+                <div class="about-content">{% if page.horario_ventas %}
+                    <h3>Ventas</h3>
+                    <ul>
+                        {% for item in page.horario_ventas %}<li>{{ item }}</li>{% endfor %}
+                    </ul>
+                    <h3>Taller y posventa</h3>{% endif %}
                     <ul>
                         {% for item in page.horario %}<li>{{ item }}</li>{% endfor %}
                     </ul>
