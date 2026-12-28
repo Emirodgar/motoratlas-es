@@ -116,8 +116,7 @@
       "image": "https://motoratlas.es{{ page.cover_image }}",{% endif %}{% if page.google_profile_url %}
       "hasMap": {{ page.google_profile_url | jsonify }},{% endif %}{% if page.horario_schema %}
       "openingHours": {{ page.horario_schema | jsonify }},{% endif %}{% if page.instagram %}
-      "sameAs": [{{ page.instagram | jsonify }}],{% endif %}{% if page.rating and page.review_count and page.solo_servicio != true %}
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": {{ page.rating }}, "bestRating": 5, "worstRating": 1, "reviewCount": {{ page.review_count }} },{% endif %}
+      "sameAs": [{{ page.instagram | jsonify }}],{% endif %}
       "isPartOf": { "@type": "WebSite", "@id": "https://motoratlas.es/#website", "name": "MotorAtlas", "url": "https://motoratlas.es/" }
     }
     </script>
