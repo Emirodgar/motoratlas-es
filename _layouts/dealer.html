@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.dealer_name }} | MotorAtlas</title>
-    <meta name="description" content="{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.">
+    <title>{{ page.dealer_name }}{% if page.solo_servicio %}: taller, horario y cita{% endif %} | MotorAtlas</title>
+    <meta name="description" content="{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}">
     <link rel="canonical" href="https://motoratlas.es{{ page.url | replace: 'index.html', '' | replace: '.html', '' }}">
-    {% capture og_desc %}{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endcapture %}
-    {% capture og_title %}{{ page.dealer_name }} | MotorAtlas{% endcapture %}
+    {% capture og_desc %}{% if page.solo_servicio %}{{ page.dealer_name }}: horario, cita de taller, servicios y opiniones de clientes ({{ page.rating }}/5 en Google). Centro de servicio oficial, sin venta de coches, en {{ page.address }}.{% else %}{{ page.dealer_name }}: dirección, teléfono, opiniones de clientes en Google ({{ page.rating }}/5{% if page.review_count %}, {{ page.review_count }} reseñas{% endif %}) y cómo llegar. Concesionario oficial Porsche en {{ page.address }}.{% endif %}{% endcapture %}
+    {% capture og_title %}{{ page.dealer_name }}{% if page.solo_servicio %}: taller, horario y cita{% endif %} | MotorAtlas{% endcapture %}
     {% include opengraph.html title=og_title description=og_desc %}
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.png">
@@ -104,17 +104,19 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "AutoDealer",
+      "@type": "{% if page.solo_servicio %}AutoRepair{% else %}AutoDealer{% endif %}",
       "@id": "https://motoratlas.es{{ page.url | remove: '.html' }}#dealer",
       "name": {{ page.dealer_name | jsonify }},
       "url": "https://motoratlas.es{{ page.url | remove: '.html' }}",
       "brand": { "@type": "Brand", "name": "Porsche" },
-      "description": "Concesionario oficial Porsche: dirección, teléfono y valoración media en Google.",
+      "description": "{% if page.solo_servicio %}Centro de servicio oficial Porsche: taller y posventa, sin venta de coches.{% else %}Concesionario oficial Porsche: dirección, teléfono y valoración media en Google.{% endif %}",
       "address": { "@type": "PostalAddress", "streetAddress": {{ page.address | jsonify }}, "addressCountry": "ES" },{% if page.phone %}
       "telephone": "+34{{ page.phone | replace: ' ', '' }}",{% endif %}{% if page.lat and page.lng %}
       "geo": { "@type": "GeoCoordinates", "latitude": {{ page.lat }}, "longitude": {{ page.lng }} },{% endif %}{% if page.cover_image %}
       "image": "https://motoratlas.es{{ page.cover_image }}",{% endif %}{% if page.google_profile_url %}
-      "hasMap": {{ page.google_profile_url | jsonify }},{% endif %}{% if page.rating and page.review_count %}
+      "hasMap": {{ page.google_profile_url | jsonify }},{% endif %}{% if page.horario_schema %}
+      "openingHours": {{ page.horario_schema | jsonify }},{% endif %}{% if page.instagram %}
+      "sameAs": [{{ page.instagram | jsonify }}],{% endif %}{% if page.rating and page.review_count and page.solo_servicio != true %}
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": {{ page.rating }}, "bestRating": 5, "worstRating": 1, "reviewCount": {{ page.review_count }} },{% endif %}
       "isPartOf": { "@type": "WebSite", "@id": "https://motoratlas.es/#website", "name": "MotorAtlas", "url": "https://motoratlas.es/" }
     }
@@ -153,13 +155,24 @@
                     </div>
                     <p class="dealer-address">📍 {{ page.address }}</p>
                     <div class="dealer-actions">
-                        <a href="tel:{{ page.phone }}" class="primary">📞 Llamar</a>
+                        {% if page.cita_url %}<a href="{{ page.cita_url }}" class="primary" target="_blank" rel="noopener">Pedir cita de taller</a>
+                        {% endif %}<a href="tel:{{ page.phone }}"{% unless page.cita_url %} class="primary"{% endunless %}>📞 Llamar</a>
                         <a id="directions-link" href="#" target="_blank">🧭 Cómo llegar</a>
                     </div>
                 </div>
             </section>
 
-            <section class="card">
+            {% if page.horario %}<section class="card">
+                <h2 class="card-title">Horario del taller</h2>
+                <div class="about-content">
+                    <ul>
+                        {% for item in page.horario %}<li>{{ item }}</li>{% endfor %}
+                    </ul>
+                </div>
+                <p class="reviews-note">Según la <a href="{{ page.web_oficial }}" target="_blank" rel="noopener">web oficial del centro</a>, consultada el {{ page.horario_consultado }}. Confirma por teléfono en festivos.</p>
+            </section>
+
+            {% endif %}<section class="card">
                 <h2 class="card-title">Sobre el centro</h2>
                 <div class="about-content">
                     {{ content }}
@@ -180,14 +193,14 @@
                     {% endif %}
                     {% if page.reviews_negative %}
                     <div class="reviews-negative">
-                        <h3>Quejas más comunes</h3>
+                        <h3>{% if page.solo_servicio %}Lo que critican{% else %}Quejas más comunes{% endif %}</h3>
                         <ul>
                             {% for item in page.reviews_negative %}<li>{{ item }}</li>{% endfor %}
                         </ul>
                     </div>
                     {% endif %}
                 </div>
-                <p class="reviews-note">Resumen elaborado a partir de una muestra de reseñas públicas en Google. No sustituye la lectura de las reseñas originales.</p>
+                <p class="reviews-note">Resumen elaborado a partir de una muestra de reseñas públicas en Google{% if page.resenas_consultadas %}, consultada en {{ page.resenas_consultadas }}{% endif %}. No sustituye la lectura de las reseñas originales.</p>
                 {% if page.google_profile_url %}<a href="{{ page.google_profile_url }}" target="_blank" rel="noopener" class="reviews-link">Ver todas las reseñas en Google →</a>{% endif %}
             </section>
             {% endif %}
@@ -199,8 +212,8 @@
 
             <section class="card">
                 <h2 class="card-title">Redes sociales</h2>
-                <div id="social-links" class="social-links"></div>
-                <p class="social-note">Buscamos los perfiles oficiales del centro en cada red social.</p>
+                {% if page.instagram %}<div class="social-links"><a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram oficial del centro</a></div>{% else %}<div id="social-links" class="social-links"></div>
+                <p class="social-note">Buscamos los perfiles oficiales del centro en cada red social.</p>{% endif %}
             </section>
         </main>
     </div>
@@ -259,7 +272,7 @@
         renderStars();
         renderDirectionsLink();
         renderMap();
-        renderSocialLinks();
+        {% unless page.instagram %}renderSocialLinks();{% endunless %}
     });
     </script>
 

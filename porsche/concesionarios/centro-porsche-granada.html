@@ -7,7 +7,17 @@ phone: "958347948"
 rating: 4.5
 review_count: 107
 google_profile_url: "https://www.google.com/maps/place/Centro+Servicio+Porsche+Granada/@37.052345,-3.654544,17z/data=!3m1!4b1!4m6!3m5!1s0xd6e0f283237758b:0x803a6462c1adb2b2!8m2!3d37.052345!4d-3.654544!16s%2Fg%2F11fslwvcz5"
-cover_image: "/img/concesionarios/generico.jpg"
+solo_servicio: true
+web_oficial: "https://dealer.porsche.com/es/granada/es-ES"
+cita_url: "https://www.porsche.com/spain/accessoriesandservice/porscheservice/serviceandmaintenance/appointmentplanner/"
+instagram: "https://www.instagram.com/centroservicioporschegranada/"
+horario:
+  - "Lunes a viernes: 9:00-13:30 y 16:00-19:00"
+  - "Sábado: con cita previa"
+  - "Domingo: cerrado"
+horario_schema: ["Mo-Fr 09:00-13:30", "Mo-Fr 16:00-19:00"]
+horario_consultado: "28 de diciembre de 2026"
+resenas_consultadas: "diciembre de 2026"
 reviews_positive:
   - "Trato cercano y profesional, con menciones repetidas a Miriam y también a Paco y Sheila."
   - "Comunicación clara sobre los trabajos y mantenimiento cuidado, con clientes que repiten."
@@ -20,4 +30,29 @@ lng: -3.654544
 
 <p>Centro Porsche Granada es un centro de servicio oficial de la marca: se dedica al taller y la posventa, y no tiene exposición ni venta de coches.</p>
 
-<p>Situado en la carretera Bailén-Motril, en Padul, atiende a clientes de Granada y su provincia que necesitan una revisión, una reparación u otro servicio de posventa. Para comprar un coche o hacer una prueba de conducción hay que acudir a otro centro de la red, como el de <a href="/porsche/concesionarios/centro-porsche-malaga">Málaga</a>.</p>
+<p>Situado en la carretera Bailén-Motril, en Padul, atiende a clientes de Granada y su provincia que necesitan una revisión, una reparación u otro servicio de posventa.</p>
+
+<h3>Qué servicios ofrece</h3>
+<ul>
+    <li><a href="https://www.porsche.com/spain/accessoriesandservice/porscheservice/serviceandmaintenance/" target="_blank" rel="noopener">Mantenimiento y reparación</a></li>
+    <li><a href="https://www.porsche.com/spain/accessoriesandservice/porscheservice/parts/" target="_blank" rel="noopener">Recambios originales</a></li>
+    <li><a href="https://www.porsche.com/spain/accessoriesandservice/tequipment/" target="_blank" rel="noopener">Accesorios Tequipment</a></li>
+    <li><a href="https://www.porsche.com/spain/accessoriesandservice/classic/" target="_blank" rel="noopener">Porsche Classic</a>, para modelos clásicos</li>
+</ul>
+<p>Son los que anuncia el centro en su web. Los enlaces llevan a la explicación general de Porsche España; para un trabajo concreto, pregunta antes por teléfono.</p>
+
+<h3>Antes de llevar el coche</h3>
+<p>Como referencia, esto calculamos que cuesta el mantenimiento programado durante cinco años. Son estimaciones de MotorAtlas, no tarifas de este taller:</p>
+<ul>
+    {% for coche in site.data.costes %}{% for partida in coche[1].partidas %}{% if partida.nombre == "Mantenimiento" %}<li>{{ coche[0] }}: {{ partida.texto }}</li>
+    {% endif %}{% endfor %}{% endfor %}
+</ul>
+<p>Tienes el desglose completo en <a href="/porsche/coste-real">coste real a cinco años</a> y las averías típicas de cada generación en <a href="/porsche/fallos">fallos por modelo</a>. Si el coche ya no tiene garantía de fábrica, mira <a href="/porsche/garantia-porsche-approved">qué cubre la garantía Porsche Approved</a> y pregunta al centro si hace la inspección necesaria para contratarla.</p>
+
+<h3>Si quieres comprar un Porsche</h3>
+<p>Los centros con venta más cercanos, en línea recta desde Padul, son:</p>
+<ul>
+    <li><a href="/porsche/concesionarios/centro-porsche-malaga">Málaga</a>, a unos 87 km</li>
+    <li><a href="/porsche/concesionarios/centro-porsche-marbella">Marbella</a>, a unos 131 km</li>
+    <li><a href="/porsche/concesionarios/centro-porsche-sevilla">Sevilla</a>, a unos 214 km</li>
+</ul>
