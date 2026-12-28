@@ -5,11 +5,11 @@
   {
    "#": "1",
    "Modelo": "718 Cayman / Boxster (982) ▸ 718",
-   "Usuarios": "71",
+   "Usuarios": "76",
    "Reparto": "",
-   "% positivo": "95 %",
-   "Wilson": "0.86",
-   "Neto": "+47.8",
+   "% positivo": "96 %",
+   "Wilson": "0.87",
+   "Neto": "+52.8",
    "Fiabilidad de la muestra": "alta"
   },
   {
@@ -45,35 +45,45 @@
   {
    "#": "5",
    "Modelo": "911 (991, 2012-2019) ▸ 911",
-   "Usuarios": "120",
+   "Usuarios": "129",
    "Reparto": "",
-   "% positivo": "88 %",
-   "Wilson": "0.78",
-   "Neto": "+49.6",
+   "% positivo": "89 %",
+   "Wilson": "0.79",
+   "Neto": "+54.4",
    "Fiabilidad de la muestra": "alta"
   },
   {
    "#": "6",
-   "Modelo": "911 (992, 2019-hoy) ▸ 911",
-   "Usuarios": "176",
-   "Reparto": "",
-   "% positivo": "78 %",
-   "Wilson": "0.70",
-   "Neto": "+66",
-   "Fiabilidad de la muestra": "alta"
-  },
-  {
-   "#": "7",
    "Modelo": "Cayman / Boxster (981) ▸ 718",
-   "Usuarios": "50",
+   "Usuarios": "54",
    "Reparto": "",
-   "% positivo": "98 %",
-   "Wilson": "0.86",
-   "Neto": "+29",
+   "% positivo": "99 %",
+   "Wilson": "0.87",
+   "Neto": "+33",
    "Fiabilidad de la muestra": "media"
   },
   {
+   "#": "7",
+   "Modelo": "911 (992, 2019-hoy) ▸ 911",
+   "Usuarios": "189",
+   "Reparto": "",
+   "% positivo": "78 %",
+   "Wilson": "0.70",
+   "Neto": "+69.8",
+   "Fiabilidad de la muestra": "alta"
+  },
+  {
    "#": "8",
+   "Modelo": "911 (996, 1998-2004) ▸ 911",
+   "Usuarios": "65",
+   "Reparto": "",
+   "% positivo": "93 %",
+   "Wilson": "0.80",
+   "Neto": "+30",
+   "Fiabilidad de la muestra": "media"
+  },
+  {
+   "#": "9",
    "Modelo": "Cayman / Boxster (987) ▸ 718",
    "Usuarios": "49",
    "Reparto": "",
@@ -83,17 +93,17 @@
    "Fiabilidad de la muestra": "media"
   },
   {
-   "#": "9",
-   "Modelo": "911 (996, 1998-2004) ▸ 911",
-   "Usuarios": "61",
+   "#": "10",
+   "Modelo": "911 (997, 2004-2012) ▸ 911",
+   "Usuarios": "78",
    "Reparto": "",
-   "% positivo": "93 %",
-   "Wilson": "0.79",
-   "Neto": "+28.3",
-   "Fiabilidad de la muestra": "media"
+   "% positivo": "89 %",
+   "Wilson": "0.76",
+   "Neto": "+31.1",
+   "Fiabilidad de la muestra": "alta"
   },
   {
-   "#": "10",
+   "#": "11",
    "Modelo": "Panamera (971, 2016-2023) ▸ Panamera",
    "Usuarios": "66",
    "Reparto": "",
@@ -103,33 +113,23 @@
    "Fiabilidad de la muestra": "alta"
   },
   {
-   "#": "11",
-   "Modelo": "911 (997, 2004-2012) ▸ 911",
-   "Usuarios": "73",
-   "Reparto": "",
-   "% positivo": "89 %",
-   "Wilson": "0.76",
-   "Neto": "+29.7",
-   "Fiabilidad de la muestra": "alta"
-  },
-  {
    "#": "12",
    "Modelo": "911 GT3 / GT3 RS / GT2 RS ▸ 911",
-   "Usuarios": "54",
+   "Usuarios": "57",
    "Reparto": "",
-   "% positivo": "86 %",
-   "Wilson": "0.72",
-   "Neto": "+27",
+   "% positivo": "87 %",
+   "Wilson": "0.73",
+   "Neto": "+29",
    "Fiabilidad de la muestra": "alta"
   },
   {
    "#": "13",
    "Modelo": "911 refrigerado por aire (964/993) ▸ 911",
-   "Usuarios": "33",
+   "Usuarios": "36",
    "Reparto": "",
    "% positivo": "99 %",
-   "Wilson": "0.81",
-   "Neto": "+17.4",
+   "Wilson": "0.82",
+   "Neto": "+18.8",
    "Fiabilidad de la muestra": "media"
   },
   {
@@ -175,11 +175,11 @@
   {
    "#": "18",
    "Modelo": "Cayenne (955/957, 2002-2010) ▸ Cayenne",
-   "Usuarios": "48",
+   "Usuarios": "50",
    "Reparto": "",
-   "% positivo": "74 %",
-   "Wilson": "0.54",
-   "Neto": "+10.8",
+   "% positivo": "77 %",
+   "Wilson": "0.57",
+   "Neto": "+12.8",
    "Fiabilidad de la muestra": "media"
   },
   {

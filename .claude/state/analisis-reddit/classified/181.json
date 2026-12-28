@@ -1,0 +1,576 @@
+[
+ {
+  "id": "ozjrzwo",
+  "models": [
+   "cayman-981"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Tiene un 981 S y un 911 GTS de 2024, y el 981 S es su preferido de los dos."
+ },
+ {
+  "id": "ozjrzwo#2",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Propietario de un 992.1 GTS de 2024: le encanta, aunque lo sitúa justo por detrás de su 981 S."
+ },
+ {
+  "id": "ok6gcaa",
+  "models": [
+   "911-air"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Propietario de un 993 de 1996, encantado con el coche."
+ },
+ {
+  "id": "ok5rdio",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Un mes con su primer 911, un 992.1 Carrera 2S: de viaje, cuenta los días para volver a conducirlo."
+ },
+ {
+  "id": "ok65e4g",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "valor",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Desde que compró su Cayman GTS 4.0 dejó de mirar otros coches: no ve nada mejor por menos de 200.000 dólares."
+ },
+ {
+  "id": "ok675tv",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Con su 911 Carrera S de 2021 no siente necesidad de tener ningún otro coche."
+ },
+ {
+  "id": "ok5ofb5",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Estrena un Carrera T y quiere conducirlo a todas horas; no se cansa de él."
+ },
+ {
+  "id": "okc0rer",
+  "models": [
+   "911-997"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Su primer Porsche es un 997.1 y lo echa de menos cada momento que no lo tiene cerca."
+ },
+ {
+  "id": "ok5zkso",
+  "models": [
+   "911-992",
+   "911-991",
+   "911-997",
+   "911-996",
+   "911-air"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Compró un 911 4S después de haber regalado un Panamera a su pareja y está enganchado."
+ },
+ {
+  "id": "ok6bfg2",
+  "models": [
+   "cayenne-9pa"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Ha tenido tres Porsche y recuerda su Cayenne S Titanium de 2006 como un coche extraordinario."
+ },
+ {
+  "id": "ok7q4j4",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Dos años con un 718 GTS y sigue buscando excusas para conducirlo."
+ },
+ {
+  "id": "ok7qe8w",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Propietario de un 718 Cayman GTS: solo un Ferrari le parecería un paso adelante, y aun así usaría más el Porsche."
+ },
+ {
+  "id": "19urhtxcjo8bm",
+  "models": [
+   "cayman-981"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "valor",
+    "p": "pos"
+   },
+   {
+    "a": "fiabilidad",
+    "p": "pos"
+   },
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "diseno",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Propietario de un 981: lo recomienda para uso diario y circuito por precio, prestaciones y una fiabilidad razonable."
+ },
+ {
+  "id": "19urhy7qthdeq",
+  "models": [
+   "cayman-981"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "costes",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Lleva años exigiendo a su 981: mejora cuanto más fuerte se conduce y gasta poco en consumibles, aunque el acceso al motor es malo."
+ },
+ {
+  "id": "19urhy8fih8h0",
+  "models": [
+   "cayman-981"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "valor",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Muy contento con su Boxster 981 básico de 2013, comprado certificado a un precio que considera razonable."
+ },
+ {
+  "id": "19urzlsk7ffvp",
+  "models": [
+   "911-991"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "uso_diario",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Usa a diario un 991.2 Turbo S cabrio; tras cuatro 911 anteriores, es el que más disfruta al volante."
+ },
+ {
+  "id": "19uqc6t6psjz6",
+  "models": [
+   "911-991"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "valor",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Hizo 150.000 millas con un 991.2 Turbo S y aún le dieron 100.000 dólares por él al cambiarlo por un 992.2."
+ },
+ {
+  "id": "19urleuxe18v9",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "neg",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "valor",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Propietario de un 992.1 Turbo S: ya recibe ofertas a la baja y le da miedo usarlo por si pierde más valor."
+ },
+ {
+  "id": "19uoakh3rbkte",
+  "models": [
+   "911-991"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Tuvo un 991.1 Turbo S, lo describe como increíblemente capaz y quiere volver a tener uno."
+ },
+ {
+  "id": "19umlwiltbsbk",
+  "models": [
+   "911-992",
+   "911-991",
+   "911-997",
+   "911-996",
+   "911-air"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "uso_diario",
+    "p": "pos"
+   },
+   {
+    "a": "diseno",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Usa su 911 como coche diario, compra incluida, y cree que su diseño no pasa de moda."
+ },
+ {
+  "id": "19ulswdx928md",
+  "models": [
+   "911-992",
+   "911-991"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "uso_diario",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Usa a diario un 911 Turbo S modificado: 33.000 millas y muy satisfecho."
+ },
+ {
+  "id": "19s24r6y53doi",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "neu",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "fiabilidad",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Le entusiasma su 992.1, pero está molesto por unos problemas mecánicos a las 12.000 millas."
+ },
+ {
+  "id": "19s246cs1djic",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "diseno",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Tiene un 992.2 desde septiembre: siempre elige las llaves del 911 y le gustan sus caderas anchas."
+ },
+ {
+  "id": "19s69udauxj42",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "uso_diario",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Admite que su 992 no es nada práctico viviendo en Nueva York, pero le parece fantástico cada vez que lo saca."
+ },
+ {
+  "id": "mto9eiy",
+  "models": [
+   "911-992",
+   "911-991",
+   "911-997"
+  ],
+  "sentiment": "neg",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "costes",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Vendió su 911 C4S porque el coste total no compensaba las sensaciones que le daba."
+ },
+ {
+  "id": "mtoh69x",
+  "models": [
+   "911-992",
+   "911-991",
+   "911-997"
+  ],
+  "sentiment": "neg",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Su 911 con PDK cumplía bien, pero el cambio le hacía sentirse aún más desconectado del coche."
+ },
+ {
+  "id": "mtoatn6",
+  "models": [
+   "911-992",
+   "911-991",
+   "911-997",
+   "911-996"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Echa mucho de menos su C4S cabrio; lo cambió por un coche más grande y rápido, pero menos divertido, y quiere volver."
+ },
+ {
+  "id": "mtoes2e",
+  "models": [
+   "911-992"
+  ],
+  "sentiment": "neg",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "valor",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Propietario de un 992.1 GTS: le gusta, pero no cree que ofrezca una experiencia de 160.000 dólares."
+ },
+ {
+  "id": "mtob3gw",
+  "models": [
+   "911-gt"
+  ],
+  "sentiment": "neu",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "uso_diario",
+    "p": "neg"
+   }
+  ],
+  "resumen_es": "Tiene un 992.1 GT3 y un Lamborghini Huracán Tecnica, y el Lamborghini le resulta mucho más fácil para el día a día."
+ },
+ {
+  "id": "mtp6pp3",
+  "models": [
+   "911-gt"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Eligió un 992 GT3 frente a Ferrari, Aston Martin y McLaren; el sonido de su seis cilindros le parece celestial."
+ },
+ {
+  "id": "mtoqhys",
+  "models": [
+   "911-996"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "valor",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Prefiere seguir exprimiendo sin remordimientos su 996 de 25.000 dólares antes que comprar un 992 nuevo."
+ },
+ {
+  "id": "mtojwcc",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Propietario de un 718 Cayman GTS: lo ve mejor deportivo que un 911, salvo a partir del GT3."
+ },
+ {
+  "id": "mtow4ia",
+  "models": [
+   "911-gt"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Piensa conservar su 997.2 GT3 RS hasta que ya no pueda conducir con cambio manual."
+ },
+ {
+  "id": "mtow4ia#2",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Tiene un 718 Spyder que quiere conservar mientras pueda conducir con cambio manual."
+ },
+ {
+  "id": "mtow4ia#3",
+  "models": [
+   "911-991"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Tras muchos 911, su 991.1 Targa GTS es uno de los tres coches que piensa conservar siempre."
+ },
+ {
+  "id": "mtou3p5",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   },
+   {
+    "a": "valor",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Compró un 718 Boxster 2.5 usado por cerca de la mitad de su precio nuevo y le parece divertidísimo."
+ },
+ {
+  "id": "phcudgs",
+  "models": [
+   "cayenne-9pa"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [
+   {
+    "a": "conduccion",
+    "p": "pos"
+   }
+  ],
+  "resumen_es": "Propietario de un Cayenne Turbo de 2008: le encanta conducirlo."
+ },
+ {
+  "id": "pgxeo91",
+  "models": [
+   "718-982"
+  ],
+  "sentiment": "pos",
+  "basis": "owner",
+  "aspects": [],
+  "resumen_es": "Le encanta su 718 Boxster y lo ve muy superior al 996 que tuvo antes."
+ }
+]

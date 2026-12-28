@@ -67,7 +67,7 @@ def aggregate(votes, aspects_votes, quotes_src, label):
         cons = sorted(((a, v["neg"]) for a, v in asp.items() if v["neg"] >= 1), key=lambda x: -x[1])[:3]
         qs = {"pos": [], "neg": []}
         seen_users = set()
-        for q in sorted(quotes_src.get(key, []), key=lambda q: -q["score"]):
+        for q in sorted(quotes_src.get(key, []), key=lambda q: -(q["score"] or 0)):
             if q["user"] in seen_users or len(qs[q["sentiment"]]) >= 3:
                 continue
             seen_users.add(q["user"])

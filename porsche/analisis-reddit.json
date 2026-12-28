@@ -1,13 +1,13 @@
 {
- "generated": "2026-10-08",
+ "generated": "2026-12-28",
  "stats": {
-  "threads": 113,
-  "comments_fetched": 8770,
-  "comments_classified": 2091,
-  "comments_counted": 1635,
-  "users_counted": 1096,
+  "threads": 118,
+  "comments_fetched": 8953,
+  "comments_classified": 2129,
+  "comments_counted": 1673,
+  "users_counted": 1127,
   "period_from": "2025-05-02",
-  "period_to": "2026-10-03"
+  "period_to": "2026-12-27"
  },
  "aspects_es": {
   "fiabilidad": "Fiabilidad",
@@ -23,28 +23,28 @@
   {
    "id": "718",
    "label": "718",
-   "users": 184,
-   "votes_effective": 182.0,
-   "pos": 154.0,
+   "users": 193,
+   "votes_effective": 191.0,
+   "pos": 163.0,
    "neg": 8.0,
    "neu": 20.0,
-   "net": 146.0,
+   "net": 155.0,
    "pct_positive": 95,
-   "wilson": 0.906,
-   "rank_score": 6.52,
+   "wilson": 0.91,
+   "rank_score": 6.633,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 105.5
+     "users": 112.5
     },
     {
      "aspect": "valor",
-     "users": 36.5
+     "users": 40.5
     },
     {
      "aspect": "fiabilidad",
-     "users": 19.5
+     "users": 20.5
     }
    ],
    "cons": [
@@ -105,42 +105,42 @@
   {
    "id": "911",
    "label": "911",
-   "users": 345,
-   "votes_effective": 343.0,
-   "pos": 245.0,
-   "neg": 40.0,
-   "neu": 58.0,
-   "net": 205.0,
+   "users": 367,
+   "votes_effective": 365.0,
+   "pos": 262.0,
+   "neg": 43.0,
+   "neu": 60.0,
+   "net": 219.0,
    "pct_positive": 86,
    "wilson": 0.815,
-   "rank_score": 6.261,
+   "rank_score": 6.346,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 146.5
+     "users": 154.5
     },
     {
      "aspect": "uso_diario",
-     "users": 49.0
+     "users": 52.0
     },
     {
      "aspect": "valor",
-     "users": 47.5
+     "users": 49.5
     }
    ],
    "cons": [
     {
-     "aspect": "conduccion",
-     "users": 28.0
+     "aspect": "uso_diario",
+     "users": 30.0
     },
     {
-     "aspect": "uso_diario",
-     "users": 28.0
+     "aspect": "conduccion",
+     "users": 29.0
     },
     {
      "aspect": "costes",
-     "users": 23.0
+     "users": 24.0
     }
    ],
    "quotes_pos": [
@@ -187,20 +187,20 @@
   {
    "id": "Cayenne",
    "label": "Cayenne",
-   "users": 224,
-   "votes_effective": 220.5,
-   "pos": 162.0,
+   "users": 226,
+   "votes_effective": 222.5,
+   "pos": 164.0,
    "neg": 28.0,
    "neu": 30.5,
-   "net": 134.0,
+   "net": 136.0,
    "pct_positive": 85,
-   "wilson": 0.795,
-   "rank_score": 5.628,
+   "wilson": 0.797,
+   "rank_score": 5.659,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 104.5
+     "users": 105.5
     },
     {
      "aspect": "uso_diario",
@@ -517,24 +517,24 @@
   {
    "id": "718-982",
    "label": "718 Cayman / Boxster (982)",
-   "users": 71,
-   "votes_effective": 56.8,
-   "pos": 50.2,
+   "users": 76,
+   "votes_effective": 61.8,
+   "pos": 55.2,
    "neg": 2.5,
    "neu": 4.0,
-   "net": 47.8,
-   "pct_positive": 95,
-   "wilson": 0.859,
-   "rank_score": 4.814,
+   "net": 52.8,
+   "pct_positive": 96,
+   "wilson": 0.87,
+   "rank_score": 5.001,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 41.2
+     "users": 45.2
     },
     {
      "aspect": "valor",
-     "users": 9.2
+     "users": 11.2
     },
     {
      "aspect": "diseno",
@@ -824,38 +824,38 @@
   {
    "id": "911-991",
    "label": "911 (991, 2012-2019)",
-   "users": 120,
-   "votes_effective": 79.4,
-   "pos": 57.1,
-   "neg": 7.6,
+   "users": 129,
+   "votes_effective": 84.9,
+   "pos": 62.3,
+   "neg": 7.9,
    "neu": 14.7,
-   "net": 49.6,
-   "pct_positive": 88,
-   "wilson": 0.782,
-   "rank_score": 4.428,
+   "net": 54.4,
+   "pct_positive": 89,
+   "wilson": 0.792,
+   "rank_score": 4.589,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 33.0
+     "users": 35.3
     },
     {
      "aspect": "uso_diario",
-     "users": 13.4
+     "users": 15.1
     },
     {
      "aspect": "valor",
-     "users": 12.4
+     "users": 13.4
     }
    ],
    "cons": [
     {
      "aspect": "conduccion",
-     "users": 8.1
+     "users": 8.4
     },
     {
      "aspect": "costes",
-     "users": 5.5
+     "users": 5.8
     },
     {
      "aspect": "uso_diario",
@@ -905,26 +905,90 @@
    "family": "911"
   },
   {
+   "id": "cayman-981",
+   "label": "Cayman / Boxster (981)",
+   "users": 54,
+   "votes_effective": 37.3,
+   "pos": 33.5,
+   "neg": 0.5,
+   "neu": 3.3,
+   "net": 33.0,
+   "pct_positive": 99,
+   "wilson": 0.874,
+   "rank_score": 4.444,
+   "confidence": "media",
+   "pros": [
+    {
+     "aspect": "conduccion",
+     "users": 20.4
+    },
+    {
+     "aspect": "valor",
+     "users": 9.8
+    },
+    {
+     "aspect": "fiabilidad",
+     "users": 6.3
+    }
+   ],
+   "cons": [
+    {
+     "aspect": "costes",
+     "users": 1.3
+    },
+    {
+     "aspect": "conduccion",
+     "users": 1.0
+    },
+    {
+     "aspect": "valor",
+     "users": 1.0
+    }
+   ],
+   "quotes_pos": [
+    {
+     "text": "Con su mujer tiene un Cayman S 981 y un Boxster 981; ambos son geniales y ofrecen experiencias distintas.",
+     "url": "https://www.reddit.com/comments/1u15cyz/_/oqn4vsf/",
+     "score": 5,
+     "basis": "owner"
+    },
+    {
+     "text": "Vendió su 991 Carrera S por un Boxster Spyder 981, mucho más divertido y atractivo en conducción.",
+     "url": "https://www.reddit.com/comments/1u15cyz/_/oqou9eh/",
+     "score": 5,
+     "basis": "owner"
+    },
+    {
+     "text": "Feliz con su Boxster 981; incluso lo considera mejor compra que la mayoría de 911 actuales.",
+     "url": "https://www.reddit.com/comments/1u15cyz/_/oqqipxr/",
+     "score": 4,
+     "basis": "owner"
+    }
+   ],
+   "quotes_neg": [],
+   "family": "718"
+  },
+  {
    "id": "911-992",
    "label": "911 (992, 2019-hoy)",
-   "users": 176,
-   "votes_effective": 143.2,
-   "pos": 91.8,
-   "neg": 25.8,
-   "neu": 25.7,
-   "net": 66.0,
+   "users": 189,
+   "votes_effective": 152.7,
+   "pos": 97.9,
+   "neg": 28.1,
+   "neu": 26.7,
+   "net": 69.8,
    "pct_positive": 78,
-   "wilson": 0.698,
-   "rank_score": 4.233,
+   "wilson": 0.697,
+   "rank_score": 4.283,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 52.9
+     "users": 57.2
     },
     {
      "aspect": "uso_diario",
-     "users": 19.9
+     "users": 20.6
     },
     {
      "aspect": "valor",
@@ -934,15 +998,15 @@
    "cons": [
     {
      "aspect": "conduccion",
-     "users": 21.1
+     "users": 21.4
     },
     {
      "aspect": "uso_diario",
-     "users": 15.1
+     "users": 16.1
     },
     {
-     "aspect": "costes",
-     "users": 8.0
+     "aspect": "valor",
+     "users": 8.5
     }
    ],
    "quotes_pos": [
@@ -988,68 +1052,81 @@
    "family": "911"
   },
   {
-   "id": "cayman-981",
-   "label": "Cayman / Boxster (981)",
-   "users": 50,
-   "votes_effective": 33.3,
-   "pos": 29.5,
-   "neg": 0.5,
-   "neu": 3.3,
-   "net": 29.0,
-   "pct_positive": 98,
-   "wilson": 0.859,
-   "rank_score": 4.213,
+   "id": "911-996",
+   "label": "911 (996, 1998-2004)",
+   "users": 65,
+   "votes_effective": 37.4,
+   "pos": 32.4,
+   "neg": 2.4,
+   "neu": 2.6,
+   "net": 30.0,
+   "pct_positive": 93,
+   "wilson": 0.797,
+   "rank_score": 3.947,
    "confidence": "media",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 17.4
+     "users": 18.9
     },
     {
      "aspect": "valor",
-     "users": 7.8
+     "users": 9.9
     },
     {
-     "aspect": "fiabilidad",
-     "users": 5.3
+     "aspect": "uso_diario",
+     "users": 5.9
     }
    ],
    "cons": [
     {
-     "aspect": "costes",
-     "users": 1.3
-    },
-    {
      "aspect": "conduccion",
-     "users": 1.0
+     "users": 2.2
     },
     {
-     "aspect": "valor",
+     "aspect": "costes",
+     "users": 2.0
+    },
+    {
+     "aspect": "fiabilidad",
      "users": 1.0
     }
    ],
    "quotes_pos": [
     {
-     "text": "Con su mujer tiene un Cayman S 981 y un Boxster 981; ambos son geniales y ofrecen experiencias distintas.",
-     "url": "https://www.reddit.com/comments/1u15cyz/_/oqn4vsf/",
+     "text": "Compró un 996 C4S de 2003 por unos 25.000 dólares y, tras 3,5 años, lo cambió ganando dinero.",
+     "url": "https://www.reddit.com/comments/1re2nq7/_/o7bekxl/",
+     "score": 7,
+     "basis": "owner"
+    },
+    {
+     "text": "Dueño de un 996.2 muy usado que valora cada día más frente a los costes de mantenimiento de los modelos nuevos.",
+     "url": "https://www.reddit.com/comments/1w2wffk/_/p700bvx/",
      "score": 5,
      "basis": "owner"
     },
     {
-     "text": "Vendió su 991 Carrera S por un Boxster Spyder 981, mucho más divertido y atractivo en conducción.",
-     "url": "https://www.reddit.com/comments/1u15cyz/_/oqou9eh/",
+     "text": "Propietario de 996 con reconstrucción de motor: inversión importante pero proporciona satisfacción diaria",
+     "url": "https://www.reddit.com/comments/1scxwz1/_/oeekrx5/",
      "score": 5,
-     "basis": "owner"
-    },
-    {
-     "text": "Feliz con su Boxster 981; incluso lo considera mejor compra que la mayoría de 911 actuales.",
-     "url": "https://www.reddit.com/comments/1u15cyz/_/oqqipxr/",
-     "score": 4,
      "basis": "owner"
     }
    ],
-   "quotes_neg": [],
-   "family": "718"
+   "quotes_neg": [
+    {
+     "text": "Su motor 996 se destruyó por el fallo del IMS y la reparación costó unos 40.000.",
+     "url": "https://www.reddit.com/comments/1udq0r6/_/otpl7gw/",
+     "score": 5,
+     "basis": "owner"
+    },
+    {
+     "text": "Tuvo un 996 muy poco tiempo y no le gustó; prefiere cómo se conduce un Cayman.",
+     "url": "https://www.reddit.com/comments/1vowvfi/_/p3yq0p2/",
+     "score": 1,
+     "basis": "owner"
+    }
+   ],
+   "family": "911"
   },
   {
    "id": "cayman-987",
@@ -1129,77 +1206,83 @@
    "family": "718"
   },
   {
-   "id": "911-996",
-   "label": "911 (996, 1998-2004)",
-   "users": 61,
-   "votes_effective": 35.8,
-   "pos": 30.7,
-   "neg": 2.4,
-   "neu": 2.6,
-   "net": 28.3,
-   "pct_positive": 93,
-   "wilson": 0.788,
-   "rank_score": 3.84,
-   "confidence": "media",
+   "id": "911-997",
+   "label": "911 (997, 2004-2012)",
+   "users": 78,
+   "votes_effective": 47.5,
+   "pos": 35.5,
+   "neg": 4.4,
+   "neu": 7.7,
+   "net": 31.1,
+   "pct_positive": 89,
+   "wilson": 0.756,
+   "rank_score": 3.781,
+   "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 18.7
-    },
-    {
-     "aspect": "valor",
-     "users": 8.9
+     "users": 14.8
     },
     {
      "aspect": "uso_diario",
-     "users": 5.7
+     "users": 7.9
+    },
+    {
+     "aspect": "valor",
+     "users": 6.9
     }
    ],
    "cons": [
     {
-     "aspect": "conduccion",
-     "users": 2.2
+     "aspect": "costes",
+     "users": 4.3
     },
     {
-     "aspect": "costes",
-     "users": 2.0
+     "aspect": "conduccion",
+     "users": 2.9
     },
     {
      "aspect": "fiabilidad",
-     "users": 1.0
+     "users": 2.0
     }
    ],
    "quotes_pos": [
     {
-     "text": "Compró un 996 C4S de 2003 por unos 25.000 dólares y, tras 3,5 años, lo cambió ganando dinero.",
-     "url": "https://www.reddit.com/comments/1re2nq7/_/o7bekxl/",
-     "score": 7,
+     "text": "Vendió su 911 C2S de 2005 por un Range Rover y se arrepiente 15 años después; ahora tiene un 997.2 C4 y nada iguala conducir un 911.",
+     "url": "https://www.reddit.com/comments/1vdlzyr/_/p1a7kvn/",
+     "score": 61,
      "basis": "owner"
     },
     {
-     "text": "Dueño de un 996.2 muy usado que valora cada día más frente a los costes de mantenimiento de los modelos nuevos.",
-     "url": "https://www.reddit.com/comments/1w2wffk/_/p700bvx/",
-     "score": 5,
+     "text": "Su 911 Turbo de 2010 con más de 90k millas es su favorito, un juguete que también sirve como coche diario.",
+     "url": "https://www.reddit.com/comments/1u4eqtt/_/orfk795/",
+     "score": 6,
      "basis": "owner"
     },
     {
-     "text": "Propietario de 996 con reconstrucción de motor: inversión importante pero proporciona satisfacción diaria",
-     "url": "https://www.reddit.com/comments/1scxwz1/_/oeekrx5/",
+     "text": "Compró un 997 Turbo con 107.000 millas, lo tuvo un año sin ningún problema y lo vendió por solo 5.000 dólares más de lo pagado.",
+     "url": "https://www.reddit.com/comments/1re2nq7/_/o79q05b/",
      "score": 5,
      "basis": "owner"
     }
    ],
    "quotes_neg": [
     {
-     "text": "Su motor 996 se destruyó por el fallo del IMS y la reparación costó unos 40.000.",
-     "url": "https://www.reddit.com/comments/1udq0r6/_/otpl7gw/",
-     "score": 5,
+     "text": "Dueño de un 997.2 Targa 4S desde 2013: se arrepiente, apenas ha revalorizado como inversión.",
+     "url": "https://www.reddit.com/comments/1u4eqtt/_/ord0voj/",
+     "score": 3,
      "basis": "owner"
     },
     {
-     "text": "Tuvo un 996 muy poco tiempo y no le gustó; prefiere cómo se conduce un Cayman.",
-     "url": "https://www.reddit.com/comments/1vowvfi/_/p3yq0p2/",
+     "text": "Tras años con un 997 Turbo, dice que era más pesado que los 911 sin turbo y poco ágil.",
+     "url": "https://www.reddit.com/comments/1uui02p/_/ox4963i/",
      "score": 1,
+     "basis": "owner"
+    },
+    {
+     "text": "Propietario de 997.2 2011 Coupe PDK: incómodo con la inversión, está en venta por preocupación",
+     "url": "https://www.reddit.com/comments/1scxwz1/_/oeh7khe/",
+     "score": -7,
      "basis": "owner"
     }
    ],
@@ -1289,105 +1372,22 @@
    "family": "Panamera"
   },
   {
-   "id": "911-997",
-   "label": "911 (997, 2004-2012)",
-   "users": 73,
-   "votes_effective": 45.5,
-   "pos": 33.8,
-   "neg": 4.1,
-   "neu": 7.7,
-   "net": 29.7,
-   "pct_positive": 89,
-   "wilson": 0.755,
-   "rank_score": 3.733,
-   "confidence": "alta",
-   "pros": [
-    {
-     "aspect": "conduccion",
-     "users": 14.5
-    },
-    {
-     "aspect": "uso_diario",
-     "users": 7.7
-    },
-    {
-     "aspect": "valor",
-     "users": 6.9
-    }
-   ],
-   "cons": [
-    {
-     "aspect": "costes",
-     "users": 4.0
-    },
-    {
-     "aspect": "conduccion",
-     "users": 2.6
-    },
-    {
-     "aspect": "fiabilidad",
-     "users": 2.0
-    }
-   ],
-   "quotes_pos": [
-    {
-     "text": "Vendió su 911 C2S de 2005 por un Range Rover y se arrepiente 15 años después; ahora tiene un 997.2 C4 y nada iguala conducir un 911.",
-     "url": "https://www.reddit.com/comments/1vdlzyr/_/p1a7kvn/",
-     "score": 61,
-     "basis": "owner"
-    },
-    {
-     "text": "Su 911 Turbo de 2010 con más de 90k millas es su favorito, un juguete que también sirve como coche diario.",
-     "url": "https://www.reddit.com/comments/1u4eqtt/_/orfk795/",
-     "score": 6,
-     "basis": "owner"
-    },
-    {
-     "text": "Compró un 997 Turbo con 107.000 millas, lo tuvo un año sin ningún problema y lo vendió por solo 5.000 dólares más de lo pagado.",
-     "url": "https://www.reddit.com/comments/1re2nq7/_/o79q05b/",
-     "score": 5,
-     "basis": "owner"
-    }
-   ],
-   "quotes_neg": [
-    {
-     "text": "Dueño de un 997.2 Targa 4S desde 2013: se arrepiente, apenas ha revalorizado como inversión.",
-     "url": "https://www.reddit.com/comments/1u4eqtt/_/ord0voj/",
-     "score": 3,
-     "basis": "owner"
-    },
-    {
-     "text": "Tras años con un 997 Turbo, dice que era más pesado que los 911 sin turbo y poco ágil.",
-     "url": "https://www.reddit.com/comments/1uui02p/_/ox4963i/",
-     "score": 1,
-     "basis": "owner"
-    },
-    {
-     "text": "Propietario de 997.2 2011 Coupe PDK: incómodo con la inversión, está en venta por preocupación",
-     "url": "https://www.reddit.com/comments/1scxwz1/_/oeh7khe/",
-     "score": -7,
-     "basis": "owner"
-    }
-   ],
-   "family": "911"
-  },
-  {
    "id": "911-gt",
    "label": "911 GT3 / GT3 RS / GT2 RS",
-   "users": 54,
-   "votes_effective": 50.3,
-   "pos": 32.2,
+   "users": 57,
+   "votes_effective": 53.3,
+   "pos": 34.2,
    "neg": 5.2,
-   "neu": 13.0,
-   "net": 27.0,
-   "pct_positive": 86,
-   "wilson": 0.717,
-   "rank_score": 3.447,
+   "neu": 14.0,
+   "net": 29.0,
+   "pct_positive": 87,
+   "wilson": 0.73,
+   "rank_score": 3.581,
    "confidence": "alta",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 31.0
+     "users": 32.0
     },
     {
      "aspect": "uso_diario",
@@ -1401,7 +1401,7 @@
    "cons": [
     {
      "aspect": "uso_diario",
-     "users": 9.2
+     "users": 10.2
     },
     {
      "aspect": "fiabilidad",
@@ -1457,15 +1457,15 @@
   {
    "id": "911-air",
    "label": "911 refrigerado por aire (964/993)",
-   "users": 33,
-   "votes_effective": 19.1,
-   "pos": 17.6,
+   "users": 36,
+   "votes_effective": 20.5,
+   "pos": 19.0,
    "neg": 0.2,
    "neu": 1.4,
-   "net": 17.4,
+   "net": 18.8,
    "pct_positive": 99,
-   "wilson": 0.807,
-   "rank_score": 3.39,
+   "wilson": 0.819,
+   "rank_score": 3.526,
    "confidence": "media",
    "pros": [
     {
@@ -1474,7 +1474,7 @@
     },
     {
      "aspect": "diseno",
-     "users": 3.0
+     "users": 3.2
     },
     {
      "aspect": "valor",
@@ -1840,20 +1840,20 @@
   {
    "id": "cayenne-9pa",
    "label": "Cayenne (955/957, 2002-2010)",
-   "users": 48,
-   "votes_effective": 23.2,
-   "pos": 16.5,
+   "users": 50,
+   "votes_effective": 25.2,
+   "pos": 18.5,
    "neg": 5.7,
    "neu": 1.0,
-   "net": 10.8,
-   "pct_positive": 74,
-   "wilson": 0.537,
-   "rank_score": 1.913,
+   "net": 12.8,
+   "pct_positive": 77,
+   "wilson": 0.568,
+   "rank_score": 2.153,
    "confidence": "media",
    "pros": [
     {
      "aspect": "conduccion",
-     "users": 7.3
+     "users": 8.3
     },
     {
      "aspect": "uso_diario",
@@ -2066,6 +2066,12 @@
  ],
  "threads": [
   {
+   "title": "I think Porsche has lost its way",
+   "sub": "Porsche",
+   "url": "https://www.reddit.com/r/Porsche/comments/1kstc3q/",
+   "comments": 895
+  },
+  {
    "title": "SIXT \"upgraded\" my Camry to a 2026 Mercedes C300. Here is my short review of the terrible, terrible car",
    "sub": "cars",
    "url": "https://www.reddit.com/r/cars/comments/1uw47y0/sixt_upgraded_my_camry_to_a_2026_mercedes_c300/",
@@ -2178,6 +2184,18 @@
    "sub": "cars",
    "url": "https://www.reddit.com/r/cars/comments/1vbtejk/porsches_1139hp_cayenne_ev_weighs_nearly_three/",
    "comments": 190
+  },
+  {
+   "title": "Daily driver, don’t care about resale value",
+   "sub": "porsche911",
+   "url": "https://www.reddit.com/r/porsche911/comments/1ys2q7q/",
+   "comments": 185
+  },
+  {
+   "title": "Do not get a Porsche…",
+   "sub": "Porsche",
+   "url": "https://www.reddit.com/r/Porsche/comments/1t4vfy1/",
+   "comments": 183
   },
   {
    "title": "Honestly at my breaking point. Over a FULL YEAR in the shop, 11+ battery modules swapped, and our Taycan just died for the 4th time. Porsche still refuses to replace the pack.",
@@ -2358,6 +2376,12 @@
    "sub": "boxster",
    "url": "https://www.reddit.com/r/boxster/comments/1oxpqh9/worrying_about_putting_on_miles/",
    "comments": 97
+  },
+  {
+   "title": "[Título no disponible] 911 (992) en gris Agate en Nueva York",
+   "sub": "porsche911",
+   "url": "https://www.reddit.com/r/porsche911/comments/1xmg0lx/",
+   "comments": 96
   },
   {
    "title": "One pedal drive, does it have it?",
@@ -2627,6 +2651,12 @@
    "title": "Cayman/911 owners: Is cayenne worth it?",
    "sub": "PorscheCayenne",
    "url": "https://www.reddit.com/r/PorscheCayenne/comments/1vowvfi/cayman911_owners_is_cayenne_worth_it/",
+   "comments": 29
+  },
+  {
+   "title": "What is a reasonably priced porsche for a fun daily/track car?",
+   "sub": "Porsche",
+   "url": "https://www.reddit.com/r/Porsche/comments/1yuvxje/",
    "comments": 29
   },
   {
@@ -2917,6 +2947,44 @@
      "users": 224,
      "pct_positive": 85,
      "wilson": 0.795
+    },
+    "Panamera": {
+     "users": 107,
+     "pct_positive": 85,
+     "wilson": 0.76
+    },
+    "Taycan": {
+     "users": 268,
+     "pct_positive": 63,
+     "wilson": 0.562
+    },
+    "Macan": {
+     "users": 145,
+     "pct_positive": 61,
+     "wilson": 0.523
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "threads": 118,
+   "users_counted": 1127,
+   "comments_counted": 1673,
+   "families": {
+    "718": {
+     "users": 193,
+     "pct_positive": 95,
+     "wilson": 0.91
+    },
+    "911": {
+     "users": 367,
+     "pct_positive": 86,
+     "wilson": 0.815
+    },
+    "Cayenne": {
+     "users": 226,
+     "pct_positive": 85,
+     "wilson": 0.797
     },
     "Panamera": {
      "users": 107,
