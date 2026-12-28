@@ -199,7 +199,7 @@ def main():
         nums = [int(fn[:-5]) for fn in os.listdir(cdir) if fn[:-5].isdigit()]
         first_no = max(nums, default=0) + 1  # sigue la numeracion para no pisar lotes ya clasificados
         for fn in os.listdir(cdir):
-            for e in json.load(open(os.path.join(cdir, fn), encoding="utf-8")):
+            for e in json.load(open(os.path.join(cdir, fn), encoding="utf-8-sig")):  # algun clasificador escribe con BOM
                 classified.add(e["id"])
     titles = {t["id"]: t["title"] for t in old + chosen}
     bdir = os.path.join(STATE, "batches")
