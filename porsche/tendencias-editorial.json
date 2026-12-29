@@ -1,5 +1,98 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:13066673344433388649",
+    "url": "https://carsauce.com/news/porsche-911-2027-930-revival-turbo-touring-turbocharged-gt3-rs",
+    "source": "carsauce.com",
+    "published": "2026-12-28T21:56:01Z",
+    "headline": "Porsche planea tres nuevas variantes del 911 con tributo al 930 Turbo",
+    "excerpt": "Diversas filtraciones señalan que en 2027 llegarán tres nuevas versiones del 911, incluyendo un homenaje de 1.974 unidades al 930 y un GT3 RS turboalimentado.",
+    "category": "Lanzamientos",
+    "models": [
+      "911"
+    ],
+    "impact": "Las series conmemorativas y ediciones de tirada limitada suelen concentrar la demanda de inversores y mantener valores residuales elevados en el mercado secundario.",
+    "links": [
+      "precios_ocasion",
+      "sm_911"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13375918766117668049",
+    "url": "https://www.autofacil.es/alpine-prepara-rival-para-porsche-911-volvera-el-a610/",
+    "source": "Autofacil",
+    "published": "2026-12-28T18:16:33Z",
+    "headline": "Alpine prepara un nuevo deportivo 2+2 concebido para medirse con el Porsche 911",
+    "excerpt": "La firma francesa desarrolla un modelo deportivo de cuatro plazas, posiblemente bajo la mítica denominación A610, pensado para rivalizar directamente con la gama 911.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "La llegada de nuevas alternativas en el segmento de coupés 2+2 amplía el abanico de compra y podría obligar a Porsche a reajustar equipamiento de serie en versiones de entrada.",
+    "links": [
+      "comparativas",
+      "sm_911"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9188660889323679462",
+    "url": "https://autofile.co.nz/porsche-pushes-bespoke-for-profit-",
+    "source": "Autofile",
+    "published": "2026-12-28T16:02:03Z",
+    "headline": "Porsche redobla su apuesta por las ediciones exclusivas y los modelos a medida",
+    "excerpt": "La marca refuerza su estrategia comercial centrada en vehículos a medida, piezas únicas y proyectos heritage para elevar su rentabilidad.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Quienes busquen adquirir un modelo de catálogo con un alto nivel de exclusividad encontrarán más programas de personalización, aunque asociados a costes adicionales considerables.",
+    "links": [
+      "coste_real",
+      "precios_ocasion"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7258016956446821070",
+    "url": "https://evcentral.com.au/andrew-chestertons-best-electric-cars-of-2026-bmw-ix3-and-porsche-cayenne-electric/",
+    "source": "evcentral.com.au",
+    "published": "2026-12-28T16:01:15Z",
+    "headline": "El Cayenne eléctrico destaca por preservar el tacto dinámico característico de Porsche",
+    "excerpt": "Los primeros análisis sitúan al nuevo Cayenne eléctrico y al Macan entre las referencias de su clase por conseguir el comportamiento ágil y prestacional propio de la marca.",
+    "category": "Análisis",
+    "models": [
+      "cayenne",
+      "macan"
+    ],
+    "impact": "Quienes consideren comprar un SUV eléctrico de la firma alemana tienen indicios favorables sobre la continuidad del comportamiento deportivo clásico sin penalización por el peso de las baterías.",
+    "links": [
+      "comparador",
+      "sm_cayenne",
+      "sm_macan"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17762707942199114222",
+    "url": "https://www.chip.de/news/auto-fahrrad/neue-konkurrenz-fuer-porsche-xiaomi-bringt-seine-e-autos-naechstes-jahr-nach-deutschland_3bc41fd6-64da-4f09-8e5a-60149ec6687a.html",
+    "source": "chip.de",
+    "published": "2026-12-28T15:36:34Z",
+    "headline": "Xiaomi prepara su desembarco en Europa para desafiar a Porsche en eléctricos",
+    "excerpt": "El fabricante tecnológico prevé comercializar sus vehículos eléctricos en el mercado alemán a partir de 2027 apoyándose en fuertes redes comerciales.",
+    "category": "Análisis",
+    "models": [
+      "taycan",
+      "marca"
+    ],
+    "impact": "Una mayor rivalidad tecnológica y de prestaciones en el mercado eléctrico europeo puede incidir en las políticas comerciales y en la retención de valor de modelos como el Taycan.",
+    "links": [
+      "comparativas",
+      "sm_taycan"
+    ],
+    "week": "2026-W53"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:2456608804226036123",
     "url": "https://www.waz-online.de/lokales/wolfsburg/audi-und-porsche-2027-diese-neuheiten-bringen-die-vw-toechter-auf-den-markt-LSMJ5U5AN5C7VDPH5JL5YMTRPQ.html",
     "source": "waz-online.de",
