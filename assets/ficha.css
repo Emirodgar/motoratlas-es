@@ -3,11 +3,12 @@
 .ficha h1 small { display: block; margin-top: .15em; font-size: .5em; }
 .ficha[data-modelo="718"] { --trazo: var(--ink); } /* el amarillo no contrasta como línea */
 .elige[hidden] { display: none; }
+/* Márgenes a sangre: el % es el ancho de la columna, dividido por su fracción da el de la página. 100vw no vale: incluye la barra de scroll */
 .cabeza { display: grid; grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); grid-template-rows: auto 1fr; background: var(--paint); color: var(--on); }
-.cabeza .texto { grid-row: 1 / span 2; display: flex; flex-direction: column; justify-content: center; padding: 34px clamp(20px, 3.4vw, 56px) 34px max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)); }
+.cabeza .texto { grid-row: 1 / span 2; display: flex; flex-direction: column; justify-content: center; padding: 34px clamp(20px, 3.4vw, 56px) 34px max(clamp(20px, 3.4vw, 48px), calc((100% / .45 - 1400px) / 2 + 48px)); }
 .volver { margin-bottom: 20px; }
 .lema { margin-top: 10px; font-size: 1.2rem; }
-.datos { padding: 10px max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)) 22px clamp(20px, 2.6vw, 40px); }
+.datos { padding: 10px max(clamp(20px, 3.4vw, 48px), calc((100% / .55 - 1400px) / 2 + 48px)) 22px clamp(20px, 2.6vw, 40px); }
 .datos div:last-child { border: 0; }
 .datos div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 11px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 34%, transparent); }
 .datos dd { font-weight: 650; font-size: 1.15rem; white-space: nowrap; font-variant-numeric: tabular-nums; }

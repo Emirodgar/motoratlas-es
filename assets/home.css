@@ -1,7 +1,8 @@
 /* Portada. Se carga después de base.css */
+/* Márgenes a sangre: el % es el ancho de la columna, dividido por su fracción da el de la página. 100vw no vale: incluye la barra de scroll */
 /* Portada: buscador por presupuesto */
 .portada { display: grid; grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); grid-template-rows: auto 1fr; background: var(--paint); color: var(--on); transition: background-color .7s var(--ease), color .3s; }
-.busca { grid-row: 1 / span 2; display: flex; flex-direction: column; justify-content: center; padding: 44px clamp(20px, 3.4vw, 56px) 44px max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)); }
+.busca { grid-row: 1 / span 2; display: flex; flex-direction: column; justify-content: center; padding: 44px clamp(20px, 3.4vw, 56px) 44px max(clamp(20px, 3.4vw, 48px), calc((100% / .45 - 1400px) / 2 + 48px)); }
 .busca h1 { font-size: clamp(2.15rem, 3.9vw, 3.7rem); }
 .busca .entrada { margin-top: 18px; max-width: 34em; }
 .control { margin-top: 34px; }
@@ -14,7 +15,7 @@ input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; backgroun
 input[type=range]::-moz-range-progress { height: 6px; border-radius: 3px; background: currentColor; }
 input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -12px; border-radius: 50%; border: 7px solid currentColor; background: var(--paint); transition: background-color .7s var(--ease); }
 input[type=range]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; border: 7px solid currentColor; background: var(--paint); }
-.resultado { padding: 22px max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)) 26px clamp(20px, 2.6vw, 40px); }
+.resultado { padding: 22px max(clamp(20px, 3.4vw, 48px), calc((100% / .55 - 1400px) / 2 + 48px)) 26px clamp(20px, 2.6vw, 40px); }
 .cuantas { font-weight: 500; }
 .encajan { margin-top: 10px; min-height: 171px; border-top: 1px solid color-mix(in srgb, currentColor 34%, transparent); }
 .encajan a { display: grid; grid-template-columns: 1fr auto 20px; align-items: center; gap: 14px; min-height: 57px; border-bottom: 1px solid color-mix(in srgb, currentColor 34%, transparent); text-decoration: none; font-weight: 600; font-size: 1.1rem; }
@@ -63,11 +64,11 @@ input[type=range]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 
 .modelos li:first-child b { font-size: 2.3rem; line-height: 1.2; }
 /* Herramientas */
 .herr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); margin-top: clamp(64px, 8vw, 112px); background: var(--soft); }
-.herr-1 { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(48px, 6vw, 88px) clamp(20px, 3.4vw, 56px) clamp(48px, 6vw, 88px) max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)); background: var(--p-718); color: var(--ink); }
+.herr-1 { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(48px, 6vw, 88px) clamp(20px, 3.4vw, 56px) clamp(48px, 6vw, 88px) max(clamp(20px, 3.4vw, 48px), calc((100% * 2.15 - 1400px) / 2 + 48px)); background: var(--p-718); color: var(--ink); }
 .herr-1 p { margin: 18px 0 28px; max-width: 42ch; }
 .boton { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; transition: background-color .2s; }
 .boton:hover { background: #333941; }
-.herr ul { align-self: center; padding: 28px max(clamp(20px, 3.4vw, 48px), calc((100vw - 1400px) / 2 + 48px)) 28px clamp(20px, 3.4vw, 56px); }
+.herr ul { align-self: center; padding: 28px max(clamp(20px, 3.4vw, 48px), calc((100% * 2.15 / 1.15 - 1400px) / 2 + 48px)) 28px clamp(20px, 3.4vw, 56px); }
 .herr li + li { border-top: 1px solid #cdd2d7; }
 .herr li a { display: grid; grid-template-columns: 1fr 20px; align-items: center; gap: 4px 20px; padding: 21px 0; text-decoration: none; }
 .herr li b { font-size: 1.25rem; font-weight: 650; }
