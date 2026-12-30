@@ -1,5 +1,60 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:6625715355959153536",
+    "url": "https://www.cars.com/articles/review-is-the-2026-porsche-cayenne-turbo-e-hybrid-a-good-performance-suv-4-pros-3-cons-531593/",
+    "source": "cars.com",
+    "published": "2026-12-29T22:36:46Z",
+    "headline": "Claves del Porsche Cayenne Turbo E-Hybrid: pros y contras del SUV híbrido de altas prestaciones",
+    "excerpt": "Un repaso a fondo analiza los puntos fuertes y los compromisos del Cayenne Turbo E-Hybrid, uno de los todocaminos electrificados más potentes y lujosos del mercado.",
+    "category": "Análisis",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Ayuda a valorar si el sobrecoste de adquisición y la complejidad de la propulsión híbrida de máxima potencia compensan frente a versiones más equilibradas de la gama.",
+    "links": [
+      "sm_cayenne",
+      "coste_real",
+      "comparador"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5212837130962214037",
+    "url": "https://www.elcarrocolombiano.com/noticias/porsche-adelanta-el-718-boxster-gts-electrico-pero-todavia-no-revela-su-gran-secreto/",
+    "source": "elcarrocolombiano.com",
+    "published": "2026-12-29T21:46:15Z",
+    "headline": "Porsche confirma la versión GTS para el próximo 718 Boxster eléctrico",
+    "excerpt": "Un anticipo oficial del futuro roadster a baterías deja ver la insignia GTS en la zaga y confirma que su presentación oficial será el 23 de febrero de 2027.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Quienes busquen estrenar o conservar un 718 con motor térmico deben tener en cuenta este calendario, ya que la llegada de la nueva generación eléctrica marcará el fin de ciclo y la cotización de los modelos actuales.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14811317963987449156",
+    "url": "https://autotest.com.ar/noticias/el-911-hacedor-de-viudas-vuelve-con-580-cv-porsche-evalua-un-930-tributo-sobre-base-992/",
+    "source": "autotest.com.ar",
+    "published": "2026-12-29T15:21:02Z",
+    "headline": "Porsche evalúa un nuevo 911 tributo al legendario 930 Turbo con 580 CV",
+    "excerpt": "La firma de Stuttgart estudia el desarrollo de una serie especial sobre la generación 992 que rendirá homenaje al mítico 930 con una potencia prevista de 580 CV.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Este tipo de ediciones conmemorativas suelen concentrar un alto interés coleccionista y una depreciación prácticamente nula frente a las variantes estándar de la gama.",
+    "links": [
+      "sm_911",
+      "precios_ocasion"
+    ],
+    "week": "2026-W53"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:13066673344433388649",
     "url": "https://carsauce.com/news/porsche-911-2027-930-revival-turbo-touring-turbocharged-gt3-rs",
     "source": "carsauce.com",

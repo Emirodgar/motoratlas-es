@@ -379,34 +379,29 @@
     "updated": "2026-12-27"
   },
   "2026-W53": {
-    "summary": "Porsche perfila su estrategia combinando el desarrollo dinámico de su gama SUV eléctrica con el lanzamiento de ediciones muy exclusivas y homenajes al icónico 911. Paralelamente, la marca observa el avance de nuevos competidores directos tanto en el segmento de coupés deportivos como en el terreno de las berlinas eléctricas.",
+    "summary": "Esta semana el foco se reparte entre la transición eléctrica y la apuesta por ediciones exclusivas para coleccionistas, destacando la confirmación del futuro 718 Boxster GTS a baterías para 2027 y los planes para nuevas variantes conmemorativas del 911 sobre la base 992. En el segmento SUV, los primeros análisis avalan que el Cayenne eléctrico mantiene el ADN dinámico de la marca, mientras el Cayenne Turbo E-Hybrid continúa situándose como la opción enchufable de referencia. Paralelamente, el mercado acelera la competencia directa contra Porsche con nuevos proyectos deportivos de Alpine y el anuncio del desembarco europeo de Xiaomi.",
     "highlights": [
       {
+        "url": "https://www.elcarrocolombiano.com/noticias/porsche-adelanta-el-718-boxster-gts-electrico-pero-todavia-no-revela-su-gran-secreto/",
+        "shortTitle": "718 Boxster GTS eléctrico",
+        "note": "Porsche confirma oficialmente la versión GTS para su futuro roadster a baterías con presentación prevista para febrero de 2027."
+      },
+      {
         "url": "https://carsauce.com/news/porsche-911-2027-930-revival-turbo-touring-turbocharged-gt3-rs",
-        "shortTitle": "Novedades 911 en 2027",
-        "note": "Filtradas tres variantes de altas prestaciones para 2027."
-      },
-      {
-        "url": "https://www.autofacil.es/alpine-prepara-rival-para-porsche-911-volvera-el-a610/",
-        "shortTitle": "Futuro rival para el 911",
-        "note": "Alpine planea un 2+2 frente a la referencia de Stuttgart."
-      },
-      {
-        "url": "https://autofile.co.nz/porsche-pushes-bespoke-for-profit-",
-        "shortTitle": "Estrategia en personalización",
-        "note": "Más proyectos a medida para incrementar márgenes comerciales."
+        "shortTitle": "Nuevas variantes del 911",
+        "note": "Se filtran planes para 2027 que contemplan un GT3 RS turboalimentado y un homenaje al 930 limitado a 1.974 unidades."
       },
       {
         "url": "https://evcentral.com.au/andrew-chestertons-best-electric-cars-of-2026-bmw-ix3-and-porsche-cayenne-electric/",
-        "shortTitle": "Dinámica del Cayenne EV",
-        "note": "La gama SUV eléctrica convence por su respuesta deportiva."
+        "shortTitle": "Tacto del Cayenne eléctrico",
+        "note": "Las primeras valoraciones confirman que el nuevo SUV eléctrico preserva el comportamiento ágil y dinámico propio de la marca."
       },
       {
-        "url": "https://www.chip.de/news/auto-fahrrad/neue-konkurrenz-fuer-porsche-xiaomi-bringt-seine-e-autos-naechstes-jahr-nach-deutschland_3bc41fd6-64da-4f09-8e5a-60149ec6687a.html",
-        "shortTitle": "Nueva competencia eléctrica",
-        "note": "Xiaomi entrará en Alemania frente a los deportivos eléctricos consolidados."
+        "url": "https://autofile.co.nz/porsche-pushes-bespoke-for-profit-",
+        "shortTitle": "Estrategia de modelos exclusivos",
+        "note": "La marca refuerza su enfoque en proyectos heritage y modelos a medida para potenciar la rentabilidad en sus gamas altas."
       }
     ],
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   }
 }
