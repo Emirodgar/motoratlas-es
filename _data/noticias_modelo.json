@@ -1,6 +1,14 @@
 {
  "718": [
   {
+   "published": "2026-12-31T04:36:09Z",
+   "source": "Elektroauto-News",
+   "url": "https://www.elektroauto-news.net/news/porsche-bestaetigt-gts-variante-fuer-den-elektro-boxster",
+   "headline": "Porsche presentará el 718 Boxster eléctrico con variante GTS en febrero",
+   "excerpt": "La marca confirma la denominación GTS para su nuevo deportivo a batería. Su estreno mundial oficial tendrá lugar el 23 de febrero de 2027.",
+   "impact": "Quienes busquen un 718 nuevo deben decidir entre adquirir las últimas unidades de combustión o esperar a la nueva plataforma eléctrica y su previsible impacto en cotizaciones."
+  },
+  {
    "published": "2026-12-29T21:46:15Z",
    "source": "elcarrocolombiano.com",
    "url": "https://www.elcarrocolombiano.com/noticias/porsche-adelanta-el-718-boxster-gts-electrico-pero-todavia-no-revela-su-gran-secreto/",
@@ -15,17 +23,25 @@
    "headline": "El nuevo Porsche 718 Boxster eléctrico ya tiene fecha de presentación: debutará el 23 de febrero",
    "excerpt": "Porsche ultima el relevo generacional de su descapotable con mecánica 100 % eléctrica, cuya puesta de largo oficial está programada para finales del próximo mes de febrero.",
    "impact": "El paso definitivo a la propulsión eléctrica marcará el fin del 718 térmico, un cambio generacional que previsiblemente sostendrá los valores de reventa de las versiones de gasolina usadas."
-  },
-  {
-   "published": "2026-12-26T13:34:49Z",
-   "source": "Car and Driver",
-   "url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
-   "headline": "El reto de trasladar las sensaciones del 718 a la propulsión eléctrica",
-   "excerpt": "Tras la experiencia adquirida con el Taycan, el desarrollo de la próxima generación a batería del 718 se centra en replicar la agilidad y el tacto deportivo característicos del modelo.",
-   "impact": "La inminente electrificación de la gama 718 continúa acelerando la demanda y el valor de cotización de las unidades de gasolina en el mercado de ocasión."
   }
  ],
  "911": [
+  {
+   "published": "2026-12-31T08:06:36Z",
+   "source": "abc.es",
+   "url": "https://www.abc.es/motor/economia/coches-caros-comprados-espanoles-subasta-2026-porsche-20261231090200-nt.html",
+   "headline": "Un 911 964 'Jubi' marca el récord de subasta entre compradores españoles",
+   "excerpt": "Una unidad de la edición 30º Aniversario de 1993 se ha alzado como el vehículo más caro adquirido por clientes españoles en subastas durante 2026.",
+   "impact": "Constata la fortaleza de las series limitadas de la generación 964 en el mercado de clásicos, donde el historial y la exclusividad respaldan cotizaciones elevadas."
+  },
+  {
+   "published": "2026-12-30T21:04:31Z",
+   "source": "Autoblog",
+   "url": "https://www.autoblog.com/news/porsche-launching-930-911-turbo-special-edition-and-turbo-gt3-rs-in-2027",
+   "headline": "Porsche perfila novedades para la gama 911 con guiños al mítico 930 Turbo",
+   "excerpt": "Entre los planes previstos figuran nuevas variantes de altas prestaciones, incluyendo una edición conmemorativa del Turbo inspirada en el clásico original.",
+   "impact": "Las ediciones limitadas y versiones Turbo conmemorativas suelen sostener un valor residual muy elevado, marcando referencias de precio en el mercado de coleccionistas."
+  },
   {
    "published": "2026-12-29T15:21:02Z",
    "source": "autotest.com.ar",
@@ -33,22 +49,6 @@
    "headline": "Porsche evalúa un nuevo 911 tributo al legendario 930 Turbo con 580 CV",
    "excerpt": "La firma de Stuttgart estudia el desarrollo de una serie especial sobre la generación 992 que rendirá homenaje al mítico 930 con una potencia prevista de 580 CV.",
    "impact": "Este tipo de ediciones conmemorativas suelen concentrar un alto interés coleccionista y una depreciación prácticamente nula frente a las variantes estándar de la gama."
-  },
-  {
-   "published": "2026-12-28T21:56:01Z",
-   "source": "carsauce.com",
-   "url": "https://carsauce.com/news/porsche-911-2027-930-revival-turbo-touring-turbocharged-gt3-rs",
-   "headline": "Porsche planea tres nuevas variantes del 911 con tributo al 930 Turbo",
-   "excerpt": "Diversas filtraciones señalan que en 2027 llegarán tres nuevas versiones del 911, incluyendo un homenaje de 1.974 unidades al 930 y un GT3 RS turboalimentado.",
-   "impact": "Las series conmemorativas y ediciones de tirada limitada suelen concentrar la demanda de inversores y mantener valores residuales elevados en el mercado secundario."
-  },
-  {
-   "published": "2026-12-28T18:16:33Z",
-   "source": "Autofacil",
-   "url": "https://www.autofacil.es/alpine-prepara-rival-para-porsche-911-volvera-el-a610/",
-   "headline": "Alpine prepara un nuevo deportivo 2+2 concebido para medirse con el Porsche 911",
-   "excerpt": "La firma francesa desarrolla un modelo deportivo de cuatro plazas, posiblemente bajo la mítica denominación A610, pensado para rivalizar directamente con la gama 911.",
-   "impact": "La llegada de nuevas alternativas en el segmento de coupés 2+2 amplía el abanico de compra y podría obligar a Porsche a reajustar equipamiento de serie en versiones de entrada."
   }
  ],
  "cayenne": [
@@ -79,6 +79,14 @@
  ],
  "macan": [
   {
+   "published": "2026-12-30T22:32:12Z",
+   "source": "Autoblog",
+   "url": "https://www.autoblog.com/news/porsches-new-ev-charging-trick",
+   "headline": "Porsche patenta una tecnología para acelerar la recarga de sus eléctricos",
+   "excerpt": "La patente contempla un modo de carga ultrarrápido que limita puntualmente la velocidad punta para optimizar la gestión térmica del paquete de baterías.",
+   "impact": "Reducir paradas en trayectos largos mejora la usabilidad real de los Porsche eléctricos, un factor clave para mitigar la depreciación frente a las alternativas de combustión."
+  },
+  {
    "published": "2026-12-28T16:01:15Z",
    "source": "evcentral.com.au",
    "url": "https://evcentral.com.au/andrew-chestertons-best-electric-cars-of-2026-bmw-ix3-and-porsche-cayenne-electric/",
@@ -93,14 +101,6 @@
    "headline": "Porsche Macan 4S: datos técnicos y rendimiento con 380 kW",
    "excerpt": "Se detallan las especificaciones técnicas del Macan 4S eléctrico, que entrega 380 kW de potencia junto a sus cifras de consumo, dimensiones y cotas frente al mercado.",
    "impact": "Una opción intermedia clave para quienes consideran comprar el nuevo SUV eléctrico sin llegar a los sobrecostes de adquisición de la versión Turbo."
-  },
-  {
-   "published": "2026-12-14T22:08:14Z",
-   "source": "roadethos.com",
-   "url": "https://roadethos.com/news/2026-porsche-macan-electric-vs-2026-audi-q6-e-tron-same-bones-different-personalities",
-   "headline": "Porsche Macan Electric frente a Audi Q6 e-tron: la justificación del diferencial de precio",
-   "excerpt": "Aunque ambos SUV comparten base técnica y costes de recarga idénticos, el Macan 4 eléctrico exige un sobreprecio de más de 20.000 dólares que se concentra en el chasis, la dirección y la dinámica de conducción.",
-   "impact": "Al evaluar la compra de un Macan eléctrico frente a alternativas del grupo como Audi, el desembolso extra responde estrictamente a la puesta a punto deportiva y al valor residual de la marca, no a ventajas de batería o autonomía."
   }
  ],
  "panamera": [
@@ -131,6 +131,14 @@
  ],
  "taycan": [
   {
+   "published": "2026-12-30T22:32:12Z",
+   "source": "Autoblog",
+   "url": "https://www.autoblog.com/news/porsches-new-ev-charging-trick",
+   "headline": "Porsche patenta una tecnología para acelerar la recarga de sus eléctricos",
+   "excerpt": "La patente contempla un modo de carga ultrarrápido que limita puntualmente la velocidad punta para optimizar la gestión térmica del paquete de baterías.",
+   "impact": "Reducir paradas en trayectos largos mejora la usabilidad real de los Porsche eléctricos, un factor clave para mitigar la depreciación frente a las alternativas de combustión."
+  },
+  {
    "published": "2026-12-28T15:36:34Z",
    "source": "chip.de",
    "url": "https://www.chip.de/news/auto-fahrrad/neue-konkurrenz-fuer-porsche-xiaomi-bringt-seine-e-autos-naechstes-jahr-nach-deutschland_3bc41fd6-64da-4f09-8e5a-60149ec6687a.html",
@@ -145,14 +153,6 @@
    "headline": "El reto de trasladar las sensaciones del 718 a la propulsión eléctrica",
    "excerpt": "Tras la experiencia adquirida con el Taycan, el desarrollo de la próxima generación a batería del 718 se centra en replicar la agilidad y el tacto deportivo característicos del modelo.",
    "impact": "La inminente electrificación de la gama 718 continúa acelerando la demanda y el valor de cotización de las unidades de gasolina en el mercado de ocasión."
-  },
-  {
-   "published": "2026-12-22T16:38:17Z",
-   "source": "Caradisiac",
-   "url": "https://www.caradisiac.com/porsche-taycan-la-concurrence-le-bilan-global-tous-les-tarifs-225600.htm",
-   "headline": "Análisis del Porsche Taycan: tarifas, sensaciones y posición ante sus rivales",
-   "excerpt": "Un balance de la berlina eléctrica que pone a examen su propuesta frente a la competencia directa y su comportamiento dinámico real.",
-   "impact": "Permite contrastar si el sobreprecio del Taycan frente a alternativas eléctricas se justifica en agilidad y valor retenido en segunda mano."
   }
  ]
 }

@@ -1,5 +1,99 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:6752336211422406055",
+    "url": "https://www.abc.es/motor/economia/coches-caros-comprados-espanoles-subasta-2026-porsche-20261231090200-nt.html",
+    "source": "abc.es",
+    "published": "2026-12-31T08:06:36Z",
+    "headline": "Un 911 964 'Jubi' marca el récord de subasta entre compradores españoles",
+    "excerpt": "Una unidad de la edición 30º Aniversario de 1993 se ha alzado como el vehículo más caro adquirido por clientes españoles en subastas durante 2026.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Constata la fortaleza de las series limitadas de la generación 964 en el mercado de clásicos, donde el historial y la exclusividad respaldan cotizaciones elevadas.",
+    "links": [
+      "precios_ocasion",
+      "sm_911",
+      "inspeccion"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:364532607976344409",
+    "url": "https://carnewschina.com/2026/12/31/china-car-dealership-crisis-2026-bmw-porsche/",
+    "source": "carnewschina.com",
+    "published": "2026-12-31T04:36:53Z",
+    "headline": "La crisis de concesionarios en China presiona los resultados comerciales de Porsche",
+    "excerpt": "El cierre continuado de distribuidores en el mercado chino ha tensionado las operaciones de fabricantes prémium alemanes como Porsche y BMW.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "La ralentización de la demanda en Asia puede traducirse en una mayor asignación de cuotas de entrega para Europa y posibles ajustes en políticas de equipamiento.",
+    "links": [
+      "precios_ocasion",
+      "renting_leasing"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:515542005772482904",
+    "url": "https://www.elektroauto-news.net/news/porsche-bestaetigt-gts-variante-fuer-den-elektro-boxster",
+    "source": "Elektroauto-News",
+    "published": "2026-12-31T04:36:09Z",
+    "headline": "Porsche presentará el 718 Boxster eléctrico con variante GTS en febrero",
+    "excerpt": "La marca confirma la denominación GTS para su nuevo deportivo a batería. Su estreno mundial oficial tendrá lugar el 23 de febrero de 2027.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Quienes busquen un 718 nuevo deben decidir entre adquirir las últimas unidades de combustión o esperar a la nueva plataforma eléctrica y su previsible impacto en cotizaciones.",
+    "links": [
+      "precios_ocasion",
+      "sm_boxster"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1549008366509300871",
+    "url": "https://www.autoblog.com/news/porsches-new-ev-charging-trick",
+    "source": "Autoblog",
+    "published": "2026-12-30T22:32:12Z",
+    "headline": "Porsche patenta una tecnología para acelerar la recarga de sus eléctricos",
+    "excerpt": "La patente contempla un modo de carga ultrarrápido que limita puntualmente la velocidad punta para optimizar la gestión térmica del paquete de baterías.",
+    "category": "Análisis",
+    "models": [
+      "taycan",
+      "macan",
+      "marca"
+    ],
+    "impact": "Reducir paradas en trayectos largos mejora la usabilidad real de los Porsche eléctricos, un factor clave para mitigar la depreciación frente a las alternativas de combustión.",
+    "links": [
+      "sm_taycan",
+      "sm_macan",
+      "coste_real"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13265674199356036330",
+    "url": "https://www.autoblog.com/news/porsche-launching-930-911-turbo-special-edition-and-turbo-gt3-rs-in-2027",
+    "source": "Autoblog",
+    "published": "2026-12-30T21:04:31Z",
+    "headline": "Porsche perfila novedades para la gama 911 con guiños al mítico 930 Turbo",
+    "excerpt": "Entre los planes previstos figuran nuevas variantes de altas prestaciones, incluyendo una edición conmemorativa del Turbo inspirada en el clásico original.",
+    "category": "Lanzamientos",
+    "models": [
+      "911"
+    ],
+    "impact": "Las ediciones limitadas y versiones Turbo conmemorativas suelen sostener un valor residual muy elevado, marcando referencias de precio en el mercado de coleccionistas.",
+    "links": [
+      "precios_ocasion",
+      "sm_911"
+    ],
+    "week": "2026-W53"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:6625715355959153536",
     "url": "https://www.cars.com/articles/review-is-the-2026-porsche-cayenne-turbo-e-hybrid-a-good-performance-suv-4-pros-3-cons-531593/",
     "source": "cars.com",
