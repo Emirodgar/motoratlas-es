@@ -5,7 +5,7 @@
 // .claude/skills/actualizar-tendencias-rss/SKILL.md (mismos criterios y mismas zonas).
 //
 // Requiere la variable de entorno GEMINI_API_KEY. Opcionales:
-//   GEMINI_MODEL   modelo a usar (por defecto gemini-flash-latest)
+//   GEMINI_MODEL   modelo a usar (por defecto gemini-2.5-flash)
 //   --dry-run      no escribe ningún archivo, solo muestra lo que haría
 
 const fs = require('fs');
@@ -19,7 +19,7 @@ const SEEN_PATH = path.join(ROOT, '.claude', 'state', 'tendencias-rss-seen.json'
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const SITEMAP_LOC = 'https://motoratlas.es/porsche/tendencias';
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
 const DRY_RUN = process.argv.includes('--dry-run');
 
 const MAX_NEW = 6;          // noticias nuevas por pasada
@@ -228,7 +228,7 @@ async function generate(systemPrompt, userText, schema) {
     };
 
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`;
-    const maxAttempts = 6; // la API de Gemini sufre picos de carga (503) que duran más de unos segundos
+    const maxAttempts = 3; // si el pico de carga (503) dura más, lo recoge el siguiente disparo del día
     let lastError;
     for (let attempt = 1; attempt <= maxAttempts; attempt++) {
         try {
@@ -260,7 +260,7 @@ async function generate(systemPrompt, userText, schema) {
         } catch (err) {
             lastError = err;
             if (err.fatal || attempt === maxAttempts) break;
-            const wait = Math.min(60000, 5000 * 2 ** (attempt - 1)); // 5, 10, 20, 40 y 60 s
+            const wait = Math.min(60000, 5000 * 2 ** (attempt - 1)); // 5 y 10 s
             console.warn(`Intento ${attempt} fallido (${err.message}). Reintentando en ${wait / 1000}s...`);
             await sleep(wait);
         }
@@ -474,25 +474,30 @@ async function main() {
         week: comun.isoWeek(c.published).key
     })));
 
-    // 2) Resumen de la semana ISO en curso (todas sus noticias, no solo las de esta pasada).
+    // 2) Resúmenes semanales. La semana en curso usa el resumen de esta pasada (sin otra llamada a Gemini);
+    //    el resumen de la semana completa se pide una sola vez, cuando ya ha terminado.
     const semanas = comun.loadSemanas();
+    const now = new Date();
+    const today = now.toISOString().slice(0, 10);
+    const thisWeek = comun.isoWeek(now.toISOString()).key;
+    const lastWeek = comun.isoWeek(new Date(now - 7 * 86400000).toISOString()).key;
     const touchedWeeks = [...new Set(chosen.map(c => comun.isoWeek(c.published).key))];
     for (const wk of touchedWeeks) {
-        const weekItems = editorial.filter(i => i.week === wk);
-        const fromThisRun = chosen.filter(c => comun.isoWeek(c.published).key === wk);
+        if (semanas[wk] && wk !== thisWeek) continue; // semana pasada: la cierra el bloque siguiente
+        // Destacados: los de esta pasada primero y, hasta 5, los que ya tenía la semana.
+        const fresh = chosen.filter(c => comun.isoWeek(c.published).key === wk)
+            .map(c => ({ url: c.url, shortTitle: c.shortTitle, note: c.note }));
+        const previous = ((semanas[wk] && semanas[wk].highlights) || []).filter(h => !fresh.some(f => f.url === h.url));
+        semanas[wk] = { summary: result.summary.trim(), highlights: [...fresh, ...previous].slice(0, 5), updated: today };
+    }
+    // Cierre de la semana anterior: si falla, `closed` no se guarda y se reintenta en la siguiente pasada.
+    const lastWeekItems = editorial.filter(i => i.week === lastWeek);
+    if (lastWeekItems.length && !(semanas[lastWeek] && semanas[lastWeek].closed)) {
         try {
-            const s = await summarizeWeek(weekItems);
-            semanas[wk] = { summary: s.summary, highlights: s.highlights, updated: new Date().toISOString().slice(0, 10) };
+            const s = await summarizeWeek(lastWeekItems);
+            semanas[lastWeek] = { summary: s.summary, highlights: s.highlights, updated: today, closed: true };
         } catch (err) {
-            // Sin resumen nuevo: se conserva el anterior de esa semana; si no había, se usa el de esta pasada.
-            console.warn(`No se pudo generar el resumen semanal de ${wk} (${err.message}).`);
-            if (!semanas[wk]) {
-                semanas[wk] = {
-                    summary: (result.summary || '').trim(),
-                    highlights: fromThisRun.slice(0, 5).map(c => ({ url: c.url, shortTitle: c.shortTitle, note: c.note })),
-                    updated: new Date().toISOString().slice(0, 10)
-                };
-            }
+            console.warn(`No se pudo cerrar el resumen semanal de ${lastWeek} (${err.message}).`);
         }
     }
     const currentWeek = Object.keys(semanas).sort().pop(); // la semana más reciente con resumen
