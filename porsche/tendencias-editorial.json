@@ -1,5 +1,80 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:15943666231544079767",
+    "url": "https://www.hibridosyelectricos.com/coches/la-crisis-del-automovil-en-china-llega-a-los-concesionarios-de-bmw-y-porsche-y-deja-a-cientos-de-clientes-reclamando-su-dinero_91569_102.html",
+    "source": "hibridosyelectricos.com",
+    "published": "2027-01-01T11:23:22Z",
+    "headline": "Tensión en los concesionarios de Porsche en China ante la desaceleración",
+    "excerpt": "La coyuntura comercial del automóvil en China impacta en redes de distribución oficiales, con reclamaciones de clientes relativas a pagos y entregas.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "El enfriamiento de las ventas en el mercado asiático puede influir en la estrategia comercial global de Porsche, afectando a la asignación de cuotas y políticas de descuentos en Europa.",
+    "links": [
+      "precios_ocasion",
+      "financiacion"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15120625034908632398",
+    "url": "https://www.motor16.com/las-ultimas-noticias/subastas-coches-clasicos-espana-2026/",
+    "source": "motor16.com",
+    "published": "2027-01-01T10:36:40Z",
+    "headline": "Un Porsche 911 30 Aniversario marca el techo de las subastas en España",
+    "excerpt": "Una unidad de 1993 de la serie especial 964 '30 Jahre' se adjudica por 128.750 euros, situándose como la venta más alta del año en el circuito nacional de subastas.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Demuestra la solidez de la demanda por ejemplares 'air-cooled' bien conservados, ratificando a las series limitadas del 964 como activos con una depreciación prácticamente nula.",
+    "links": [
+      "precios_ocasion",
+      "sm_911",
+      "inspeccion"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5627800369944134294",
+    "url": "https://www.autobild.es/coche-electrico/ya-he-probado-primer-porsche-boxster-electrico-todo-es-artificial-pero-irresistiblemente-deportivo-7078925-0_7078926_0.html",
+    "source": "autobild.es",
+    "published": "2027-01-01T08:46:09Z",
+    "headline": "Primeras impresiones del futuro Porsche Boxster eléctrico",
+    "excerpt": "Los primeros ensayos al volante revelan cómo la marca compensa la ausencia de motor térmico mediante un sonido bóxer simulado y una puesta a punto netamente dinámica.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Confirma la inminente transición hacia la propulsión eléctrica en la saga 718, un cambio que previsiblemente sostendrá el valor residual de las unidades de gasolina en el mercado de ocasión.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:235158557109729209",
+    "url": "https://iol.co.za/motoring/road-tests/2027-01-01-porsche-911-gts-why-going-hybrid-hasnt-spoiled-the-party/",
+    "source": "IOL",
+    "published": "2027-01-01T06:21:24Z",
+    "headline": "Porsche 911 GTS: la electrificación al servicio de las prestaciones",
+    "excerpt": "La adopción del sistema híbrido aporta una respuesta de aceleración inmediata y agilidad sin comprometer el comportamiento deportivo tradicional del 911.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Para quienes evalúan la compra del 992 actualizado, el esquema híbrido mejora el empuje y la eficiencia inmediata, si bien introduce una arquitectura técnica más compleja a largo plazo.",
+    "links": [
+      "sm_911",
+      "coste_real",
+      "comparativas"
+    ],
+    "week": "2026-W53"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:6752336211422406055",
     "url": "https://www.abc.es/motor/economia/coches-caros-comprados-espanoles-subasta-2026-porsche-20261231090200-nt.html",
     "source": "abc.es",

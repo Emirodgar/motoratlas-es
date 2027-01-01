@@ -379,29 +379,29 @@
     "updated": "2026-12-27"
   },
   "2026-W53": {
-    "summary": "Porsche perfila el futuro de su gama deportiva con la confirmación del 718 Boxster eléctrico en versión GTS para febrero de 2027 y el desarrollo de nuevas series especiales del 911 inspiradas en el 930 Turbo con hasta 580 CV. En el plano técnico y dinámico, la marca patenta un sistema de recarga ultrarrápida basado en gestión térmica mientras los primeros análisis del Cayenne eléctrico destacan el mantenimiento del tacto de conducción característico. Asimismo, el récord de subasta de un 911 964 Jubi entre compradores españoles y el refuerzo de los encargos a medida evidencian el creciente peso de las ediciones exclusivas frente a las tensiones comerciales en mercados como China.",
+    "summary": "La hoja de ruta eléctrica de Porsche toma forma con la confirmación de la versión GTS del futuro 718 Boxster para 2027 y el registro de una patente de recarga ultrarrápida centrada en la gestión térmica. En paralelo, la marca refuerza el valor de su gama icónica con planes para una serie especial del 911 en homenaje al mítico 930 Turbo, interés por los clásicos que también se evidencia en el récord de subasta nacional marcado por un 964 Jubi. En el plano de negocio, las dificultades en la red de concesionarios en China aceleran la estrategia del fabricante hacia modelos a medida y ediciones exclusivas de mayor margen.",
     "highlights": [
       {
         "url": "https://www.elektroauto-news.net/news/porsche-bestaetigt-gts-variante-fuer-den-elektro-boxster",
-        "shortTitle": "Futuro 718 Boxster GTS",
-        "note": "Porsche confirma oficialmente la denominación GTS para su roadster eléctrico, cuyo estreno mundial se celebrará el 23 de febrero de 2027."
+        "shortTitle": "718 Boxster eléctrico GTS",
+        "note": "Porsche ha confirmado la denominación GTS para su nuevo deportivo a batería con presentación oficial fijada para febrero de 2027."
       },
       {
         "url": "https://autotest.com.ar/noticias/el-911-hacedor-de-viudas-vuelve-con-580-cv-porsche-evalua-un-930-tributo-sobre-base-992/",
-        "shortTitle": "Tributo al 930 Turbo",
-        "note": "La firma estudia una serie conmemorativa sobre la generación 992 con 580 CV y una tirada prevista de 1.974 unidades."
+        "shortTitle": "Homenaje al 930 Turbo",
+        "note": "Stuttgart estudia lanzar una edición conmemorativa sobre la base del 992 que rendirá tributo al modelo original con 580 CV."
       },
       {
         "url": "https://www.autoblog.com/news/porsches-new-ev-charging-trick",
-        "shortTitle": "Patente de recarga térmica",
-        "note": "Una nueva tecnología optimiza la carga ultrarrápida limitando temporalmente la velocidad punta para proteger las baterías."
+        "shortTitle": "Nueva patente de recarga",
+        "note": "La tecnología registrada optimiza la temperatura de la batería para acelerar el proceso de carga limitando de forma temporal la velocidad punta."
       },
       {
-        "url": "https://www.abc.es/motor/economia/coches-caros-comprados-espanoles-subasta-2026-porsche-20261231090200-nt.html",
-        "shortTitle": "Récord de subasta 964",
-        "note": "Una unidad 30º Aniversario de 1993 marca el precio más alto pagado en subastas por compradores españoles durante 2026."
+        "url": "https://www.motor16.com/las-ultimas-noticias/subastas-coches-clasicos-espana-2026/",
+        "shortTitle": "Récord para el 964",
+        "note": "Una unidad 30 Aniversario de 1993 se ha adjudicado por 128.750 euros, coronándose como la venta más alta en el circuito de subastas español."
       }
     ],
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   }
 }
