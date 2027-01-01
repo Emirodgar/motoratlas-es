@@ -1,36 +1,36 @@
 {
- "mes": "diciembre de 2026",
+ "mes": "enero de 2027",
  "fuente": "AutoScout24.es",
  "series": {
   "911-g": {
-   "precio": 96000,
-   "texto": "96.000&nbsp;€",
-   "n": 23
+   "precio": 87700,
+   "texto": "87.700&nbsp;€",
+   "n": 22
   },
   "911-964": {
-   "precio": 154900,
-   "texto": "154.900&nbsp;€",
+   "precio": 122450,
+   "texto": "122.450&nbsp;€",
    "n": 8
   },
   "993": {
-   "precio": 99000,
-   "texto": "99.000&nbsp;€",
-   "n": 3
+   "precio": 91950,
+   "texto": "91.950&nbsp;€",
+   "n": 6
   },
   "911-996": {
-   "precio": 48450,
-   "texto": "48.450&nbsp;€",
-   "n": 38
+   "precio": 48500,
+   "texto": "48.500&nbsp;€",
+   "n": 30
   },
   "911-997-1": {
-   "precio": 67945,
-   "texto": "67.945&nbsp;€",
-   "n": 24
+   "precio": 66900,
+   "texto": "66.900&nbsp;€",
+   "n": 23
   },
   "911-997-2": {
-   "precio": 92500,
-   "texto": "92.500&nbsp;€",
-   "n": 11
+   "precio": 91250,
+   "texto": "91.250&nbsp;€",
+   "n": 12
   },
   "911-991": {
    "precio": 93750,
@@ -38,109 +38,109 @@
    "n": 10
   },
   "911-991-2": {
-   "precio": 119180,
-   "texto": "119.180&nbsp;€",
-   "n": 22
+   "precio": 123500,
+   "texto": "123.500&nbsp;€",
+   "n": 19
   },
   "911-992": {
-   "precio": 199900,
-   "texto": "199.900&nbsp;€",
-   "n": 59
+   "precio": 209900,
+   "texto": "209.900&nbsp;€",
+   "n": 62
   },
   "boxster-986": {
-   "precio": 17000,
-   "texto": "17.000&nbsp;€",
-   "n": 21
+   "precio": 16000,
+   "texto": "16.000&nbsp;€",
+   "n": 26
   },
   "cayman-987-1": {
-   "precio": 29700,
-   "texto": "29.700&nbsp;€",
-   "n": 6
+   "precio": 33900,
+   "texto": "33.900&nbsp;€",
+   "n": 9
   },
   "cayman-987-2": {
-   "precio": 37000,
-   "texto": "37.000&nbsp;€",
-   "n": 5
+   "precio": 45975,
+   "texto": "45.975&nbsp;€",
+   "n": 2
   },
   "cayman-981": {
    "precio": 60400,
    "texto": "60.400&nbsp;€",
-   "n": 13
+   "n": 11
   },
   "cayman-718": {
-   "precio": 103023,
-   "texto": "103.023&nbsp;€",
-   "n": 32
+   "precio": 103900,
+   "texto": "103.900&nbsp;€",
+   "n": 37
   },
   "cayenne-955": {
-   "precio": 15000,
-   "texto": "15.000&nbsp;€",
-   "n": 69
+   "precio": 16500,
+   "texto": "16.500&nbsp;€",
+   "n": 67
   },
   "cayenne-958": {
-   "precio": 30000,
-   "texto": "30.000&nbsp;€",
-   "n": 146
-  },
-  "macan-95b": {
-   "precio": 34990,
-   "texto": "34.990&nbsp;€",
-   "n": 184
-  },
-  "macan-restyling": {
-   "precio": 53295,
-   "texto": "53.295&nbsp;€",
-   "n": 214
-  },
-  "panamera-970": {
-   "precio": 32945,
-   "texto": "32.945&nbsp;€",
-   "n": 80
-  },
-  "panamera-971": {
-   "precio": 67400,
-   "texto": "67.400&nbsp;€",
+   "precio": 29900,
+   "texto": "29.900&nbsp;€",
    "n": 159
   },
+  "macan-95b": {
+   "precio": 34700,
+   "texto": "34.700&nbsp;€",
+   "n": 196
+  },
+  "macan-restyling": {
+   "precio": 54500,
+   "texto": "54.500&nbsp;€",
+   "n": 223
+  },
+  "panamera-970": {
+   "precio": 30700,
+   "texto": "30.700&nbsp;€",
+   "n": 82
+  },
+  "panamera-971": {
+   "precio": 64800,
+   "texto": "64.800&nbsp;€",
+   "n": 165
+  },
   "taycan-j1": {
-   "precio": 73800,
-   "texto": "73.800&nbsp;€",
-   "n": 95
+   "precio": 72900,
+   "texto": "72.900&nbsp;€",
+   "n": 102
   },
   "cayenne-e3": {
-   "precio": 63137,
-   "texto": "63.137&nbsp;€",
-   "n": 245
+   "precio": 63990,
+   "texto": "63.990&nbsp;€",
+   "n": 240
   },
   "cayenne-e3-2": {
-   "precio": 109990,
-   "texto": "109.990&nbsp;€",
-   "n": 175
+   "precio": 109900,
+   "texto": "109.900&nbsp;€",
+   "n": 167
   },
   "macan-ev": {
    "precio": 86200,
    "texto": "86.200&nbsp;€",
-   "n": 32
+   "n": 38
   },
   "boxster-987-1": {
-   "precio": 28545,
-   "texto": "28.545&nbsp;€",
-   "n": 16
+   "precio": 30488,
+   "texto": "30.488&nbsp;€",
+   "n": 10
   },
   "boxster-987-2": {
-   "precio": 55000,
-   "texto": "55.000&nbsp;€",
-   "n": 5
+   "precio": 47500,
+   "texto": "47.500&nbsp;€",
+   "n": 6
   },
   "boxster-981": {
    "precio": 54900,
    "texto": "54.900&nbsp;€",
-   "n": 19
+   "n": 21
   },
   "boxster-718": {
-   "precio": 70995,
-   "texto": "70.995&nbsp;€",
-   "n": 30
+   "precio": 70000,
+   "texto": "70.000&nbsp;€",
+   "n": 31
   }
  }
 }
