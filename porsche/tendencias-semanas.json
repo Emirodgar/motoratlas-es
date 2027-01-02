@@ -353,55 +353,61 @@
     "updated": "2026-12-18"
   },
   "2026-W52": {
-    "summary": "Porsche ha confirmado que el nuevo 718 Boxster totalmente eléctrico debutará oficialmente el 23 de febrero de 2027, acompañado de una variante GTS y avances técnicos como la simulación de cambios E-Shift, mientras avanza en la electrificación del Cayenne. En el plano comercial, la compañía planea recortar su volumen de fabricación para priorizar rentabilidad y elevar tarifas medias, si bien prevé contener los precios en las versiones de acceso de 2027. Para los compradores en el mercado de ocasión, esta semana destaca la advertencia frente a unidades del 911 (997) y Cayenne ofrecidas a precios inusualmente bajos, en contraste con las abultadas primas que mantiene el 911 GT3 RS en reventa.",
+    "summary": "Esta semana la actualidad de Porsche gira en torno a la electrificación de sus deportivos y SUV, destacando la fecha oficial para el debut del 718 Boxster eléctrico y los avances del futuro Cayenne a baterías. Al mismo tiempo, la estrategia comercial prioriza recortar volúmenes para elevar tarifas y proteger la rentabilidad frente a la competencia. En el mercado de ocasión y clásico, persisten las alertas por unidades a precios sospechosamente bajos que esconden costosos problemas mecánicos o procedencias dudosas.",
     "highlights": [
       {
-        "url": "https://www.speedsportlife.com/2026/12/24/electric-porsche-718-boxster-premiere-date/",
+        "url": "https://www.movilidadelectrica.es/articles/porsche-718-boxster-debut-electrico-el-23-de-febrero-de-2027",
         "shortTitle": "Debut del 718 eléctrico",
-        "note": "La marca fija la presentación oficial del nuevo Boxster a batería para el 23 de febrero de 2027."
+        "note": "Porsche ha confirmado que el nuevo 718 Boxster totalmente eléctrico será presentado oficialmente el próximo 23 de febrero de 2027."
       },
       {
         "url": "https://iol.co.za/business/economy/2026-12-26-porsche-plots-major-rethink-as-chinese-rivals-bite-but-the-911-will-stay-pure/",
-        "shortTitle": "Menor volumen y tarifas superiores",
-        "note": "Porsche reorganiza su estrategia comercial para blindar márgenes mediante precios más elevados y menor producción."
+        "shortTitle": "Nueva estrategia comercial",
+        "note": "La marca planea reducir el volumen de producción y subir los precios para defender su rentabilidad y preservar la pureza del 911."
       },
       {
         "url": "https://carup.se/wheeler-dealers-porsche-fynd-med-fatalt-fel/",
-        "shortTitle": "Riesgos en el 911 997",
-        "note": "Las unidades con importes sospechosamente reducidos en el mercado secundario pueden derivar en averías que superan el ahorro inicial."
+        "shortTitle": "Riesgos en el mercado de ocasión",
+        "note": "Adquirir un Porsche 911 de la generación 997 a un precio inusualmente bajo suele derivar en averías graves con costes de reparación muy elevados."
       },
       {
-        "url": "https://autos.yahoo.com/ownership/articles/2025-porsche-911-gt3-rs-230045530.html",
-        "shortTitle": "Sobreprecios en GT3 RS",
-        "note": "El mercado de ocasión continúa exigiendo primas de más de 140.000 dólares sobre la tarifa oficial en unidades seminuevas."
+        "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit/",
+        "shortTitle": "911 de carreras en carretera",
+        "note": "Un nuevo kit de conversión permite homologar y utilizar legalmente en la calle unidades retiradas de competición del 911 GT3 Cup."
       }
     ],
-    "updated": "2026-12-27"
+    "updated": "2027-01-02",
+    "closed": true
   },
   "2026-W53": {
-    "summary": "La hoja de ruta eléctrica de Porsche toma forma con la confirmación de la versión GTS del futuro 718 Boxster para 2027 y el registro de una patente de recarga ultrarrápida centrada en la gestión térmica. En paralelo, la marca refuerza el valor de su gama icónica con planes para una serie especial del 911 en homenaje al mítico 930 Turbo, interés por los clásicos que también se evidencia en el récord de subasta nacional marcado por un 964 Jubi. En el plano de negocio, las dificultades en la red de concesionarios en China aceleran la estrategia del fabricante hacia modelos a medida y ediciones exclusivas de mayor margen.",
+    "summary": "Las novedades en la gama Porsche para 2027 combinan el regreso de la caja manual en el 911 Carrera S, la inminente llegada de la electrificación total al 718 Boxster y el desarrollo de alternativas de mantenimiento y actualización para modelos clásicos y veteranos.",
     "highlights": [
       {
-        "url": "https://www.elektroauto-news.net/news/porsche-bestaetigt-gts-variante-fuer-den-elektro-boxster",
-        "shortTitle": "718 Boxster eléctrico GTS",
-        "note": "Porsche ha confirmado la denominación GTS para su nuevo deportivo a batería con presentación oficial fijada para febrero de 2027."
+        "url": "https://www.jalopnik.com/2361007/gm-ls-v8-swap-kits-first-generation-porsche-cayenne/",
+        "shortTitle": "Kit V8 LS para Cayenne",
+        "note": "Alternativa mecánica para las primeras unidades."
       },
       {
-        "url": "https://autotest.com.ar/noticias/el-911-hacedor-de-viudas-vuelve-con-580-cv-porsche-evalua-un-930-tributo-sobre-base-992/",
-        "shortTitle": "Homenaje al 930 Turbo",
-        "note": "Stuttgart estudia lanzar una edición conmemorativa sobre la base del 992 que rendirá tributo al modelo original con 580 CV."
+        "url": "https://www.autoblog.com/news/porsche-owner-skips-2000-upgrade-for-an-anime-inspired-screen",
+        "shortTitle": "Infotainment alternativo",
+        "note": "Opciones para actualizar la conectividad clásica."
       },
       {
-        "url": "https://www.autoblog.com/news/porsches-new-ev-charging-trick",
-        "shortTitle": "Nueva patente de recarga",
-        "note": "La tecnología registrada optimiza la temperatura de la batería para acelerar el proceso de carga limitando de forma temporal la velocidad punta."
+        "url": "https://monochrome-watches.com/the-petrolhead-corner-new-cars-2027-nissan-bmw-porsche-toyota-genesis/",
+        "shortTitle": "Llega el 992.2 GT2 RS",
+        "note": "La cima prestacional del 911 se asoma al horizonte."
       },
       {
-        "url": "https://www.motor16.com/las-ultimas-noticias/subastas-coches-clasicos-espana-2026/",
-        "shortTitle": "Récord para el 964",
-        "note": "Una unidad 30 Aniversario de 1993 se ha adjudicado por 128.750 euros, coronándose como la venta más alta en el circuito de subastas español."
+        "url": "https://cardesign.es/estrenos-coches-2027/",
+        "shortTitle": "718 Boxster eléctrico",
+        "note": "El nuevo deportivo se pasa a la electrificación total."
+      },
+      {
+        "url": "https://www.pureluxe.nl/2027/01/porsche-911-carrera-s-2027-handbak/",
+        "shortTitle": "Vuelve el cambio manual",
+        "note": "El 911 Carrera S recupera la caja manual."
       }
     ],
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   }
 }

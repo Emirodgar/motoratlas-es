@@ -1,5 +1,100 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:6583024046505733739",
+    "url": "https://www.jalopnik.com/2361007/gm-ls-v8-swap-kits-first-generation-porsche-cayenne/",
+    "source": "Jalopnik",
+    "published": "2027-01-02T15:09:47Z",
+    "headline": "Desarrollan un kit de conversión con motor V8 LS para el primer Cayenne",
+    "excerpt": "Una empresa trabaja en una solución para instalar el motor V8 compacto de origen Chevrolet en las unidades de la primera generación del Porsche Cayenne.",
+    "category": "Guías",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Ofrece una vía de mantenimiento y personalización alternativa para propietarios de Cayenne de primera generación que busquen esquivar costosas averías o repuestos originales complejos.",
+    "links": [
+      "fallos",
+      "sm_cayenne",
+      "coste_real"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7327584870511375631",
+    "url": "https://www.autoblog.com/news/porsche-owner-skips-2000-upgrade-for-an-anime-inspired-screen",
+    "source": "Autoblog",
+    "published": "2027-01-02T15:02:16Z",
+    "headline": "Alternativas multimedia económicas para sistemas clásicos de Porsche",
+    "excerpt": "Ante el elevado coste de las actualizaciones oficiales de Porsche Classic, algunos propietarios optan por desarrollar pantallas multimedia personalizadas.",
+    "category": "Guías",
+    "models": [
+      "marca"
+    ],
+    "impact": "Permite modernizar el habitáculo de modelos veteranos reduciendo de manera drástica el desembolso frente a las opciones oficiales del fabricante.",
+    "links": [
+      "coste_real",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8796457232201603748",
+    "url": "https://monochrome-watches.com/the-petrolhead-corner-new-cars-2027-nissan-bmw-porsche-toyota-genesis/",
+    "source": "Monochrome Watches",
+    "published": "2027-01-02T14:41:47Z",
+    "headline": "Porsche prepara la llegada del esperado 992.2 GT2 RS",
+    "excerpt": "El calendario de novedades para 2027 apunta a la incorporación de la versión más radical dentro de la gama de la generación actual del 911.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Un modelo de producción muy limitada que suele acaparar la atención de coleccionistas e inversionistas, impactando indirectamente en las cotizaciones de versiones GT previas.",
+    "links": [
+      "sm_911",
+      "precios_ocasion",
+      "garantia_approved"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7529445097383156620",
+    "url": "https://cardesign.es/estrenos-coches-2027/",
+    "source": "CarDesign.es",
+    "published": "2027-01-02T14:35:05Z",
+    "headline": "El Porsche 718 Boxster eléctrico encabeza los estrenos de 2027",
+    "excerpt": "La ofensiva eléctrica de Porsche continúa con el esperado 718 Boxster, que se comercializará exclusivamente en versión sin emisiones.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Marca un antes y un después en la gama de acceso a los deportivos de la marca, redefiniendo las expectativas de autonomía y rendimiento en este segmento.",
+    "links": [
+      "sm_boxster",
+      "coste_real",
+      "comparador"
+    ],
+    "week": "2026-W53"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12250812776459850064",
+    "url": "https://www.pureluxe.nl/2027/01/porsche-911-carrera-s-2027-handbak/",
+    "source": "pureluxe.nl",
+    "published": "2027-01-02T10:21:38Z",
+    "headline": "El Porsche 911 Carrera S recupera la caja de cambios manual",
+    "excerpt": "La versión 2027 del Porsche 911 Carrera S volverá a ofrecer transmisión manual combinada con el motor bóxer biturbo de 3,0 litros.",
+    "category": "Lanzamientos",
+    "models": [
+      "911"
+    ],
+    "impact": "Una excelente noticia para los puristas que buscan una experiencia de conducción más analógica en el mercado de nuevos y futuros clásicos.",
+    "links": [
+      "sm_911",
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W53"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:15943666231544079767",
     "url": "https://www.hibridosyelectricos.com/coches/la-crisis-del-automovil-en-china-llega-a-los-concesionarios-de-bmw-y-porsche-y-deja-a-cientos-de-clientes-reclamando-su-dinero_91569_102.html",
     "source": "hibridosyelectricos.com",
